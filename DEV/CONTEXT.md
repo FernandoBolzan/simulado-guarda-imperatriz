@@ -1,0 +1,75 @@
+# CONTEXT.md — Simulado Guarda Municipal de Imperatriz
+
+Atualizado: 28/12/2026 ~18:10 -03.
+
+## Edital (verdade única)
+
+- Edital nº 001/2026, banca Fundação Sousândrade (FSADU).
+- 30 vagas imediatas + 50 CR; só ensino médio; base R$ 2.833,21.
+- Inscrições 18/01–08/03/2027, taxa R$ 110.
+- **Prova Objetiva 04/04/2027**, 80 questões, 4 horas, 5 alternativas,
+  1,25 ponto por questão, 100 pontos, corte 60 pontos.
+- Distribuição (Anexo III): Português 15, Informática 10, Raciocínio
+  Lógico 7, Imperatriz 8, Específicos 40.
+- PDF oficial: `~/workspace/edital-guarda-imperatriz/edital-001-2026-guarda-municipal-imperatriz.pdf`
+  (fora do repo).
+
+## Banco (28/12/2026, pós-correção da auditoria)
+
+| Disciplina | Banco | Prova |
+|---|---|---|
+| Língua Portuguesa | 60 | 15 |
+| Noções de Informática | 40 | 10 |
+| Raciocínio Lógico | 28 | 7 |
+| Aspectos de Imperatriz – MA | 32 | 8 |
+| Conhecimentos Específicos | 160 | 40 |
+| **Total** | **320** | **80** |
+
+- Fonte canônica: `~/workspace/simulado-guarda-imperatriz-deploy/bank/`
+  (`<disciplina>.json` + `questions.json` gerado).
+- Correções aplicadas nesta rodada: por51 reescrita (era duplicata exata
+  de por29 — mesmas 5 opções); log03 com valor trocado de R$ 2.800,00
+  para R$ 2.000,00 (o valor antigo era próximo demais do salário real
+  e podia ser fixado como se fosse o vencimento); por20 reescrita pelos
+  autores (não testa mais o verbo "haver" — resolve o achado por02×por20
+  da auditoria).
+- Validação: ids únicos (320), 5 opções, `correctIndex` 0–4,
+  `explanation` em todas, zero enunciados duplicados, zero dados de
+  edital antigo (001/2025, 2.824, 05/04/2026, 12/01/2026, 50 vagas,
+  2h30, 2.800).
+- O material de estudo no bundle já traz os trechos novos (Decreto
+  11.841/2023, Decreto 11.615/2023, 160ª posição) e zero dados antigos.
+
+## App
+
+- Zero dependências, Node 24 (`node:http` + `node:sqlite`).
+- `POST /actions` (`getHome`, `startExam`, `checkAnswer`, `submitExam`,
+  `getPlayer`), `GET /healthz` (`{ok:true}`), `GET /_viewer`.
+- Ranking em SQLite, `DATA_DIR` (padrão `./data`); na Coolify, volume
+  persistente `/app/data`.
+- OG/Twitter + `og-image.jpg` (1200×630), `favicon.ico`, `favicon.png`
+  (512), `apple-touch-icon.png` (180) em `public/`.
+
+## Deploy
+
+- Repo: `FernandoBolzan/simulado-guarda-imperatriz` (branch `main`),
+  público, criado 28/12/2026.
+- Coolify: projeto "Fernando Bolzan", app existente, porta 3000,
+  healthcheck `GET /healthz`, domínio
+  `guarda-imperatriz.fernandobolzan.com`, volume `/app/data`.
+- DNS Cloudflare: A `guarda-imperatriz` → 95.217.11.123 (proxied) +
+  CNAME `www` → `guarda-imperatriz` (proxied).
+- **Site ao vivo ainda serve o banco de 144** (deploy 28/12 ~10:50);
+  o banco de 320 só entra no ar após push + redeploy.
+- Ranking ao vivo: 1º lugar Fernando Bolzan — 71,25 pts, 57/80,
+  1792 s (29min52s), tentativa de 28/12 12:07. **O volume `/app/data`
+  não pode ser apagado nem recriado — o ranking tem que sobreviver.**
+
+## Histórico curto
+
+- 28/12 ~10:59: site no ar com banco de 144 (2× a prova por disciplina).
+- 28/12: auditoria achou cobertura incompleta do Anexo IV (~45 subtópicos
+  com zero questão) e 1 duplicata; autores ampliaram o banco para 320.
+- 28/12 ~13:31: teste local do app de 144, tudo passando.
+- 28/12 ~18:0x: junção do banco de 320 + teste local completo (31 checks).
+- Pendente: push do banco de 320 + redeploy + verificação ao vivo.

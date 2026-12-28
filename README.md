@@ -17,8 +17,30 @@ Site de simulado para o concurso da Guarda Municipal de Imperatriz – MA
 - **Ranking persistente**: melhor nota, nº de notas 100, média, nº de
   tentativas e histórico por candidato.
 
-Banco com **144 questões autorais** no estilo da banca (FSADU). Não são
-questões da prova real.
+Banco com **320 questões autorais** no estilo da banca (FSADU), cobrindo o
+Anexo IV do Edital nº 001/2026. Não são questões da prova real.
+
+## O banco
+
+| Disciplina | Banco | Prova (Anexo III) |
+|---|---|---|
+| Língua Portuguesa | 60 | 15 |
+| Noções de Informática | 40 | 10 |
+| Raciocínio Lógico | 28 | 7 |
+| Aspectos de Imperatriz – MA | 32 | 8 |
+| Conhecimentos Específicos | 160 | 40 |
+| **Total** | **320** | **80** |
+
+Cada questão tem 5 alternativas, 1 gabarito (`correctIndex` 0–4) e
+explicação. O sorteio do simulado completo respeita a distribuição oficial
+e o envio é rejeitado se não tiver exatamente 15/10/7/8/40. O gabarito
+nunca é enviado ao navegador antes da correção (`startExam` devolve só
+enunciado e opções).
+
+A fonte canônica do banco é `../bank/` (fora do repo, na pasta de deploy):
+`bank/<disciplina>.json` por disciplina e `bank/questions.json` gerado pela
+junção dos 5 arquivos nessa ordem. `server/questions.json` é a cópia
+idêntica usada pelo servidor (conferir por hash após qualquer alteração).
 
 ## Como roda
 
@@ -43,12 +65,16 @@ healthcheck em `/healthz`, domínio `guarda-imperatriz.fernandobolzan.com` e
 ## Estrutura
 
 - `public/` — frontend (bundle React do projeto original, servido estático)
+  + `og-image.jpg`, `favicon.ico`, `favicon.png`, `apple-touch-icon.png`
+  e meta tags OG/Twitter no `index.html`
 - `server/server.mjs` — HTTP, arquivos estáticos e rotas `/actions`, `/_viewer`, `/healthz`
 - `server/actions.mjs` — regras do simulado (sorteio, correção, ranking)
 - `server/bank.mjs` — disciplinas, distribuição oficial e agregação do ranking
 - `server/db.mjs` — SQLite local (tentativas do simulado)
-- `server/questions.json` — banco de 144 questões (texto, 5 alternativas,
+- `server/questions.json` — banco de 320 questões (texto, 5 alternativas,
   gabarito e comentário)
+- `DEV/` — arquivos de controle do Orquestrador Maestro (estado, handoff,
+  worklog e verificação)
 
 ## Endpoints
 

@@ -1,6 +1,7 @@
 // Banco de questões + regras do exame, portados de
 // server/src/questions.ts do espaço (fonte que as actions leem).
-// Nenhum valor foi alterado: as questões são as mesmas 144 autorais.
+// Banco ampliado em 28/12/2026: 320 questões autorais (60/40/28/32/160),
+// cobrindo o Anexo IV do Edital nº 001/2026.
 
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";

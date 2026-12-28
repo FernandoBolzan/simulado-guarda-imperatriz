@@ -258,7 +258,7 @@
     "id": "por18",
     "discipline": "portugues",
     "topic": "Concordância nominal",
-    "text": "Assinale a frase CORRETA:",
+    "text": "Assinale a frase com concordância nominal CORRETA:",
     "options": [
       "É proibido a entrada de animais.",
       "É proibida a entrada de animais.",
@@ -288,16 +288,16 @@
     "id": "por20",
     "discipline": "portugues",
     "topic": "Verbo haver",
-    "text": "Assinale a frase CORRETA:",
+    "text": "Assinale a frase com concordância verbal CORRETA:",
     "options": [
-      "Houveram muitos inscritos no concurso.",
-      "Houve muitos inscritos no concurso.",
-      "Haviam muitos inscritos no concurso.",
-      "Hão muitos inscritos no concurso.",
-      "Haverão muitos inscritos no concurso."
+      "Chegou o comandante e o subcomandante.",
+      "Chegaram o comandante e o subcomandante.",
+      "Chegou os comandantes da operação.",
+      "Chegaram o comandante da operação.",
+      "Chegou o comandante e os subcomandante."
     ],
     "correctIndex": 1,
-    "explanation": "'Haver' com sentido de existir é impessoal: sempre na 3ª pessoa do singular."
+    "explanation": "Com sujeito composto posposto ao verbo, o verbo vai para o plural: 'chegaram o comandante e o subcomandante'."
   },
   {
     "id": "por21",
@@ -423,22 +423,22 @@
     "id": "por29",
     "discipline": "portugues",
     "topic": "Semântica",
-    "text": "A palavra 'banco' (assento e instituição financeira) é exemplo de:",
+    "text": "Em qual alternativa a palavra 'cabeça' exemplifica polissemia?",
     "options": [
-      "polissemia",
-      "antonímia",
-      "eufemismo",
-      "catacrese",
-      "silepse"
+      "Ele bateu a cabeça na porta e é a cabeça da equipe.",
+      "O guarda usou o capacete na cabeça.",
+      "A cabeça do martelo quebrou durante o serviço.",
+      "Ele coçou a cabeça durante a aula.",
+      "A cabeça do alfinete é bem pequena."
     ],
     "correctIndex": 0,
-    "explanation": "Uma mesma palavra com vários sentidos relacionados ao uso: polissemia."
+    "explanation": "Polissemia: uma só palavra com vários sentidos relacionados — 'cabeça' como parte do corpo e como líder/chefe. Diferente da homonímia, em que os sentidos não têm relação entre si (ex.: 'manga', fruta e parte da roupa)."
   },
   {
     "id": "por30",
     "discipline": "portugues",
     "topic": "Concordância verbal",
-    "text": "Assinale a frase CORRETA:",
+    "text": "Assinale a frase CORRETA quanto à concordância com 'mais de um':",
     "options": [
       "Mais de um guarda faltaram ao plantão.",
       "Mais de um guarda faltou ao plantão.",
@@ -448,6 +448,456 @@
     ],
     "correctIndex": 1,
     "explanation": "Com 'mais de um' + substantivo no singular, o verbo fica no singular: 'mais de um guarda faltou'."
+  },
+  {
+    "id": "por31",
+    "discipline": "portugues",
+    "topic": "Coerência textual",
+    "text": "Assinale a frase que apresenta INCOERÊNCIA:",
+    "options": [
+      "A reunião começou às 9h e terminou às 8h do mesmo dia.",
+      "O plantão começa às 7h e termina às 19h.",
+      "A prova terá 80 questões e duração de 4 horas.",
+      "O candidato estudou o edital e foi aprovado.",
+      "A ronda passou pela praça e seguiu para o centro."
+    ],
+    "correctIndex": 0,
+    "explanation": "Uma reunião não pode terminar antes de começar: há contradição lógica entre os horários, o que quebra a coerência do texto."
+  },
+  {
+    "id": "por32",
+    "discipline": "portugues",
+    "topic": "Coerência textual",
+    "text": "Assinale a alternativa em que o texto é COERENTE:",
+    "options": [
+      "As inscrições do concurso abrem em janeiro e a prova será em abril. Os candidatos devem ler o edital antes de se inscrever.",
+      "A prova será em abril e as inscrições abrem em maio, depois da prova.",
+      "O edital foi publicado em dezembro de 2026 e as inscrições abriram em janeiro de 2026.",
+      "O candidato foi aprovado sem fazer a prova, que ainda não aconteceu.",
+      "A Guarda foi criada em 2017 e extinta em 2010, antes de ser criada."
+    ],
+    "correctIndex": 0,
+    "explanation": "A sequência é lógica: inscrições em janeiro, prova em abril, leitura do edital antes da inscrição. As demais alternativas contêm contradições temporais ou lógicas."
+  },
+  {
+    "id": "por33",
+    "discipline": "portugues",
+    "topic": "Período composto",
+    "text": "Em 'O guarda patrulhou a praça e conversou com os moradores', a conjunção 'e' liga orações:",
+    "options": [
+      "subordinadas adverbiais",
+      "coordenadas sindéticas aditivas",
+      "coordenadas assindéticas",
+      "subordinadas substantivas",
+      "coordenadas sindéticas adversativas"
+    ],
+    "correctIndex": 1,
+    "explanation": "As duas orações são independentes e ligadas pela conjunção aditiva 'e': orações coordenadas sindéticas aditivas."
+  },
+  {
+    "id": "por34",
+    "discipline": "portugues",
+    "topic": "Período composto",
+    "text": "Assinale a alternativa em que há oração coordenada sindética adversativa:",
+    "options": [
+      "Estudou muito e foi aprovado.",
+      "Ele estudou muito, mas não foi aprovado.",
+      "Chegou cedo, portanto foi atendido.",
+      "Não foi à prova, pois estava doente.",
+      "Choveu durante toda a ronda."
+    ],
+    "correctIndex": 1,
+    "explanation": "A conjunção 'mas' expressa oposição (adversidade) entre orações coordenadas. 'E' é aditiva, 'portanto' é conclusiva e 'pois' é causal."
+  },
+  {
+    "id": "por35",
+    "discipline": "portugues",
+    "topic": "Regência nominal",
+    "text": "Assinale a frase em que a regência nominal está CORRETA:",
+    "options": [
+      "O guarda estava ansioso por notícias da escala.",
+      "Ele é alheio dos assuntos da corporação.",
+      "O candidato é capaz em resolver a questão.",
+      "Ela tem orgulho de o filho aprovado.",
+      "O guarda é obediente com as ordens do comandante."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Ansioso por' é a regência correta. O certo é: alheio a, capaz de, orgulho do filho, obediente às ordens."
+  },
+  {
+    "id": "por36",
+    "discipline": "portugues",
+    "topic": "Regência nominal",
+    "text": "Na frase 'A Guarda é responsável ___ segurança dos bairros e o comandante está ciente ___ riscos', completam corretamente as lacunas:",
+    "options": [
+      "pela – dos",
+      "da – com os",
+      "com a – nos",
+      "na – dos",
+      "para a – em os"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Responsável pela' e 'ciente dos' são as regências nominais corretas: responsável por algo, ciente de algo."
+  },
+  {
+    "id": "por37",
+    "discipline": "portugues",
+    "topic": "Semântica",
+    "text": "A frase AMBÍGUA é:",
+    "options": [
+      "O guarda viu o suspeito com o binóculo.",
+      "O guarda prendeu o ladrão na praça.",
+      "O comandante leu o relatório ontem.",
+      "A viatura parou em frente ao quartel.",
+      "Ele entregou o documento ao secretário."
+    ],
+    "correctIndex": 0,
+    "explanation": "Há ambiguidade: não se sabe se o binóculo estava com o guarda ou com o suspeito. Nas demais, o sentido é único."
+  },
+  {
+    "id": "por38",
+    "discipline": "portugues",
+    "topic": "Semântica",
+    "text": "Assinale a frase em que há ambiguidade:",
+    "options": [
+      "O guarda prendeu o ladrão na praça.",
+      "A irmã da vizinha que mora no centro veio nos visitar.",
+      "O comandante leu o relatório ontem.",
+      "A viatura parou em frente ao quartel.",
+      "Ele entregou o documento ao secretário."
+    ],
+    "correctIndex": 1,
+    "explanation": "Não fica claro se quem mora no centro é a irmã ou a vizinha: a oração 'que mora no centro' pode se referir às duas. É a ambiguidade estrutural."
+  },
+  {
+    "id": "por39",
+    "discipline": "portugues",
+    "topic": "Interpretação de texto",
+    "text": "Leia: 'A Guarda Municipal de Imperatriz atua no patrulhamento preventivo das praças, escolas e prédios públicos, além de apoiar outros órgãos de segurança. Seu trabalho é ostensivo e comunitário, voltado à proteção do patrimônio público e à sensação de segurança da população.' De acordo com o texto, é correto afirmar que a Guarda Municipal:",
+    "options": [
+      "atua apenas em investigações criminais.",
+      "faz patrulhamento preventivo e protege o patrimônio público.",
+      "substitui a Polícia Civil nas investigações.",
+      "atua somente dentro dos prédios públicos.",
+      "não realiza patrulhamento ostensivo."
+    ],
+    "correctIndex": 1,
+    "explanation": "O texto afirma o patrulhamento preventivo de praças, escolas e prédios públicos e a proteção do patrimônio público, com trabalho ostensivo e comunitário."
+  },
+  {
+    "id": "por40",
+    "discipline": "portugues",
+    "topic": "Coesão textual",
+    "text": "Em 'A prova terá 80 questões. Por isso, o candidato deve organizar o tempo de estudo.', a expressão 'por isso' estabelece relação de:",
+    "options": [
+      "conclusão",
+      "oposição",
+      "adição",
+      "tempo",
+      "comparação"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Por isso' retoma a informação anterior e introduz uma conclusão/consequência dela: é um conector conclusivo."
+  },
+  {
+    "id": "por41",
+    "discipline": "portugues",
+    "topic": "Tipologia textual",
+    "text": "Um artigo de opinião que defende a ampliação do efetivo da Guarda Municipal é um texto predominantemente:",
+    "options": [
+      "narrativo",
+      "descritivo",
+      "argumentativo",
+      "injuntivo",
+      "lírico"
+    ],
+    "correctIndex": 2,
+    "explanation": "O artigo de opinião apresenta uma tese e argumentos para defendê-la: predomina a tipologia argumentativa (dissertativa-argumentativa)."
+  },
+  {
+    "id": "por42",
+    "discipline": "portugues",
+    "topic": "Variação linguística",
+    "text": "As formas 'mandioca', 'macaxeira' e 'aipim', usadas em diferentes regiões do Brasil para o mesmo alimento, ilustram a variação linguística:",
+    "options": [
+      "regional",
+      "histórica",
+      "social",
+      "situacional",
+      "estilística"
+    ],
+    "correctIndex": 0,
+    "explanation": "A variação é regional (diatópica): a mesma coisa recebe nomes diferentes conforme a região do país."
+  },
+  {
+    "id": "por43",
+    "discipline": "portugues",
+    "topic": "Classes de palavras",
+    "text": "Na frase 'Dois guardas patrulhavam a praça', a palavra 'dois' é um:",
+    "options": [
+      "artigo",
+      "numeral",
+      "pronome",
+      "adjetivo",
+      "advérbio"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Dois' indica quantidade exata: numeral cardinal."
+  },
+  {
+    "id": "por44",
+    "discipline": "portugues",
+    "topic": "Período composto",
+    "text": "Em 'Quando a sirene tocou, os guardas se posicionaram', a oração introduzida por 'quando' é subordinada adverbial:",
+    "options": [
+      "causal",
+      "temporal",
+      "concessiva",
+      "final",
+      "condicional"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Quando' indica o momento em que a ação ocorreu: oração subordinada adverbial temporal."
+  },
+  {
+    "id": "por45",
+    "discipline": "portugues",
+    "topic": "Concordância nominal",
+    "text": "Em qual frase a concordância nominal está CORRETA?",
+    "options": [
+      "Os relatórios seguem anexo ao ofício.",
+      "As viaturas estavam prontas para a ronda.",
+      "As ruas estavam limpo após a chuva.",
+      "A prova e o gabarito foram divulgado ontem.",
+      "Os dois guardas estava atentos ao plantão."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Prontas' concorda com 'viaturas' (feminino plural). O certo é: seguem anexos, limpas, divulgados, estavam atentos."
+  },
+  {
+    "id": "por46",
+    "discipline": "portugues",
+    "topic": "Figuras de linguagem",
+    "text": "Em 'Esperei mil anos pelo resultado do concurso', a figura de linguagem é:",
+    "options": [
+      "metáfora",
+      "hipérbole",
+      "eufemismo",
+      "ironia",
+      "antítese"
+    ],
+    "correctIndex": 1,
+    "explanation": "Há exagero intencional ('mil anos') para enfatizar a demora: hipérbole."
+  },
+  {
+    "id": "por47",
+    "discipline": "portugues",
+    "topic": "Semântica",
+    "text": "O sinônimo mais adequado de 'zeloso' é:",
+    "options": [
+      "negligente",
+      "diligente",
+      "descuidado",
+      "lento",
+      "distraído"
+    ],
+    "correctIndex": 1,
+    "explanation": "Zeloso é quem tem zelo, cuidado e dedicação: diligente."
+  },
+  {
+    "id": "por48",
+    "discipline": "portugues",
+    "topic": "Semântica",
+    "text": "O antônimo de 'assíduo' é:",
+    "options": [
+      "presente",
+      "pontual",
+      "faltoso",
+      "dedicado",
+      "aplicado"
+    ],
+    "correctIndex": 2,
+    "explanation": "Assíduo é quem comparece com frequência; seu oposto é faltoso, quem falta com frequência."
+  },
+  {
+    "id": "por49",
+    "discipline": "portugues",
+    "topic": "Semântica",
+    "text": "A palavra 'canto' (lugar e ação de cantar) exemplifica:",
+    "options": [
+      "sinonímia",
+      "antonímia",
+      "homonímia",
+      "paronímia",
+      "polissemia"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mesma grafia e pronúncia, sentidos diferentes e sem relação de origem: homonímia."
+  },
+  {
+    "id": "por50",
+    "discipline": "portugues",
+    "topic": "Parônimos",
+    "text": "Complete: 'Quem ___ a lei terá a pena ___ pelo juiz.'",
+    "options": [
+      "infringir – infligida",
+      "infligir – infringida",
+      "infringir – infringida",
+      "infligir – infligida",
+      "infrigir – infligida"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Infringir' é violar a lei; 'infligir' é aplicar (a pena). São parônimos: grafia parecida, sentidos diferentes."
+  },
+  {
+    "id": "por51",
+    "discipline": "portugues",
+    "topic": "Semântica",
+    "text": "A palavra 'folha' exemplifica polissemia em:",
+    "options": [
+      "A folha da árvore caiu e ele escreveu na folha de papel.",
+      "A folha do caderno está em branco.",
+      "Ele colheu uma folha de alface para o almoço.",
+      "A folha da porta rangeu durante a noite.",
+      "Ela virou a folha do livro para continuar a leitura."
+    ],
+    "correctIndex": 0,
+    "explanation": "Polissemia: uma só palavra com vários sentidos relacionados — 'folha' como parte da planta e como folha de papel. Nas demais, há um só sentido."
+  },
+  {
+    "id": "por52",
+    "discipline": "portugues",
+    "topic": "Semântica",
+    "text": "Usa a linguagem em sentido CONOTATIVO a frase:",
+    "options": [
+      "Ele é um leão na defesa da cidade.",
+      "O leão dormia na jaula do zoológico.",
+      "A viatura tem quatro pneus novos.",
+      "O relatório tem dez páginas.",
+      "A praça fica no centro da cidade."
+    ],
+    "correctIndex": 0,
+    "explanation": "Conotação é o sentido figurado: ninguém é literalmente um leão; a frase expressa bravura. Nas demais, o sentido é literal (denotativo)."
+  },
+  {
+    "id": "por53",
+    "discipline": "portugues",
+    "topic": "Pontuação",
+    "text": "Em qual alternativa a pontuação está CORRETA?",
+    "options": [
+      "Imperatriz, segunda maior cidade do Maranhão, fica às margens do rio Tocantins.",
+      "Imperatriz segunda maior cidade do Maranhão, fica às margens do rio Tocantins.",
+      "Imperatriz, segunda maior cidade do Maranhão fica, às margens do rio Tocantins.",
+      "Imperatriz segunda maior, cidade do Maranhão fica às margens do rio Tocantins.",
+      "Imperatriz, segunda maior cidade do Maranhão, fica às margens, do rio Tocantins."
+    ],
+    "correctIndex": 0,
+    "explanation": "O aposto 'segunda maior cidade do Maranhão' deve ficar entre vírgulas."
+  },
+  {
+    "id": "por54",
+    "discipline": "portugues",
+    "topic": "Ortografia",
+    "text": "Em qual alternativa a palavra está grafada CORRETAMENTE?",
+    "options": [
+      "previlégio",
+      "privilégio",
+      "privelégio",
+      "previlegio",
+      "privilêgio"
+    ],
+    "correctIndex": 1,
+    "explanation": "A grafia correta é 'privilégio', com 'i' depois do 'v' e acento agudo no 'e'."
+  },
+  {
+    "id": "por55",
+    "discipline": "portugues",
+    "topic": "Acentuação",
+    "text": "Em qual alternativa a palavra está acentuada CORRETAMENTE?",
+    "options": [
+      "taxi",
+      "táxi",
+      "táxí",
+      "taxí",
+      "tâxi"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Táxi' é paroxítona terminada em ditongo oral e mantém o acento agudo."
+  },
+  {
+    "id": "por56",
+    "discipline": "portugues",
+    "topic": "Crase",
+    "text": "Assinale a frase em que o uso da crase está CORRETO:",
+    "options": [
+      "Chegaremos às 8 horas da manhã.",
+      "Vamos à partir das 9h.",
+      "Ele saiu à pé para o trabalho.",
+      "Chegou à tempo para a prova.",
+      "Fui à Imperatriz no fim de semana."
+    ],
+    "correctIndex": 0,
+    "explanation": "Há crase antes de horas determinadas ('às 8 horas'). Não há crase em 'a partir', 'a pé', 'a tempo' nem antes de nome de cidade sem artigo."
+  },
+  {
+    "id": "por57",
+    "discipline": "portugues",
+    "topic": "Formação de palavras",
+    "text": "A palavra 'guarda-chuva' é formada por:",
+    "options": [
+      "derivação prefixal",
+      "derivação sufixal",
+      "composição por justaposição",
+      "composição por aglutinação",
+      "derivação regressiva"
+    ],
+    "correctIndex": 2,
+    "explanation": "Duas palavras se unem sem perda de sons (guarda + chuva), com hífen: composição por justaposição."
+  },
+  {
+    "id": "por58",
+    "discipline": "portugues",
+    "topic": "Sintaxe",
+    "text": "Na frase 'Precisa-se de guardas para a ronda', o sujeito é:",
+    "options": [
+      "simples",
+      "composto",
+      "oculto",
+      "indeterminado",
+      "inexistente"
+    ],
+    "correctIndex": 3,
+    "explanation": "O verbo 'precisar' está na 3ª pessoa do singular com a partícula 'se' (índice de indeterminação do sujeito): sujeito indeterminado."
+  },
+  {
+    "id": "por59",
+    "discipline": "portugues",
+    "topic": "Regência verbal",
+    "text": "A regência do verbo 'namorar' está correta em:",
+    "options": [
+      "Ele namora com a filha do comandante.",
+      "Ele namora a filha do comandante.",
+      "Ele namora da filha do comandante.",
+      "Ele namora na filha do comandante.",
+      "Ele namora pela filha do comandante."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Namorar' é transitivo direto: namora-se alguém, sem preposição."
+  },
+  {
+    "id": "por60",
+    "discipline": "portugues",
+    "topic": "Concordância verbal",
+    "text": "Em qual frase a concordância verbal está CORRETA?",
+    "options": [
+      "Um ou outro guarda faltaram ao plantão.",
+      "Um ou outro guarda faltou ao plantão.",
+      "Um ou outro guardas faltou ao plantão.",
+      "Um ou outros guarda faltou ao plantão.",
+      "Uns ou outro guarda faltou ao plantão."
+    ],
+    "correctIndex": 1,
+    "explanation": "Com 'um ou outro', o verbo fica no singular: 'um ou outro guarda faltou'."
   },
   {
     "id": "inf01",
@@ -750,6 +1200,306 @@
     "explanation": "O SSD usa memória flash, sem discos girando: mais rápido e resistente a impactos."
   },
   {
+    "id": "inf21",
+    "discipline": "informatica",
+    "topic": "Hardware",
+    "text": "Um computador projetado para atender a muitos usuários ao mesmo tempo, fornecendo serviços em rede, é chamado de:",
+    "options": [
+      "notebook",
+      "servidor",
+      "tablet",
+      "smartphone",
+      "desktop"
+    ],
+    "correctIndex": 1,
+    "explanation": "O servidor é o computador que presta serviços (arquivos, e-mail, impressão) a outros computadores da rede."
+  },
+  {
+    "id": "inf22",
+    "discipline": "informatica",
+    "topic": "Hardware",
+    "text": "O conector usado para ligar o monitor ao computador transmitindo vídeo e áudio em alta definição é o:",
+    "options": [
+      "USB",
+      "HDMI",
+      "VGA",
+      "RJ-45",
+      "P2"
+    ],
+    "correctIndex": 1,
+    "explanation": "O HDMI transmite vídeo digital em alta definição e áudio pelo mesmo cabo. O VGA transmite só vídeo analógico."
+  },
+  {
+    "id": "inf23",
+    "discipline": "informatica",
+    "topic": "Sistemas operacionais",
+    "text": "No Windows 11, a ferramenta que mostra os programas em execução e permite encerrar um programa travado é o:",
+    "options": [
+      "Painel de Controle",
+      "Gerenciador de Tarefas",
+      "Explorador de Arquivos",
+      "Prompt de Comando",
+      "Editor de Registro"
+    ],
+    "correctIndex": 1,
+    "explanation": "O Gerenciador de Tarefas (Ctrl+Shift+Esc) lista processos e permite finalizar o programa que não responde."
+  },
+  {
+    "id": "inf24",
+    "discipline": "informatica",
+    "topic": "Sistemas operacionais",
+    "text": "No Windows 11, a conta que pode instalar programas e alterar configurações do sistema é a conta de:",
+    "options": [
+      "convidado",
+      "padrão",
+      "administrador",
+      "visitante",
+      "limitada"
+    ],
+    "correctIndex": 2,
+    "explanation": "A conta de administrador tem permissões elevadas; a conta padrão só usa o computador, sem instalar programas nem mudar configurações do sistema."
+  },
+  {
+    "id": "inf25",
+    "discipline": "informatica",
+    "topic": "Sistemas operacionais",
+    "text": "O utilitário do Windows que remove arquivos temporários e libera espaço em disco é a:",
+    "options": [
+      "Desfragmentador de Disco",
+      "Limpeza de Disco",
+      "Gerenciador de Dispositivos",
+      "Editor de Registro",
+      "Prompt de Comando"
+    ],
+    "correctIndex": 1,
+    "explanation": "A Limpeza de Disco apaga arquivos temporários, lixeira e outros itens desnecessários, liberando espaço de armazenamento."
+  },
+  {
+    "id": "inf26",
+    "discipline": "informatica",
+    "topic": "Suítes de aplicativos",
+    "text": "No Microsoft Word e no LibreOffice Writer, o recurso que aplica formatação padronizada a títulos e textos do documento é o uso de:",
+    "options": [
+      "estilos",
+      "planilhas",
+      "macros",
+      "fórmulas",
+      "hiperlinks"
+    ],
+    "correctIndex": 0,
+    "explanation": "Os estilos (Título 1, Título 2, Normal etc.) padronizam a formatação e permitem criar o sumário automático do documento."
+  },
+  {
+    "id": "inf27",
+    "discipline": "informatica",
+    "topic": "Suítes de aplicativos",
+    "text": "No Microsoft PowerPoint e no LibreOffice Impress, o efeito de passagem entre um slide e outro é chamado de:",
+    "options": [
+      "animação",
+      "transição",
+      "tema",
+      "layout",
+      "formatação condicional"
+    ],
+    "correctIndex": 1,
+    "explanation": "Transição é o efeito entre slides; animação é o efeito aplicado a objetos dentro de um slide."
+  },
+  {
+    "id": "inf28",
+    "discipline": "informatica",
+    "topic": "Redes",
+    "text": "A principal diferença entre uma rede cabeada e uma rede wireless é que a rede wireless:",
+    "options": [
+      "é mais rápida que qualquer rede cabeada",
+      "usa ondas de rádio e dispensa cabos",
+      "só funciona com fibra óptica",
+      "não precisa de roteador",
+      "usa cabos coaxiais"
+    ],
+    "correctIndex": 1,
+    "explanation": "A rede wireless (Wi-Fi) transmite os dados por ondas de rádio, sem cabos entre o dispositivo e o ponto de acesso."
+  },
+  {
+    "id": "inf29",
+    "discipline": "informatica",
+    "topic": "Redes",
+    "text": "Em uma rede cabeada, o cabo mais comum para conectar o computador ao roteador, com conector RJ-45, é o de:",
+    "options": [
+      "par trançado",
+      "coaxial",
+      "fibra óptica",
+      "HDMI",
+      "USB"
+    ],
+    "correctIndex": 0,
+    "explanation": "O cabo de par trançado (UTP, categorias 5e/6) com conector RJ-45 é o padrão das redes locais cabeadas."
+  },
+  {
+    "id": "inf30",
+    "discipline": "informatica",
+    "topic": "Redes",
+    "text": "O protocolo que garante a navegação segura em sites, com os dados criptografados, é o:",
+    "options": [
+      "HTTP",
+      "HTTPS",
+      "FTP",
+      "SMTP",
+      "DNS"
+    ],
+    "correctIndex": 1,
+    "explanation": "O HTTPS é o HTTP com criptografia (cadeado no navegador): protege os dados trocados com o site."
+  },
+  {
+    "id": "inf31",
+    "discipline": "informatica",
+    "topic": "Redes",
+    "text": "O serviço responsável por traduzir nomes de sites (como www.exemplo.com) em endereços IP é o:",
+    "options": [
+      "DHCP",
+      "DNS",
+      "FTP",
+      "HTTP",
+      "SMTP"
+    ],
+    "correctIndex": 1,
+    "explanation": "O DNS (Sistema de Nomes de Domínio) funciona como uma agenda: transforma o nome do site no endereço IP do servidor."
+  },
+  {
+    "id": "inf32",
+    "discipline": "informatica",
+    "topic": "Internet",
+    "text": "Em um mecanismo de busca, colocar a expressão entre aspas, como \"guarda municipal imperatriz\", serve para:",
+    "options": [
+      "buscar a expressão exata",
+      "excluir palavras da busca",
+      "buscar em outro idioma",
+      "limitar a busca a imagens",
+      "acelerar a busca"
+    ],
+    "correctIndex": 0,
+    "explanation": "As aspas fazem o buscador retornar páginas que contêm exatamente aquela sequência de palavras, nessa ordem."
+  },
+  {
+    "id": "inf33",
+    "discipline": "informatica",
+    "topic": "Internet",
+    "text": "Para que outros computadores da mesma rede acessem uma pasta do seu computador, é preciso:",
+    "options": [
+      "compartilhar a pasta e definir as permissões de acesso",
+      "apagar a pasta",
+      "compactar a pasta em ZIP",
+      "renomear a pasta",
+      "mover a pasta para a lixeira"
+    ],
+    "correctIndex": 0,
+    "explanation": "O compartilhamento em rede libera a pasta para outros usuários, e as permissões definem quem pode ler ou alterar os arquivos."
+  },
+  {
+    "id": "inf34",
+    "discipline": "informatica",
+    "topic": "Internet",
+    "text": "No WhatsApp, as mensagens entre dois usuários são protegidas por:",
+    "options": [
+      "criptografia de ponta a ponta",
+      "senha do Wi-Fi",
+      "antivírus",
+      "firewall",
+      "backup automático"
+    ],
+    "correctIndex": 0,
+    "explanation": "A criptografia de ponta a ponta garante que só o remetente e o destinatário leiam o conteúdo da conversa."
+  },
+  {
+    "id": "inf35",
+    "discipline": "informatica",
+    "topic": "Internet",
+    "text": "O Google Meet é uma ferramenta usada principalmente para:",
+    "options": [
+      "edição de planilhas",
+      "videoconferências e reuniões online",
+      "armazenamento de fotos",
+      "criação de sites",
+      "envio de SMS"
+    ],
+    "correctIndex": 1,
+    "explanation": "O Google Meet é o serviço de videoconferência do Google, citado no edital entre as ferramentas de comunicação."
+  },
+  {
+    "id": "inf36",
+    "discipline": "informatica",
+    "topic": "Internet",
+    "text": "São exemplos de redes sociais:",
+    "options": [
+      "Instagram, Facebook e X",
+      "Word, Excel e PowerPoint",
+      "Chrome, Edge e Firefox",
+      "Windows, Linux e Android",
+      "Gmail, Outlook e Yahoo"
+    ],
+    "correctIndex": 0,
+    "explanation": "Instagram, Facebook e X são redes sociais. As demais opções são suítes de escritório, navegadores, sistemas operacionais e serviços de e-mail."
+  },
+  {
+    "id": "inf37",
+    "discipline": "informatica",
+    "topic": "Internet",
+    "text": "O Microsoft 365 Online e o Google Workspace permitem:",
+    "options": [
+      "criar e editar documentos no navegador, com colaboração em tempo real",
+      "instalar o Windows",
+      "formatar o disco",
+      "criar redes Wi-Fi",
+      "editar vídeos offline"
+    ],
+    "correctIndex": 0,
+    "explanation": "As suítes online funcionam no navegador, sem instalação, e várias pessoas podem editar o mesmo documento ao mesmo tempo."
+  },
+  {
+    "id": "inf38",
+    "discipline": "informatica",
+    "topic": "Internet",
+    "text": "No Google Workspace, o aplicativo de planilhas online equivalente ao Excel é o:",
+    "options": [
+      "Google Documentos",
+      "Google Planilhas",
+      "Google Apresentações",
+      "Google Formulários",
+      "Google Agenda"
+    ],
+    "correctIndex": 1,
+    "explanation": "Google Planilhas (Google Sheets) é o editor de planilhas do Google Workspace; Documentos é texto e Apresentações é slides."
+  },
+  {
+    "id": "inf39",
+    "discipline": "informatica",
+    "topic": "Internet",
+    "text": "No Google Agenda, é possível:",
+    "options": [
+      "criar eventos e receber lembretes de compromissos",
+      "editar vídeos",
+      "programar impressões",
+      "criar planilhas de cálculo",
+      "enviar fax"
+    ],
+    "correctIndex": 0,
+    "explanation": "O Google Agenda organiza compromissos: cria eventos com data e hora, envia lembretes e permite compartilhar agendas."
+  },
+  {
+    "id": "inf40",
+    "discipline": "informatica",
+    "topic": "Internet",
+    "text": "O Google Formulários é usado principalmente para:",
+    "options": [
+      "criar questionários e coletar respostas online",
+      "fazer videochamadas",
+      "editar imagens",
+      "navegar anonimamente",
+      "gerenciar senhas"
+    ],
+    "correctIndex": 0,
+    "explanation": "O Google Formulários cria pesquisas e questionários pela web e reúne as respostas automaticamente em planilha."
+  },
+  {
     "id": "log01",
     "discipline": "logica",
     "topic": "Lógica proposicional",
@@ -783,16 +1533,16 @@
     "id": "log03",
     "discipline": "logica",
     "topic": "Porcentagem",
-    "text": "Um salário de R$ 2.800,00 recebe aumento de 10%. O novo valor é:",
+    "text": "Um salário de R$ 2.000,00 recebe aumento de 10%. O novo valor é:",
     "options": [
-      "R$ 2.880,00",
-      "R$ 3.000,00",
-      "R$ 3.080,00",
-      "R$ 3.280,00",
-      "R$ 2.900,00"
+      "R$ 2.100,00",
+      "R$ 2.200,00",
+      "R$ 2.020,00",
+      "R$ 2.500,00",
+      "R$ 2.050,00"
     ],
-    "correctIndex": 2,
-    "explanation": "10% de 2.800 = 280. Novo salário: 2.800 + 280 = 3.080."
+    "correctIndex": 1,
+    "explanation": "10% de 2.000 = 200. Novo salário: 2.000 + 200 = 2.200."
   },
   {
     "id": "log04",
@@ -917,17 +1667,17 @@
   {
     "id": "log12",
     "discipline": "logica",
-    "topic": "Sequências",
-    "text": "O próximo número da sequência 2, 6, 12, 20, 30, ... é:",
+    "topic": "Análise combinatória",
+    "text": "De quantas maneiras 3 guardas podem ocupar 3 postos distintos de patrulha, escolhidos entre 5 guardas?",
     "options": [
-      "36",
-      "40",
-      "42",
-      "44",
-      "48"
+      "10",
+      "15",
+      "30",
+      "60",
+      "120"
     ],
-    "correctIndex": 2,
-    "explanation": "Diferenças: 4, 6, 8, 10, próxima 12 → 30+12 = 42. (É n×(n+1).)"
+    "correctIndex": 3,
+    "explanation": "É um arranjo: a ordem importa, pois os postos são distintos. A(5,3) = 5 × 4 × 3 = 60."
   },
   {
     "id": "log13",
@@ -960,10 +1710,220 @@
     "explanation": "Na disjunção, se um lado é falso e o todo é verdadeiro, o outro lado é verdadeiro."
   },
   {
-    "id": "imp01",
+    "id": "log15",
+    "discipline": "logica",
+    "topic": "Lógica proposicional",
+    "text": "Um candidato afirma: 'Todo guarda bom é alto; João é alto; logo, João é um bom guarda.' O erro desse raciocínio é a falácia da:",
+    "options": [
+      "apelo à autoridade",
+      "afirmação do consequente",
+      "generalização apressada",
+      "falso dilema",
+      "ataque pessoal"
+    ],
+    "correctIndex": 1,
+    "explanation": "De 'se é bom, então é alto' e 'João é alto' não se conclui que João é bom: afirmar o consequente não garante o antecedente."
+  },
+  {
+    "id": "log16",
+    "discipline": "logica",
+    "topic": "Análise combinatória",
+    "text": "Uma senha é formada por 2 letras (26 opções cada) seguidas de 2 algarismos (10 opções cada). O número de senhas possíveis é:",
+    "options": [
+      "5.200",
+      "6.760",
+      "67.600",
+      "676.000",
+      "2.600"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pelo princípio multiplicativo: 26 × 26 × 10 × 10 = 67.600 senhas."
+  },
+  {
+    "id": "log17",
+    "discipline": "logica",
+    "topic": "Análise combinatória",
+    "text": "Em uma escala, 4 viaturas serão distribuídas entre 6 postos de patrulha, uma viatura por posto. O número de distribuições possíveis é:",
+    "options": [
+      "15",
+      "24",
+      "120",
+      "360",
+      "720"
+    ],
+    "correctIndex": 3,
+    "explanation": "É um arranjo, pois a ordem (qual viatura em qual posto) importa: A(6,4) = 6 × 5 × 4 × 3 = 360."
+  },
+  {
+    "id": "log18",
+    "discipline": "logica",
+    "topic": "Aritmética",
+    "text": "A Guarda recebeu 240 coletes para distribuir igualmente entre 8 equipes. Cada equipe recebe:",
+    "options": [
+      "24 coletes",
+      "28 coletes",
+      "30 coletes",
+      "32 coletes",
+      "40 coletes"
+    ],
+    "correctIndex": 2,
+    "explanation": "240 ÷ 8 = 30 coletes por equipe."
+  },
+  {
+    "id": "log19",
+    "discipline": "logica",
+    "topic": "Aritmética",
+    "text": "A razão entre guardas em patrulha e guardas em folga é de 3 para 2. Se há 30 guardas em patrulha, os de folga são:",
+    "options": [
+      "10",
+      "15",
+      "20",
+      "25",
+      "45"
+    ],
+    "correctIndex": 2,
+    "explanation": "3 está para 2 assim como 30 está para x: 30 ÷ 3 = 10 por parte; 2 × 10 = 20 guardas em folga."
+  },
+  {
+    "id": "log20",
+    "discipline": "logica",
+    "topic": "Aritmética",
+    "text": "Em uma turma, a proporção de aprovados para reprovados é de 5 para 3. Se 40 candidatos foram aprovados, o total de candidatos é:",
+    "options": [
+      "56",
+      "60",
+      "64",
+      "72",
+      "80"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cada parte vale 40 ÷ 5 = 8 candidatos. Total: (5 + 3) × 8 = 64 candidatos."
+  },
+  {
+    "id": "log21",
+    "discipline": "logica",
+    "topic": "Regra de três",
+    "text": "Se 6 guardas constroem 2 guaritas em 4 dias, quantos dias 4 guardas levariam para construir 3 guaritas, no mesmo ritmo?",
+    "options": [
+      "6 dias",
+      "8 dias",
+      "9 dias",
+      "12 dias",
+      "18 dias"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cada guarita exige 6 × 4 ÷ 2 = 12 guardas-dias. Para 3 guaritas: 36 guardas-dias; com 4 guardas: 36 ÷ 4 = 9 dias."
+  },
+  {
+    "id": "log22",
+    "discipline": "logica",
+    "topic": "Regra de três",
+    "text": "5 viaturas consomem 100 litros de combustível em 4 dias de patrulha. Quantos litros 8 viaturas consumiriam em 6 dias, no mesmo ritmo?",
+    "options": [
+      "150 litros",
+      "200 litros",
+      "240 litros",
+      "300 litros",
+      "400 litros"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cada viatura consome 100 ÷ (5 × 4) = 5 litros por dia. Para 8 viaturas em 6 dias: 8 × 6 × 5 = 240 litros."
+  },
+  {
+    "id": "log23",
+    "discipline": "logica",
+    "topic": "Geometria",
+    "text": "Uma caixa d'água cúbica de aresta 2 m tem volume de:",
+    "options": [
+      "4 m³",
+      "6 m³",
+      "8 m³",
+      "12 m³",
+      "16 m³"
+    ],
+    "correctIndex": 2,
+    "explanation": "Volume do cubo = aresta³ = 2 × 2 × 2 = 8 m³."
+  },
+  {
+    "id": "log24",
+    "discipline": "logica",
+    "topic": "Geometria",
+    "text": "Um reservatório retangular mede 5 m de comprimento, 4 m de largura e 3 m de altura. Seu volume é:",
+    "options": [
+      "12 m³",
+      "30 m³",
+      "48 m³",
+      "60 m³",
+      "120 m³"
+    ],
+    "correctIndex": 3,
+    "explanation": "Volume do paralelepípedo = comprimento × largura × altura = 5 × 4 × 3 = 60 m³."
+  },
+  {
+    "id": "log25",
+    "discipline": "logica",
+    "topic": "Conjuntos",
+    "text": "Seja U o conjunto dos 80 candidatos de um concurso. O conjunto A dos aprovados na 1ª fase tem 50 elementos. O complemento de A em U tem:",
+    "options": [
+      "20 elementos",
+      "25 elementos",
+      "30 elementos",
+      "50 elementos",
+      "80 elementos"
+    ],
+    "correctIndex": 2,
+    "explanation": "O complemento reúne os elementos de U que não estão em A: 80 − 50 = 30."
+  },
+  {
+    "id": "log26",
+    "discipline": "logica",
+    "topic": "Conjuntos",
+    "text": "O conjunto A = {2, 4, 6, 8, 10} e o conjunto B = {6, 8, 10, 12}. A cardinalidade de A ∪ B é:",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "9"
+    ],
+    "correctIndex": 2,
+    "explanation": "A ∪ B = {2, 4, 6, 8, 10, 12}, que tem 6 elementos. A cardinalidade é o número de elementos do conjunto."
+  },
+  {
+    "id": "log27",
+    "discipline": "logica",
+    "topic": "Lógica proposicional",
+    "text": "O candidato disse: 'Ou você apoia a ampliação da Guarda, ou você é contra a segurança da cidade.' Esse raciocínio apresenta a falácia do:",
+    "options": [
+      "falso dilema",
+      "apelo à autoridade",
+      "generalização apressada",
+      "ataque pessoal",
+      "apelo à emoção"
+    ],
+    "correctIndex": 0,
+    "explanation": "O falso dilema reduz as opções a duas, como se não existissem outras posições possíveis (apoiar a ampliação de outra forma, discordar do projeto sem ser contra a segurança etc.)."
+  },
+  {
+    "id": "log28",
+    "discipline": "logica",
+    "topic": "Lógica proposicional",
+    "text": "Sabe-se que: 'Se o candidato estuda o edital, então ele conhece a distribuição da prova.' E que o candidato estudou o edital. Logo:",
+    "options": [
+      "ele não conhece a distribuição da prova",
+      "ele foi aprovado no concurso",
+      "ele conhece a distribuição da prova",
+      "nada se pode concluir",
+      "ele não estudou o edital"
+    ],
+    "correctIndex": 2,
+    "explanation": "É o modus ponens: afirmado o antecedente ('estudou o edital'), afirma-se o consequente ('conhece a distribuição da prova')."
+  },
+  {
+    "correctIndex": 0,
     "discipline": "imperatriz",
-    "topic": "História",
-    "text": "Imperatriz foi fundada em 16 de julho de 1852 por:",
+    "explanation": "A fundação, em 16/07/1852, é atribuída a Frei Manoel Procópio do Coração de Maria (IBGE/Prefeitura).",
+    "id": "imp01",
     "options": [
       "Frei Manoel Procópio do Coração de Maria",
       "Dom Pedro II",
@@ -971,14 +1931,14 @@
       "Juscelino Kubitschek",
       "Bandeirantes paulistas em 1658"
     ],
-    "correctIndex": 0,
-    "explanation": "A fundação, em 16/07/1852, é atribuída a Frei Manoel Procópio do Coração de Maria (IBGE/Prefeitura)."
+    "text": "Imperatriz foi fundada em 16 de julho de 1852 por:",
+    "topic": "História"
   },
   {
-    "id": "imp02",
+    "correctIndex": 1,
     "discipline": "imperatriz",
-    "topic": "História",
-    "text": "O nome 'Imperatriz' foi dado em homenagem a:",
+    "explanation": "A Vila de Imperatriz (1856) homenageou Teresa Cristina, esposa de Dom Pedro II.",
+    "id": "imp02",
     "options": [
       "Imperatriz Leopoldina",
       "Imperatriz Teresa Cristina",
@@ -986,14 +1946,14 @@
       "Princesa Isabel",
       "Imperatriz do Tocantins"
     ],
-    "correctIndex": 1,
-    "explanation": "A Vila de Imperatriz (1856) homenageou Teresa Cristina, esposa de Dom Pedro II."
+    "text": "O nome 'Imperatriz' foi dado em homenagem a:",
+    "topic": "História"
   },
   {
-    "id": "imp03",
+    "correctIndex": 0,
     "discipline": "imperatriz",
-    "topic": "História",
-    "text": "Antes de se chamar Imperatriz, a povoação era conhecida como:",
+    "explanation": "O nome inicial foi Colônia Militar/Povoação de Santa Tereza (Teresa) do Tocantins.",
+    "id": "imp03",
     "options": [
       "Santa Teresa do Tocantins",
       "Vila Nova do Grajaú",
@@ -1001,14 +1961,14 @@
       "Santa Rita do Tocantins",
       "Colônia do Tocantins"
     ],
-    "correctIndex": 0,
-    "explanation": "O nome inicial foi Colônia Militar/Povoação de Santa Tereza (Teresa) do Tocantins."
+    "text": "Antes de se chamar Imperatriz, a povoação era conhecida como:",
+    "topic": "História"
   },
   {
-    "id": "imp04",
+    "correctIndex": 2,
     "discipline": "imperatriz",
-    "topic": "História",
-    "text": "Imperatriz foi elevada à categoria de cidade em:",
+    "explanation": "A elevação a cidade ocorreu em 22/04/1924, no governo Godofredo Viana.",
+    "id": "imp04",
     "options": [
       "1852",
       "1856",
@@ -1016,14 +1976,14 @@
       "1958",
       "1988"
     ],
-    "correctIndex": 2,
-    "explanation": "A elevação a cidade ocorreu em 22/04/1924, no governo Godofredo Viana."
+    "text": "Imperatriz foi elevada à categoria de cidade em:",
+    "topic": "História"
   },
   {
-    "id": "imp05",
+    "correctIndex": 2,
     "discipline": "imperatriz",
-    "topic": "Geografia",
-    "text": "O rio que banha Imperatriz e faz divisa com o estado do Tocantins é o:",
+    "explanation": "Imperatriz fica na margem direita do rio Tocantins, na divisa com o estado do Tocantins.",
+    "id": "imp05",
     "options": [
       "Rio Itapecuru",
       "Rio Mearim",
@@ -1031,14 +1991,14 @@
       "Rio Parnaíba",
       "Rio Grajaú"
     ],
-    "correctIndex": 2,
-    "explanation": "Imperatriz fica na margem direita do rio Tocantins, na divisa com o estado do Tocantins."
+    "text": "O rio que banha Imperatriz e faz divisa com o estado do Tocantins é o:",
+    "topic": "Geografia"
   },
   {
-    "id": "imp06",
+    "correctIndex": 2,
     "discipline": "imperatriz",
-    "topic": "Geografia",
-    "text": "A rodovia Belém–Brasília, cuja construção a partir de 1958 impulsionou o crescimento de Imperatriz, é a:",
+    "explanation": "A BR-010 (Belém–Brasília) corta Imperatriz e tirou a cidade do isolamento.",
+    "id": "imp06",
     "options": [
       "BR-222",
       "BR-226",
@@ -1046,14 +2006,14 @@
       "BR-316",
       "BR-135"
     ],
-    "correctIndex": 2,
-    "explanation": "A BR-010 (Belém–Brasília) corta Imperatriz e tirou a cidade do isolamento."
+    "text": "A rodovia Belém–Brasília, cuja construção a partir de 1958 impulsionou o crescimento de Imperatriz, é a:",
+    "topic": "Geografia"
   },
   {
-    "id": "imp07",
+    "correctIndex": 0,
     "discipline": "imperatriz",
-    "topic": "Dados do IBGE",
-    "text": "Segundo o IBGE, o gentílico de quem nasce em Imperatriz é:",
+    "explanation": "Gentílico oficial: imperatrizense (IBGE Cidades).",
+    "id": "imp07",
     "options": [
       "imperatrizense",
       "imperatrizano",
@@ -1061,14 +2021,14 @@
       "tocantinense",
       "imperatrizista"
     ],
-    "correctIndex": 0,
-    "explanation": "Gentílico oficial: imperatrizense (IBGE Cidades)."
+    "text": "Segundo o IBGE, o gentílico de quem nasce em Imperatriz é:",
+    "topic": "Dados do IBGE"
   },
   {
-    "id": "imp08",
+    "correctIndex": 1,
     "discipline": "imperatriz",
-    "topic": "Dados do IBGE",
-    "text": "A população de Imperatriz no Censo 2022, segundo o IBGE, foi de:",
+    "explanation": "Censo 2022: 273.110 pessoas (IBGE).",
+    "id": "imp08",
     "options": [
       "159.000 habitantes",
       "273.110 habitantes",
@@ -1076,14 +2036,14 @@
       "1.000.000 de habitantes",
       "98.500 habitantes"
     ],
-    "correctIndex": 1,
-    "explanation": "Censo 2022: 273.110 pessoas (IBGE)."
+    "text": "A população de Imperatriz no Censo 2022, segundo o IBGE, foi de:",
+    "topic": "Dados do IBGE"
   },
   {
-    "id": "imp09",
+    "correctIndex": 2,
     "discipline": "imperatriz",
-    "topic": "Geografia",
-    "text": "Segundo o IBGE, o bioma predominante em Imperatriz é:",
+    "explanation": "Bioma predominante: Cerrado (IBGE, Biomas 2024), em área de transição.",
+    "id": "imp09",
     "options": [
       "Amazônia",
       "Caatinga",
@@ -1091,14 +2051,14 @@
       "Pantanal",
       "Mata Atlântica"
     ],
-    "correctIndex": 2,
-    "explanation": "Bioma predominante: Cerrado (IBGE, Biomas 2024), em área de transição."
+    "text": "Segundo o IBGE, o bioma predominante em Imperatriz é:",
+    "topic": "Geografia"
   },
   {
-    "id": "imp10",
+    "correctIndex": 1,
     "discipline": "imperatriz",
-    "topic": "Geografia",
-    "text": "Imperatriz está localizada em qual mesorregião do Maranhão?",
+    "explanation": "Mesorregião do Oeste Maranhense; microrregião de Imperatriz (IBGE).",
+    "id": "imp10",
     "options": [
       "Norte Maranhense",
       "Oeste Maranhense",
@@ -1106,14 +2066,14 @@
       "Leste Maranhense",
       "Sul Maranhense"
     ],
-    "correctIndex": 1,
-    "explanation": "Mesorregião do Oeste Maranhense; microrregião de Imperatriz (IBGE)."
+    "text": "Imperatriz está localizada em qual mesorregião do Maranhão?",
+    "topic": "Geografia"
   },
   {
-    "id": "imp11",
+    "correctIndex": 0,
     "discipline": "imperatriz",
-    "topic": "História",
-    "text": "Um dos títulos pelos quais Imperatriz é conhecida é:",
+    "explanation": "Entre os títulos: Princesa do Tocantins, Portal da Amazônia e Capital Brasileira da Energia.",
+    "id": "imp11",
     "options": [
       "Princesa do Tocantins",
       "Cidade das Mangueiras",
@@ -1121,14 +2081,14 @@
       "Porta do Sertão",
       "Cidade do Sol"
     ],
-    "correctIndex": 0,
-    "explanation": "Entre os títulos: Princesa do Tocantins, Portal da Amazônia e Capital Brasileira da Energia."
+    "text": "Um dos títulos pelos quais Imperatriz é conhecida é:",
+    "topic": "História"
   },
   {
-    "id": "imp12",
+    "correctIndex": 1,
     "discipline": "imperatriz",
-    "topic": "Economia",
-    "text": "No Maranhão, Imperatriz é considerada:",
+    "explanation": "É o segundo maior centro do Maranhão e polo do sudoeste maranhense, norte do Tocantins e sul do Pará.",
+    "id": "imp12",
     "options": [
       "o menor centro populacional do estado",
       "o segundo maior centro econômico, político, cultural e populacional do estado",
@@ -1136,14 +2096,14 @@
       "um município sem atividade comercial relevante",
       "o maior porto do estado"
     ],
-    "correctIndex": 1,
-    "explanation": "É o segundo maior centro do Maranhão e polo do sudoeste maranhense, norte do Tocantins e sul do Pará."
+    "text": "No Maranhão, Imperatriz é considerada:",
+    "topic": "Economia"
   },
   {
-    "id": "imp13",
+    "correctIndex": 1,
     "discipline": "imperatriz",
-    "topic": "Dados do IBGE",
-    "text": "O aniversário do município de Imperatriz é comemorado em:",
+    "explanation": "Aniversário em 16 de julho, data da fundação em 1852.",
+    "id": "imp13",
     "options": [
       "22 de abril",
       "16 de julho",
@@ -1151,14 +2111,14 @@
       "7 de setembro",
       "28 de julho"
     ],
-    "correctIndex": 1,
-    "explanation": "Aniversário em 16 de julho, data da fundação em 1852."
+    "text": "O aniversário do município de Imperatriz é comemorado em:",
+    "topic": "Dados do IBGE"
   },
   {
-    "id": "imp14",
+    "correctIndex": 1,
     "discipline": "imperatriz",
-    "topic": "Geografia",
-    "text": "Além da BR-010, quais rodovias federais são citadas como acesso a Imperatriz?",
+    "explanation": "Acesso rodoviário: BR-010, BR-226 e BR-222, além da ferrovia Norte-Sul.",
+    "id": "imp14",
     "options": [
       "BR-316 e BR-135",
       "BR-226 e BR-222",
@@ -1166,14 +2126,14 @@
       "BR-101 e BR-116",
       "BR-402 e BR-343"
     ],
-    "correctIndex": 1,
-    "explanation": "Acesso rodoviário: BR-010, BR-226 e BR-222, além da ferrovia Norte-Sul."
+    "text": "Além da BR-010, quais rodovias federais são citadas como acesso a Imperatriz?",
+    "topic": "Geografia"
   },
   {
-    "id": "imp15",
+    "correctIndex": 2,
     "discipline": "imperatriz",
-    "topic": "Dados do IBGE",
-    "text": "A área territorial de Imperatriz, segundo o IBGE, é de aproximadamente:",
+    "explanation": "Área de 1.369,039 km² (IBGE, 2025).",
+    "id": "imp15",
     "options": [
       "369 km²",
       "869 km²",
@@ -1181,14 +2141,14 @@
       "3.690 km²",
       "13.690 km²"
     ],
-    "correctIndex": 2,
-    "explanation": "Área de 1.369,039 km² (IBGE, 2025)."
+    "text": "A área territorial de Imperatriz, segundo o IBGE, é de aproximadamente:",
+    "topic": "Dados do IBGE"
   },
   {
-    "id": "imp16",
+    "correctIndex": 2,
     "discipline": "imperatriz",
-    "topic": "Dados do IBGE",
-    "text": "O IDHM de Imperatriz (2010), segundo o IBGE, é:",
+    "explanation": "IDHM 2010 = 0,731, faixa de alto desenvolvimento humano.",
+    "id": "imp16",
     "options": [
       "0,531",
       "0,631",
@@ -1196,8 +2156,248 @@
       "0,831",
       "0,931"
     ],
+    "text": "O IDHM de Imperatriz (2010), segundo o IBGE, é:",
+    "topic": "Dados do IBGE"
+  },
+  {
+    "id": "imp17",
+    "discipline": "imperatriz",
+    "topic": "Política",
+    "text": "Quem é o prefeito de Imperatriz no mandato 2025–2028?",
+    "options": [
+      "Assis Ramos",
+      "Rildo de Oliveira Amaral",
+      "Mariana Carvalho",
+      "Gabriel Araújo",
+      "Carlos Hermes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rildo de Oliveira Amaral (PP) foi eleito em 2024 e assumiu a Prefeitura em 1º de janeiro de 2025, com mandato até 31 de dezembro de 2028."
+  },
+  {
+    "id": "imp18",
+    "discipline": "imperatriz",
+    "topic": "Política",
+    "text": "A Câmara Municipal de Imperatriz é composta por quantos vereadores na legislatura 2025–2028?",
+    "options": [
+      "9 vereadores",
+      "13 vereadores",
+      "17 vereadores",
+      "21 vereadores",
+      "25 vereadores"
+    ],
+    "correctIndex": 3,
+    "explanation": "A Câmara Municipal de Imperatriz tem 21 vereadores, eleitos em 2024 para a 20ª legislatura (2025–2028)."
+  },
+  {
+    "id": "imp19",
+    "discipline": "imperatriz",
+    "topic": "Economia",
+    "text": "O PIB de Imperatriz em 2023, segundo o IBGE, foi de aproximadamente:",
+    "options": [
+      "R$ 950 milhões",
+      "R$ 2,8 bilhões",
+      "R$ 5,1 bilhões",
+      "R$ 9,5 bilhões",
+      "R$ 21 bilhões"
+    ],
+    "correctIndex": 3,
+    "explanation": "O PIB de Imperatriz em 2023 foi de R$ 9,48 bilhões (IBGE), o segundo maior do Maranhão, atrás apenas de São Luís."
+  },
+  {
+    "id": "imp20",
+    "discipline": "imperatriz",
+    "topic": "Economia",
+    "text": "O PIB per capita de Imperatriz em 2023, segundo o IBGE, foi de:",
+    "options": [
+      "R$ 12.400,00",
+      "R$ 21.600,00",
+      "R$ 34.695,92",
+      "R$ 48.900,00",
+      "R$ 57.200,00"
+    ],
     "correctIndex": 2,
-    "explanation": "IDHM 2010 = 0,731, faixa de alto desenvolvimento humano."
+    "explanation": "PIB per capita de Imperatriz em 2023: R$ 34.695,92 (IBGE, PIB dos Municípios)."
+  },
+  {
+    "id": "imp21",
+    "discipline": "imperatriz",
+    "topic": "Economia",
+    "text": "A maior parte da mão de obra ativa de Imperatriz é absorvida por quais setores?",
+    "options": [
+      "mineração e siderurgia",
+      "comércio e serviços",
+      "pesca e extrativismo",
+      "indústria têxtil e calçadista",
+      "turismo e hotelaria"
+    ],
+    "correctIndex": 1,
+    "explanation": "Imperatriz é um entreposto comercial e de serviços: a maior parte da mão de obra ativa trabalha no comércio e nos serviços, abastecendo mercados num raio de cerca de 400 km."
+  },
+  {
+    "id": "imp22",
+    "discipline": "imperatriz",
+    "topic": "Geografia",
+    "text": "Segundo a Prefeitura de Imperatriz, o município faz limite com os municípios maranhenses de:",
+    "options": [
+      "Cidelândia, São Francisco do Brejão, João Lisboa, Davinópolis e Governador Edison Lobão",
+      "Açailândia, Buriticupu, Bom Jesus das Selvas e Itinga do Maranhão",
+      "São Luís, Paço do Lumiar, São José de Ribamar e Raposa",
+      "Balsas, Riachão, Carolina e Estreito",
+      "Porto Franco, Estreito, São João do Paraíso e Campestre do Maranhão"
+    ],
+    "correctIndex": 0,
+    "explanation": "Segundo a Prefeitura, Imperatriz limita-se com Cidelândia, São Francisco do Brejão, João Lisboa, Davinópolis e Governador Edison Lobão, além do estado do Tocantins, do outro lado do rio Tocantins."
+  },
+  {
+    "id": "imp23",
+    "discipline": "imperatriz",
+    "topic": "Geografia",
+    "text": "O clima de Imperatriz é tropical, quente e úmido, com duas estações bem definidas. A estação das chuvas vai de:",
+    "options": [
+      "maio a novembro",
+      "dezembro a abril",
+      "janeiro a junho",
+      "agosto a dezembro",
+      "junho a outubro"
+    ],
+    "correctIndex": 1,
+    "explanation": "Segundo a Prefeitura, a estação das chuvas vai de dezembro a abril e a estação seca, de maio a novembro. A temperatura média gira em torno de 29 °C."
+  },
+  {
+    "id": "imp24",
+    "discipline": "imperatriz",
+    "topic": "Geografia",
+    "text": "Além do rio Tocantins, o município de Imperatriz é banhado por vários riachos. São exemplos deles:",
+    "options": [
+      "Cacau, Bacuri, Santa Teresa e Capivara",
+      "Itapecuru, Mearim e Grajaú",
+      "Parnaíba, Balsas e Tocantinzinho",
+      "Pindaré, Gurupi e Maracaçumé",
+      "Munim, Preguiças e Periá"
+    ],
+    "correctIndex": 0,
+    "explanation": "Imperatriz é banhada pelo rio Tocantins e pelos riachos Cacau, Bacuri, Santa Teresa, Capivara, Barra Grande, Cinzeiro, Angical, Grotão do Basílio e Saranzal."
+  },
+  {
+    "id": "imp25",
+    "discipline": "imperatriz",
+    "topic": "Geografia",
+    "text": "Além das rodovias BR-010, BR-226 e BR-222, Imperatriz conta com qual ferrovia em sua infraestrutura de transportes?",
+    "options": [
+      "Estrada de Ferro Carajás",
+      "Ferrovia Norte-Sul",
+      "Ferrovia Transnordestina",
+      "Ferrovia Centro-Atlântica",
+      "Ferrovia do Aço"
+    ],
+    "correctIndex": 1,
+    "explanation": "A Ferrovia Norte-Sul passa por Imperatriz e, com a BR-010 e o rio Tocantins, compõe a infraestrutura logística da região. A Estrada de Ferro Carajás passa por Açailândia, a cerca de 67 km."
+  },
+  {
+    "id": "imp26",
+    "discipline": "imperatriz",
+    "topic": "Demografia",
+    "text": "A densidade demográfica de Imperatriz no Censo 2022, segundo o IBGE, foi de:",
+    "options": [
+      "19,49 hab/km²",
+      "99,49 hab/km²",
+      "199,49 hab/km²",
+      "299,49 hab/km²",
+      "499,49 hab/km²"
+    ],
+    "correctIndex": 2,
+    "explanation": "Densidade demográfica de Imperatriz no Censo 2022: 199,49 habitantes por km² (273.110 habitantes em 1.369,039 km²)."
+  },
+  {
+    "id": "imp27",
+    "discipline": "imperatriz",
+    "topic": "Demografia",
+    "text": "Segundo a estimativa do IBGE para 2026, a população de Imperatriz é de aproximadamente:",
+    "options": [
+      "186.383 habitantes",
+      "236.383 habitantes",
+      "286.383 habitantes",
+      "336.383 habitantes",
+      "386.383 habitantes"
+    ],
+    "correctIndex": 2,
+    "explanation": "População estimada de Imperatriz em 2026: 286.383 habitantes (IBGE). No Censo 2022 eram 273.110."
+  },
+  {
+    "id": "imp28",
+    "discipline": "imperatriz",
+    "topic": "Demografia",
+    "text": "Entre os Censos de 2010 e 2022, a população de Imperatriz passou de:",
+    "options": [
+      "147.505 para 173.110 habitantes",
+      "197.505 para 223.110 habitantes",
+      "247.505 para 273.110 habitantes",
+      "297.505 para 323.110 habitantes",
+      "347.505 para 373.110 habitantes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Imperatriz tinha 247.505 habitantes no Censo 2010 e 273.110 no Censo 2022 (IBGE), um crescimento de cerca de 25,6 mil habitantes."
+  },
+  {
+    "id": "imp29",
+    "discipline": "imperatriz",
+    "topic": "Cultura",
+    "text": "Quais são duas das principais manifestações culturais e festas populares de Imperatriz?",
+    "options": [
+      "Bumba Meu Boi e São João",
+      "Carnaval de rua e Oktoberfest",
+      "Festa da Uva e Festa do Peão",
+      "Congada e Festa do Divino de Pirenópolis",
+      "Círio de Nazaré e Festa de Iemanjá"
+    ],
+    "correctIndex": 0,
+    "explanation": "De maio a junho começam as apresentações do Bumba Meu Boi, maior herança cultural do Maranhão, e os meses de junho e julho são de São João, festa popular do Nordeste."
+  },
+  {
+    "id": "imp30",
+    "discipline": "imperatriz",
+    "topic": "Cultura",
+    "text": "A Festa do Divino Espírito Santo, celebrada em Imperatriz, é uma festa tradicional de caráter:",
+    "options": [
+      "indígena",
+      "afro-baiano",
+      "católico, com procissões e rituais comunitários",
+      "protestante",
+      "espírita"
+    ],
+    "correctIndex": 2,
+    "explanation": "A Festa do Divino Espírito Santo é uma festa tradicional católica, com procissões e rituais comunitários, parte do calendário religioso e cultural de Imperatriz."
+  },
+  {
+    "id": "imp31",
+    "discipline": "imperatriz",
+    "topic": "Política",
+    "text": "Imperatriz é a cidade-sede de qual região metropolitana?",
+    "options": [
+      "Região Metropolitana de São Luís",
+      "Região Metropolitana do Sudoeste Maranhense",
+      "Região Metropolitana do Vale do Itapecuru",
+      "Região Metropolitana do Leste Maranhense",
+      "Região Metropolitana do Tocantins"
+    ],
+    "correctIndex": 1,
+    "explanation": "Imperatriz é sede da Região Metropolitana do Sudoeste Maranhense (RMSM), criada pela Lei Complementar Estadual nº 89, de 17 de novembro de 2005."
+  },
+  {
+    "id": "imp32",
+    "discipline": "imperatriz",
+    "topic": "Geografia",
+    "text": "Segundo a Prefeitura de Imperatriz, a distância do município até São Luís, capital do Maranhão, é de aproximadamente:",
+    "options": [
+      "229,5 km",
+      "429,5 km",
+      "629,5 km",
+      "829,5 km",
+      "1.029,5 km"
+    ],
+    "correctIndex": 2,
+    "explanation": "Imperatriz fica a 629,5 km de São Luís, segundo a Prefeitura Municipal."
   },
   {
     "id": "esp01",
@@ -1497,7 +2697,7 @@
       "solicitação da imprensa"
     ],
     "correctIndex": 1,
-    "explanation": "Art. 244 do CPP: busca pessoal independe de mandado quando há fundada suspeita (e nos casos de prisão e busca domiciliar)."
+    "explanation": "Art. 244 do CPP: a busca pessoal independe de mandado no caso de prisão ou quando houver fundada suspeita de que a pessoa esteja na posse de arma proibida ou de objetos ou papéis que constituam corpo de delito, ou quando a medida for determinada no curso de busca domiciliar."
   },
   {
     "id": "esp21",
@@ -1752,7 +2952,7 @@
       "crimes de trânsito culposos"
     ],
     "correctIndex": 1,
-    "explanation": "Art. 2º da Lei 8.072/90 e art. 5º, XLIII, da CF: tortura, tráfico de drogas e terrorismo são equiparados a hediondos."
+    "explanation": "A equiparação está no art. 5º, XLIII, da Constituição Federal: a tortura, o tráfico ilícito de entorpecentes e drogas afins e o terrorismo são equiparados a crimes hediondos. O rol do art. 1º da Lei 8.072/1990 não os lista como hediondos; a equiparação decorre da Constituição."
   },
   {
     "id": "esp38",
@@ -2158,5 +3358,1445 @@
     ],
     "correctIndex": 0,
     "explanation": "Art. 9º: decretar prisão/medida de privação de liberdade manifestamente ilegal."
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "ADIs 5.948/DF e 5.538/DF: inconstitucional a restrição ao porte de arma de fogo por integrantes das guardas municipais fundada exclusivamente no número de habitantes do município, por violação à isonomia e à razoabilidade.",
+    "id": "esp65",
+    "options": [
+      "o número de habitantes do município",
+      "a falta de curso de formação",
+      "a ausência de corregedoria",
+      "o tempo de serviço do guarda",
+      "a inexistência de convênio com a Polícia Federal"
+    ],
+    "text": "Nas ADIs nº 5.948/DF e nº 5.538/DF, o STF declarou inconstitucional a restrição ao porte de arma de fogo por guardas municipais fundada exclusivamente em:",
+    "topic": "Jurisprudência STF"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "O STF entendeu que o critério populacional exclusivo para restringir o porte de arma das guardas municipais viola a isonomia e a razoabilidade.",
+    "id": "esp66",
+    "options": [
+      "a isonomia e a razoabilidade",
+      "o direito ao voto",
+      "a liberdade de expressão",
+      "o princípio da anterioridade penal",
+      "a separação entre Igreja e Estado"
+    ],
+    "text": "Segundo a jurisprudência do STF nas ADIs 5.948/DF e 5.538/DF, a restrição ao porte de arma por guardas municipais com base apenas na população do município viola:",
+    "topic": "Jurisprudência STF"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "ADI 7.717/DF: válidas as regras legais que condicionam a concessão do porte funcional de arma de fogo aos integrantes das guardas municipais à formação funcional em estabelecimento de ensino de atividade policial e à existência de mecanismos de fiscalização e controle interno, sob supervisão do Ministério da Justiça.",
+    "id": "esp67",
+    "options": [
+      "formação funcional em estabelecimento de ensino de atividade policial e mecanismos de fiscalização e controle interno, sob supervisão do Ministério da Justiça",
+      "pagamento de taxa anual à Polícia Federal",
+      "autorização do prefeito do município",
+      "tempo mínimo de 10 anos de serviço",
+      "aprovação em curso de direito"
+    ],
+    "text": "Na ADI nº 7.717/DF, o STF considerou válidas as regras que condicionam o porte funcional de arma de fogo aos guardas municipais a:",
+    "topic": "Jurisprudência STF"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "ADI 7.717/DF: não houve extensão automática do porte funcional a todo o território nacional. O porte funcional é concedido nos limites territoriais do Estado em que o guarda exerce a função (Decreto 11.615/2023, art. 57, II).",
+    "id": "esp68",
+    "options": [
+      "foi estendido automaticamente a todo o território nacional",
+      "não foi estendido automaticamente a todo o território nacional",
+      "passou a valer apenas nas capitais",
+      "foi proibido em todo o país",
+      "depende apenas de decisão do prefeito"
+    ],
+    "text": "Na ADI 7.717/DF, o STF decidiu que o porte funcional de arma de fogo dos guardas municipais:",
+    "topic": "Jurisprudência STF"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Art. 15 do CP: no arrependimento eficaz, quem impede voluntariamente que o resultado se produza só responde pelos atos já praticados.",
+    "id": "esp69",
+    "options": [
+      "pelo crime consumado",
+      "apenas pelos atos já praticados",
+      "pelo crime tentado",
+      "pela pena do crime consumado reduzida à metade",
+      "por nenhum crime"
+    ],
+    "text": "O agente que, após esgotar os atos de execução, impede voluntariamente que o resultado do crime se produza, responde:",
+    "topic": "Direito Penal"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Art. 15 do CP: o agente que, voluntariamente, desiste de prosseguir na execução ou impede que o resultado se produza, só responde pelos atos já praticados.",
+    "id": "esp70",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "text": "A desistência voluntária e o arrependimento eficaz estão previstos no Código Penal, no artigo:",
+    "topic": "Direito Penal"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Art. 16 do CP: nos crimes cometidos sem violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa, até o recebimento da denúncia ou da queixa, por ato voluntário do agente, a pena será reduzida de um a dois terços.",
+    "id": "esp71",
+    "options": [
+      "com violência ou grave ameaça à pessoa",
+      "sem violência ou grave ameaça à pessoa",
+      "contra a Administração Pública",
+      "na forma tentada",
+      "por funcionário público"
+    ],
+    "text": "O arrependimento posterior (art. 16 do CP) exige que o crime tenha sido cometido:",
+    "topic": "Direito Penal"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Art. 16 do CP: no arrependimento posterior, a pena será reduzida de um a dois terços.",
+    "id": "esp72",
+    "options": [
+      "extinta",
+      "reduzida de um a dois terços",
+      "reduzida à metade, no máximo",
+      "substituída por multa",
+      "mantida integralmente"
+    ],
+    "text": "No arrependimento posterior, reparado o dano ou restituída a coisa até o recebimento da denúncia, a pena é:",
+    "topic": "Direito Penal"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 17 do CP: crime impossível — não se pune a tentativa quando, por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar-se o crime.",
+    "id": "esp73",
+    "options": [
+      "impossível",
+      "tentado",
+      "consumado",
+      "culposo",
+      "preterdoloso"
+    ],
+    "text": "Não se pune a tentativa quando, por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar-se o crime. Essa hipótese é o crime:",
+    "topic": "Direito Penal"
+  },
+  {
+    "correctIndex": 2,
+    "discipline": "especificos",
+    "explanation": "Art. 17 do CP: há crime impossível quando o objeto é absolutamente impróprio — no caso, a vítima já estava morta, de modo que o homicídio não poderia se consumar.",
+    "id": "esp74",
+    "options": [
+      "homicídio consumado",
+      "homicídio tentado",
+      "crime impossível, por absoluta impropriedade do objeto",
+      "lesão corporal",
+      "desistência voluntária"
+    ],
+    "text": "Atirar em um cadáver, acreditando que a vítima está viva, configura:",
+    "topic": "Direito Penal"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 18, I, do CP: doloso quando o agente quis o resultado ou assumiu o risco de produzi-lo (dolo direto e dolo eventual).",
+    "id": "esp75",
+    "options": [
+      "quis o resultado ou assumiu o risco de produzi-lo",
+      "agiu com imprudência, negligência ou imperícia",
+      "não previu o resultado previsível",
+      "agiu por erro de tipo",
+      "praticou o fato sob coação irresistível"
+    ],
+    "text": "Segundo o art. 18 do Código Penal, diz-se o crime doloso quando o agente:",
+    "topic": "Direito Penal"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Art. 18, II, do CP: culposo quando o agente deu causa ao resultado por imprudência, negligência ou imperícia.",
+    "id": "esp76",
+    "options": [
+      "dolo direto ou eventual",
+      "imprudência, negligência ou imperícia",
+      "estado de necessidade",
+      "legítima defesa",
+      "exercício regular de direito"
+    ],
+    "text": "A culpa, no art. 18, II, do Código Penal, caracteriza-se quando o agente dá causa ao resultado por:",
+    "topic": "Direito Penal"
+  },
+  {
+    "correctIndex": 2,
+    "discipline": "especificos",
+    "explanation": "Art. 171 do CP: estelionato — obter, para si ou para outrem, vantagem ilícita, em prejuízo alheio, induzindo ou mantendo alguém em erro, mediante artifício, ardil ou qualquer outro meio fraudulento.",
+    "id": "esp77",
+    "options": [
+      "furto",
+      "roubo",
+      "estelionato",
+      "apropriação indébita",
+      "receptação"
+    ],
+    "text": "Obter vantagem ilícita, em prejuízo alheio, induzindo alguém em erro mediante artifício ou ardil, configura o crime de:",
+    "topic": "Direito Penal"
+  },
+  {
+    "correctIndex": 2,
+    "discipline": "especificos",
+    "explanation": "Art. 168 do CP: apropriação indébita — apropriar-se de coisa alheia móvel, de que tem a posse ou a detenção. Difere do furto, em que não há posse prévia legítima da coisa.",
+    "id": "esp78",
+    "options": [
+      "furto",
+      "estelionato",
+      "apropriação indébita",
+      "roubo",
+      "peculato"
+    ],
+    "text": "Apropriar-se de coisa alheia móvel de que tem a posse ou a detenção, como o agente que fica com um objeto que lhe foi confiado, configura:",
+    "topic": "Direito Penal"
+  },
+  {
+    "correctIndex": 2,
+    "discipline": "especificos",
+    "explanation": "Art. 316 do CP: concussão — exigir, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida. Na corrupção passiva (art. 317), o agente solicita ou recebe; na concussão, ele exige.",
+    "id": "esp79",
+    "options": [
+      "corrupção passiva",
+      "peculato",
+      "concussão",
+      "prevaricação",
+      "advocacia administrativa"
+    ],
+    "text": "Exigir vantagem indevida em razão da função pública configura o crime de:",
+    "topic": "Direito Penal"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 320 do CP: condescendência criminosa — deixar o funcionário, por indulgência, de responsabilizar subordinado que cometeu infração no exercício do cargo ou, quando lhe falte competência, não levar o fato ao conhecimento da autoridade competente.",
+    "id": "esp80",
+    "options": [
+      "condescendência criminosa",
+      "prevaricação",
+      "peculato",
+      "corrupção ativa",
+      "violação de sigilo funcional"
+    ],
+    "text": "Deixar o funcionário público, por indulgência, de responsabilizar subordinado que cometeu infração no exercício do cargo configura:",
+    "topic": "Direito Penal"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 283 do CPP: ninguém poderá ser preso senão em flagrante delito ou por ordem escrita e fundamentada da autoridade judiciária competente, em decorrência de sentença condenatória transitada em julgado ou, no curso da investigação ou do processo, em virtude de prisão temporária ou prisão preventiva.",
+    "id": "esp81",
+    "options": [
+      "em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente",
+      "por ordem verbal de qualquer autoridade policial",
+      "por decisão do prefeito municipal",
+      "mediante requerimento do Ministério Público, sem decisão judicial",
+      "por determinação da corregedoria da guarda municipal"
+    ],
+    "text": "Segundo o art. 283 do Código de Processo Penal, ninguém poderá ser preso senão:",
+    "topic": "Processo Penal"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 286 do CPP: o mandado de prisão designará a pessoa, que tiver de ser presa, pelo nome, alcunha ou sinais característicos, e mencionará a infração penal que motivar a prisão, declarando ainda o valor da fiança arbitrada, quando afiançável a infração. O mandado pode ser cumprido em qualquer parte do território nacional (art. 289-A).",
+    "id": "esp82",
+    "options": [
+      "a pessoa a ser presa, pelo nome, alcunha ou sinais característicos, e a infração penal que motiva a prisão",
+      "apenas o nome do juiz que o expediu",
+      "o valor da fiança em todos os casos, mesmo nos crimes inafiançáveis",
+      "o endereço da vítima",
+      "o nome do advogado do preso"
+    ],
+    "text": "O mandado de prisão, segundo o art. 286 do CPP, deve indicar, entre outros requisitos:",
+    "topic": "Processo Penal"
+  },
+  {
+    "correctIndex": 3,
+    "discipline": "especificos",
+    "explanation": "Art. 319 do CPP: comparecimento periódico em juízo, proibição de acesso a determinados lugares, proibição de manter contato com pessoa determinada, proibição de ausentar-se da comarca, recolhimento domiciliar no período noturno, suspensão do exercício de função pública, internação provisória, fiança e monitoração eletrônica. A prisão preventiva não é medida diversa da prisão.",
+    "id": "esp83",
+    "options": [
+      "comparecimento periódico em juízo",
+      "proibição de ausentar-se da comarca",
+      "monitoração eletrônica",
+      "prisão preventiva",
+      "recolhimento domiciliar no período noturno"
+    ],
+    "text": "As medidas cautelares diversas da prisão estão previstas no art. 319 do CPP. São exemplos dessas medidas, EXCETO:",
+    "topic": "Processo Penal"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 282, § 6º, do CPP: a prisão preventiva somente será determinada quando não for cabível a sua substituição por outra medida cautelar.",
+    "id": "esp84",
+    "options": [
+      "não for cabível a sua substituição por outra medida cautelar menos gravosa",
+      "o crime for hediondo, em qualquer hipótese",
+      "o acusado for reincidente, ainda que haja medida menos gravosa",
+      "houver requerimento da vítima",
+      "o juiz entender conveniente, sem fundamentação"
+    ],
+    "text": "Segundo o art. 282 do CPP, as medidas cautelares devem observar a necessidade e a adequação, e a prisão preventiva somente será decretada quando:",
+    "topic": "Processo Penal"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Art. 291 do CTB: aos crimes cometidos na direção de veículos automotores aplicam-se as normas gerais do Código Penal e do Código de Processo Penal, se o capítulo dos crimes de trânsito não dispuser de modo diverso, bem como a Lei nº 9.099/1995, no que couber.",
+    "id": "esp85",
+    "options": [
+      "apenas o Código de Trânsito, com exclusão de qualquer outra lei",
+      "as normas gerais do Código Penal e do Código de Processo Penal, bem como a Lei nº 9.099/1995, no que couber",
+      "somente a Lei nº 9.099/1995",
+      "apenas o Código Civil",
+      "somente as normas do CONTRAN"
+    ],
+    "text": "Segundo o art. 291 do CTB, aos crimes cometidos na direção de veículos automotores aplicam-se:",
+    "topic": "Crimes de trânsito"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Arts. 292 e 293 do CTB: a suspensão ou a proibição de se obter a permissão ou a habilitação pode ser imposta como penalidade, isolada ou cumulativamente com outras penalidades, e tem duração de 2 meses a 5 anos.",
+    "id": "esp86",
+    "options": [
+      "1 a 6 meses",
+      "2 meses a 5 anos",
+      "6 meses a 3 anos",
+      "1 a 4 anos",
+      "5 a 10 anos"
+    ],
+    "text": "A penalidade de suspensão ou de proibição de se obter a permissão ou a habilitação para dirigir, nos crimes de trânsito, tem duração de:",
+    "topic": "Crimes de trânsito"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Art. 302, caput, do CTB: praticar homicídio culposo na direção de veículo automotor — detenção de 2 a 4 anos e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir. Se o agente conduz sob influência de álcool ou substância psicoativa, a pena passa a ser reclusão de 5 a 8 anos (§ 3º).",
+    "id": "esp87",
+    "options": [
+      "detenção de 6 meses a 1 ano",
+      "detenção de 2 a 4 anos e suspensão ou proibição de se obter a permissão ou a habilitação",
+      "reclusão de 5 a 8 anos em qualquer hipótese",
+      "apenas multa",
+      "detenção de 6 meses a 3 anos"
+    ],
+    "text": "Praticar homicídio culposo na direção de veículo automotor é crime do art. 302 do CTB, com pena de:",
+    "topic": "Crimes de trânsito"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 303, caput, do CTB: lesão corporal culposa na direção de veículo automotor — detenção de 6 meses a 2 anos e suspensão ou proibição de se obter a permissão ou a habilitação. Se o agente conduz sob influência de álcool ou outra substância psicoativa e do crime resultar lesão grave ou gravíssima, a pena é reclusão de 2 a 5 anos (§ 2º).",
+    "id": "esp88",
+    "options": [
+      "detenção de 6 meses a 2 anos e suspensão ou proibição de se obter a permissão ou a habilitação",
+      "detenção de 2 a 4 anos",
+      "reclusão de 5 a 8 anos em qualquer hipótese",
+      "apenas multa",
+      "detenção de 6 meses a 1 ano ou multa"
+    ],
+    "text": "Praticar lesão corporal culposa na direção de veículo automotor é crime do art. 303 do CTB, com pena de:",
+    "topic": "Crimes de trânsito"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 307 do CTB: violar a suspensão ou a proibição de se obter a permissão ou a habilitação para dirigir veículo automotor — detenção de 6 meses a 1 ano e multa, com nova imposição de suspensão ou proibição.",
+    "id": "esp89",
+    "options": [
+      "detenção de 6 meses a 1 ano e multa, com nova imposição de suspensão",
+      "apenas multa",
+      "detenção de 2 a 4 anos",
+      "reclusão de 5 a 8 anos",
+      "advertência por escrito"
+    ],
+    "text": "Violar a suspensão ou a proibição de se obter a permissão ou a habilitação para dirigir veículo automotor é crime do art. 307 do CTB, com pena de:",
+    "topic": "Crimes de trânsito"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 309 do CTB: dirigir veículo automotor, em via pública, sem a devida Permissão para Dirigir ou habilitação ou, ainda, se cassado o direito de dirigir, gerando perigo de dano — detenção de 6 meses a 1 ano ou multa.",
+    "id": "esp90",
+    "options": [
+      "detenção de 6 meses a 1 ano ou multa",
+      "reclusão de 2 a 4 anos",
+      "detenção de 6 meses a 3 anos e multa",
+      "apenas multa administrativa",
+      "detenção de 2 a 5 anos"
+    ],
+    "text": "Dirigir veículo automotor, em via pública, sem a devida permissão para dirigir ou habilitação, gerando perigo de dano, é crime do art. 309 do CTB, com pena de:",
+    "topic": "Crimes de trânsito"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 310 do CTB: permitir, confiar ou entregar a direção de veículo automotor a pessoa não habilitada, com habilitação cassada ou com o direito de dirigir suspenso, ou que, por seu estado de saúde, física ou mental, ou por embriaguez, não esteja em condições de conduzi-lo com segurança — detenção de 6 meses a 1 ano ou multa.",
+    "id": "esp91",
+    "options": [
+      "detenção de 6 meses a 1 ano ou multa",
+      "reclusão de 2 a 4 anos",
+      "apenas multa administrativa",
+      "detenção de 6 meses a 3 anos",
+      "advertência por escrito"
+    ],
+    "text": "Permitir, confiar ou entregar a direção de veículo automotor a pessoa não habilitada, com habilitação cassada ou suspensa, ou que, por seu estado de saúde, não esteja em condições de conduzi-lo com segurança, é crime do art. 310 do CTB, com pena de:",
+    "topic": "Crimes de trânsito"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 311 do CTB: trafegar em velocidade incompatível com a segurança nas proximidades de escolas, hospitais, estações de embarque e desembarque de passageiros, logradouros estreitos, ou onde haja grande movimentação ou concentração de pessoas, gerando perigo de dano — detenção de 6 meses a 1 ano ou multa.",
+    "id": "esp92",
+    "options": [
+      "detenção de 6 meses a 1 ano ou multa",
+      "reclusão de 2 a 4 anos",
+      "detenção de 6 meses a 3 anos e multa",
+      "apenas infração gravíssima",
+      "detenção de 2 a 5 anos"
+    ],
+    "text": "Trafegar em velocidade incompatível com a segurança nas proximidades de escolas, hospitais, estações de embarque e desembarque de passageiros, logradouros estreitos, ou onde haja grande movimentação ou concentração de pessoas, gerando perigo de dano, é crime do art. 311 do CTB, com pena de:",
+    "topic": "Crimes de trânsito"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 312 do CTB: fraude processual relacionada a sinistro de trânsito — inovar artificiosamente o estado de lugar, de coisa ou de pessoa, a fim de induzir a erro o agente policial, o perito ou o juiz — detenção de 6 meses a 1 ano ou multa.",
+    "id": "esp93",
+    "options": [
+      "fraude processual",
+      "falso testemunho",
+      "omissão de socorro",
+      "embriaguez ao volante",
+      "direção perigosa"
+    ],
+    "text": "Inovar artificiosamente, em caso de sinistro automobilístico com vítima, na pendência de procedimento policial, inquérito ou processo penal, o estado de lugar, de coisa ou de pessoa, a fim de induzir a erro o agente policial, o perito ou o juiz, é crime do art. 312 do CTB, chamado de:",
+    "topic": "Crimes de trânsito"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 312-A do CTB: nos crimes dos arts. 302 a 312, a pena restritiva de direitos substitutiva é a prestação de serviço à comunidade ou a entidades públicas, em atividades de atendimento a vítimas de sinistros de trânsito. Já o art. 312-B afasta a substituição prevista no art. 44, I, do CP no homicídio culposo qualificado pelo álcool (art. 302, § 3º) e na lesão grave com álcool (art. 303, § 2º).",
+    "id": "esp94",
+    "options": [
+      "atendimento a vítimas de sinistros de trânsito",
+      "limpeza de vias públicas apenas",
+      "fiscalização de trânsito",
+      "transporte de presos",
+      "manutenção de viaturas"
+    ],
+    "text": "Nos crimes de trânsito dos arts. 302 a 312 do CTB, quando a pena privativa de liberdade for substituída por restritiva de direitos, a substituição será feita por prestação de serviço à comunidade ou a entidades públicas, em atividades de:",
+    "topic": "Crimes de trânsito"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 4º da Lei 13.869/2019: são efeitos da condenação a inabilitação para o exercício de cargo, mandato ou função pública, pelo período de 1 a 5 anos, e a perda do cargo, do mandato ou da função pública.",
+    "id": "esp95",
+    "options": [
+      "a inabilitação para o exercício de cargo, mandato ou função pública, pelo período de 1 a 5 anos",
+      "a perda automática da nacionalidade",
+      "a proibição de votar por 10 anos",
+      "a cassação da aposentadoria em qualquer hipótese",
+      "a prisão perpétua"
+    ],
+    "text": "Entre os efeitos da condenação por crime de abuso de autoridade, previstos no art. 4º da Lei nº 13.869/2019, está:",
+    "topic": "Abuso de autoridade"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 5º da Lei 13.869/2019: penas restritivas de direitos — prestação de serviços à comunidade; suspensão do exercício do cargo, da função ou do mandato, pelo prazo de 1 a 6 meses, com a perda dos vencimentos e das vantagens; e proibição de exercer funções de natureza policial ou militar no Município em que houver praticado o crime e naquele em que residir a vítima, pelo prazo de 1 a 3 anos. O art. 6º prevê ainda que a sentença fixará o valor mínimo para reparação dos danos.",
+    "id": "esp96",
+    "options": [
+      "prestação de serviços à comunidade e suspensão do exercício do cargo, da função ou do mandato, pelo prazo de 1 a 6 meses, com perda dos vencimentos",
+      "trabalho forçado",
+      "banimento do território nacional",
+      "perda de todos os bens",
+      "prestação de serviços à comunidade por 10 anos"
+    ],
+    "text": "As penas restritivas de direitos previstas no art. 5º da Lei nº 13.869/2019 (Abuso de Autoridade) incluem:",
+    "topic": "Abuso de autoridade"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Art. 13 da Lei 13.869/2019: constranger o preso ou o detento, mediante violência, grave ameaça ou redução de sua capacidade de resistência, a exibir-se ou ter seu corpo ou parte dele exibido à curiosidade pública, ou submeter pessoa sob sua guarda ou custódia a vexame ou a constrangimento não autorizado em lei — detenção de 1 a 4 anos e multa.",
+    "id": "esp97",
+    "options": [
+      "9º da Lei 13.869/2019",
+      "13 da Lei 13.869/2019",
+      "15 da Lei 13.869/2019",
+      "22 da Lei 13.869/2019",
+      "38 da Lei 13.869/2019"
+    ],
+    "text": "Constranger o preso ou o detento, mediante violência, grave ameaça ou redução de sua capacidade de resistência, a exibir-se ou ter seu corpo exibido à curiosidade pública é crime de abuso de autoridade previsto no art.:",
+    "topic": "Abuso de autoridade"
+  },
+  {
+    "correctIndex": 2,
+    "discipline": "especificos",
+    "explanation": "Art. 15 da Lei 13.869/2019: constranger a depor, sob ameaça de prisão, pessoa que, em razão de função, ministério, ofício ou profissão, deva guardar segredo ou resguardar sigilo — detenção de 1 a 4 anos e multa.",
+    "id": "esp98",
+    "options": [
+      "9º da Lei 13.869/2019",
+      "13 da Lei 13.869/2019",
+      "15 da Lei 13.869/2019",
+      "25 da Lei 13.869/2019",
+      "38 da Lei 13.869/2019"
+    ],
+    "text": "Constranger a depor, sob ameaça de prisão, pessoa que, em razão de função, ministério, ofício ou profissão, deva guardar segredo ou resguardar sigilo é crime de abuso de autoridade previsto no art.:",
+    "topic": "Abuso de autoridade"
+  },
+  {
+    "correctIndex": 2,
+    "discipline": "especificos",
+    "explanation": "Art. 22 da Lei 13.869/2019: invadir ou adentrar, clandestina ou astuciosamente, ou à revelia da vontade do ocupante, imóvel alheio ou suas dependências, ou nele permanecer nas mesmas condições, sem determinação judicial ou fora das condições estabelecidas em lei — detenção de 1 a 4 anos e multa.",
+    "id": "esp99",
+    "options": [
+      "13 da Lei 13.869/2019",
+      "15 da Lei 13.869/2019",
+      "22 da Lei 13.869/2019",
+      "25 da Lei 13.869/2019",
+      "38 da Lei 13.869/2019"
+    ],
+    "text": "Invadir ou adentrar, clandestina ou astuciosamente, ou à revelia da vontade do ocupante, imóvel alheio ou suas dependências, sem determinação judicial ou fora das condições estabelecidas em lei, é crime de abuso de autoridade previsto no art.:",
+    "topic": "Abuso de autoridade"
+  },
+  {
+    "correctIndex": 2,
+    "discipline": "especificos",
+    "explanation": "Art. 25 da Lei 13.869/2019: obter prova, em procedimento de investigação ou fiscalização, por meio manifestamente ilícito — detenção de 1 a 4 anos e multa.",
+    "id": "esp100",
+    "options": [
+      "15 da Lei 13.869/2019",
+      "22 da Lei 13.869/2019",
+      "25 da Lei 13.869/2019",
+      "38 da Lei 13.869/2019",
+      "9º da Lei 13.869/2019"
+    ],
+    "text": "Obter prova, em procedimento de investigação ou fiscalização, por meio manifestamente ilícito é crime de abuso de autoridade previsto no art.:",
+    "topic": "Abuso de autoridade"
+  },
+  {
+    "correctIndex": 3,
+    "discipline": "especificos",
+    "explanation": "Art. 38 da Lei 13.869/2019: antecipar o responsável pelas investigações, por meio de comunicação, inclusive rede social, atribuição de culpa, antes de concluídas as apurações e formalizada a acusação — detenção de 6 meses a 2 anos e multa.",
+    "id": "esp101",
+    "options": [
+      "9º da Lei 13.869/2019",
+      "13 da Lei 13.869/2019",
+      "25 da Lei 13.869/2019",
+      "38 da Lei 13.869/2019",
+      "não é crime"
+    ],
+    "text": "Antecipar o responsável pelas investigações, por meio de comunicação, inclusive rede social, atribuição de culpa, antes de concluídas as apurações e formalizada a acusação, é crime de abuso de autoridade previsto no art.:",
+    "topic": "Abuso de autoridade"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 9º, § 2º, da Lei 13.675/2018: são integrantes operacionais do SUSP a polícia federal, a polícia rodoviária federal, as polícias civis e militares, os corpos de bombeiros militares, as guardas municipais (inciso VII), os órgãos do sistema penitenciário, os institutos oficiais de criminalística, medicina legal e identificação, entre outros.",
+    "id": "esp102",
+    "options": [
+      "as guardas municipais",
+      "os conselhos de segurança pública",
+      "o Poder Judiciário",
+      "a Ordem dos Advogados do Brasil",
+      "a Defensoria Pública"
+    ],
+    "text": "Segundo o art. 9º, § 2º, da Lei nº 13.675/2018, são integrantes operacionais do SUSP, entre outros:",
+    "topic": "SUSP"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 9º, § 1º, da Lei 13.675/2018: são integrantes estratégicos do SUSP a União, os Estados, o Distrito Federal e os Municípios, por intermédio dos respectivos Poderes Executivos, e os Conselhos de Segurança Pública e Defesa Social dos três entes federados.",
+    "id": "esp103",
+    "options": [
+      "a União, os Estados, o Distrito Federal e os Municípios, por intermédio dos respectivos Poderes Executivos, e os Conselhos de Segurança Pública e Defesa Social",
+      "apenas a Polícia Federal e a Polícia Rodoviária Federal",
+      "somente as guardas municipais",
+      "apenas os corpos de bombeiros militares",
+      "somente os agentes de trânsito"
+    ],
+    "text": "São integrantes estratégicos do SUSP, conforme o art. 9º, § 1º, da Lei nº 13.675/2018:",
+    "topic": "SUSP"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Arts. 12 a 15 da Lei 13.675/2018: os órgãos integrantes do SUSP atuam de forma cooperativa, sistêmica e harmônica, com operações integradas, compartilhamento de informações e inteligência integrada, sob a gestão e o acompanhamento do órgão central (Ministério da Justiça e Segurança Pública).",
+    "id": "esp104",
+    "options": [
+      "operações conjuntas, compartilhamento de informações e inteligência integrada, sob orientação e acompanhamento do órgão central do sistema",
+      "a subordinação das guardas municipais à Polícia Federal",
+      "a extinção das polícias estaduais",
+      "a atuação isolada de cada órgão, sem troca de informações",
+      "a transferência de todas as competências para a União"
+    ],
+    "text": "A atuação integrada dos órgãos do SUSP (arts. 12 a 15 da Lei nº 13.675/2018) compreende:",
+    "topic": "SUSP"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 13 da Lei 13.675/2018: o órgão central do SUSP (Ministério da Justiça e Segurança Pública) deverá orientar e acompanhar as atividades dos órgãos integrados ao sistema, além de promover ações como manter o sistema de informações e coordenar a inteligência integrada.",
+    "id": "esp105",
+    "options": [
+      "orientar e acompanhar as atividades dos órgãos integrados ao sistema",
+      "julgar os crimes praticados por guardas municipais",
+      "expedir mandados de prisão",
+      "legislar sobre direito penal",
+      "nomear os comandantes das guardas municipais"
+    ],
+    "text": "No âmbito do SUSP, cabe ao órgão central do sistema, entre outras atribuições:",
+    "topic": "SUSP"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Arts. 19 a 21 da Lei 13.675/2018: os Conselhos de Segurança Pública e Defesa Social são colegiados de competência consultiva, sugestiva e de acompanhamento social das atividades de segurança pública e defesa social.",
+    "id": "esp106",
+    "options": [
+      "deliberativa e vinculante sobre todos os órgãos do SUSP",
+      "consultiva, sugestiva e de acompanhamento social",
+      "jurisdicional, podendo julgar infrações",
+      "legislativa, podendo criar leis penais",
+      "exclusivamente fiscalizadora das guardas municipais"
+    ],
+    "text": "Os Conselhos de Segurança Pública e Defesa Social, previstos nos arts. 19 a 21 da Lei nº 13.675/2018, têm natureza:",
+    "topic": "SUSP"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 21 da Lei 13.675/2018: os Conselhos são compostos por representantes de cada órgão ou entidade integrante do SUSP, do Poder Judiciário, do Ministério Público, da OAB, da Defensoria Pública, de entidades da sociedade civil e de entidades de profissionais de segurança pública. O mandato dos conselheiros é de 2 anos, admitida uma única recondução ou reeleição.",
+    "id": "esp107",
+    "options": [
+      "do Ministério Público, da Ordem dos Advogados do Brasil, da Defensoria Pública e do Poder Judiciário",
+      "apenas de policiais militares",
+      "somente de vereadores",
+      "apenas de guardas municipais",
+      "somente de deputados federais"
+    ],
+    "text": "Os Conselhos de Segurança Pública e Defesa Social são compostos, conforme o art. 21 da Lei nº 13.675/2018, por representantes, entre outros:",
+    "topic": "SUSP"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 1º da Lei 11.340/2006: a lei cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher, nos termos da Constituição Federal e dos tratados internacionais.",
+    "id": "esp108",
+    "options": [
+      "criar mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher",
+      "regular o trânsito nas vias urbanas",
+      "dispor sobre o porte de arma de fogo",
+      "criar o Sistema Único de Segurança Pública",
+      "regular as guardas municipais"
+    ],
+    "text": "A Lei nº 11.340/2006 (Lei Maria da Penha) foi criada para:",
+    "topic": "Lei Maria da Penha"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 2º da Lei 11.340/2006: toda mulher, independentemente de classe social, raça, etnia, orientação sexual, renda, cultura, nível educacional, idade e religião, goza dos direitos fundamentais inerentes à pessoa humana.",
+    "id": "esp109",
+    "options": [
+      "classe social, raça, etnia, orientação sexual, renda, cultura, nível educacional, idade e religião",
+      "apenas da renda",
+      "apenas da idade",
+      "apenas do estado civil",
+      "apenas da religião"
+    ],
+    "text": "Segundo o art. 2º da Lei Maria da Penha, os direitos fundamentais assegurados à mulher independem de:",
+    "topic": "Lei Maria da Penha"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 8º, I, da Lei 11.340/2006: a política pública visa coibir a violência doméstica por meio de medidas integradas, entre elas a integração operacional do Poder Judiciário, do Ministério Público e da Defensoria Pública com as áreas de segurança pública, assistência social, saúde, educação, trabalho e habitação.",
+    "id": "esp110",
+    "options": [
+      "a integração operacional do Poder Judiciário, do Ministério Público e da Defensoria Pública com as áreas de segurança pública, assistência social, saúde, educação, trabalho e habitação",
+      "a atuação isolada de cada órgão, sem integração",
+      "a proibição de atendimento policial especializado",
+      "a exclusão da Defensoria Pública do atendimento",
+      "a vedação de campanhas educativas sobre o tema"
+    ],
+    "text": "A política pública de enfrentamento à violência doméstica (art. 8º da Lei Maria da Penha) prevê, como medida integrada:",
+    "topic": "Lei Maria da Penha"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 9º, § 2º, II, da Lei 11.340/2006: é assegurada à mulher em situação de violência doméstica a manutenção do vínculo trabalhista, quando necessário o afastamento do local de trabalho, por até 6 meses. O art. 9º prevê ainda acesso prioritário à remoção de servidora pública e garantia de matrícula dos dependentes.",
+    "id": "esp111",
+    "options": [
+      "a manutenção do vínculo trabalhista, quando necessário o afastamento do local de trabalho, por até 6 meses",
+      "a perda automática do emprego",
+      "a proibição de acesso à assistência judiciária",
+      "a transferência compulsória para outro Estado",
+      "a suspensão de todos os seus direitos"
+    ],
+    "text": "À mulher em situação de violência doméstica, o art. 9º da Lei Maria da Penha assegura, entre outras medidas de assistência:",
+    "topic": "Lei Maria da Penha"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 10 da Lei 11.340/2006: na hipótese da iminência ou da prática de violência doméstica e familiar contra a mulher, a autoridade policial que tomar conhecimento da ocorrência adotará, de imediato, as providências legais cabíveis.",
+    "id": "esp112",
+    "options": [
+      "adotar as providências legais cabíveis",
+      "aguardar decisão judicial para agir",
+      "encaminhar a vítima apenas à assistência social",
+      "arquivar a ocorrência sem registro",
+      "ouvir somente o agressor"
+    ],
+    "text": "Na hipótese de iminência ou de prática de violência doméstica, a autoridade policial que tomar conhecimento do fato deverá, conforme o art. 10 da Lei Maria da Penha:",
+    "topic": "Lei Maria da Penha"
+  },
+  {
+    "correctIndex": 2,
+    "discipline": "especificos",
+    "explanation": "Art. 12, III, da Lei 11.340/2006: a autoridade policial deve remeter, no prazo de 48 horas, expediente apartado ao juiz com o pedido da ofendida, para a concessão de medidas protetivas de urgência. A decisão judicial sobre as medidas também ocorre em até 48 horas (art. 18).",
+    "id": "esp113",
+    "options": [
+      "10 da Lei 11.340/2006",
+      "11 da Lei 11.340/2006",
+      "12 da Lei 11.340/2006",
+      "18 da Lei 11.340/2006",
+      "24-A da Lei 11.340/2006"
+    ],
+    "text": "No procedimento de apuração da violência doméstica, a autoridade policial deve remeter ao juiz, no prazo de 48 horas, o expediente com o pedido da ofendida para a concessão de medidas protetivas de urgência. Essa regra está no art.:",
+    "topic": "Lei Maria da Penha"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 11 da Lei 13.022/2014: o exercício das atribuições dos cargos da guarda municipal requer capacitação específica, com matriz curricular compatível com suas atividades.",
+    "id": "esp114",
+    "options": [
+      "capacitação específica, com matriz curricular compatível com suas atividades",
+      "apenas o ensino fundamental completo",
+      "curso superior em direito",
+      "experiência prévia de 5 anos em segurança privada",
+      "aprovação em curso de formação militar"
+    ],
+    "text": "Segundo o art. 11 da Lei nº 13.022/2014, o exercício das atribuições dos cargos da guarda municipal requer:",
+    "topic": "Estatuto Geral das Guardas"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 11, parágrafo único, da Lei 13.022/2014: poderá ser adaptada a matriz curricular nacional para formação em segurança pública, elaborada pela Secretaria Nacional de Segurança Pública (Senasp) do Ministério da Justiça.",
+    "id": "esp115",
+    "options": [
+      "Secretaria Nacional de Segurança Pública (Senasp), do Ministério da Justiça",
+      "Polícia Federal",
+      "Exército Brasileiro",
+      "Conselho Nacional de Educação",
+      "Senado Federal"
+    ],
+    "text": "Para fins da capacitação dos guardas municipais, o art. 11, parágrafo único, da Lei nº 13.022/2014 prevê que poderá ser adaptada a matriz curricular nacional para formação em segurança pública, elaborada por:",
+    "topic": "Estatuto Geral das Guardas"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 13, I, da Lei 13.022/2014: controle interno, exercido por corregedoria, naquelas com efetivo superior a 50 servidores da guarda e em todas as que utilizam arma de fogo, para apurar as infrações disciplinares atribuídas aos integrantes de seu quadro.",
+    "id": "esp116",
+    "options": [
+      "com efetivo superior a 50 servidores e em todas as que utilizam arma de fogo",
+      "com efetivo inferior a 10 servidores",
+      "que não utilizam arma de fogo",
+      "apenas nas capitais",
+      "somente quando houver denúncia do Ministério Público"
+    ],
+    "text": "Segundo o art. 13, I, da Lei nº 13.022/2014, o controle interno das guardas municipais, exercido por corregedoria, é obrigatório nas guardas:",
+    "topic": "Estatuto Geral das Guardas"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Arts. 13, II, e 14 da Lei 13.022/2014: controle externo exercido por ouvidoria, independente em relação à direção da guarda, qualquer que seja o número de servidores, para receber, examinar e encaminhar reclamações, sugestões, elogios e denúncias; e a guarda terá código de conduta próprio, não podendo ficar sujeita a regulamentos disciplinares de natureza militar.",
+    "id": "esp117",
+    "options": [
+      "11 e 12 da Lei 13.022/2014",
+      "13 e 14 da Lei 13.022/2014",
+      "15 e 16 da Lei 13.022/2014",
+      "17 e 18 da Lei 13.022/2014",
+      "19 e 20 da Lei 13.022/2014"
+    ],
+    "text": "O controle externo das guardas municipais é exercido por ouvidoria, independente em relação à direção da guarda, e o código de conduta da guarda deve ser próprio, sendo vedados regulamentos disciplinares de natureza militar. Essas regras estão nos arts.:",
+    "topic": "Estatuto Geral das Guardas"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 15, caput, da Lei 13.022/2014: os cargos em comissão das guardas municipais deverão ser providos por membros efetivos do quadro de carreira do órgão ou entidade. Nos primeiros 4 anos de funcionamento, a guarda poderá ser dirigida por profissional estranho a seus quadros (§ 1º).",
+    "id": "esp118",
+    "options": [
+      "membros efetivos do quadro de carreira do órgão ou entidade",
+      "oficiais da Polícia Militar",
+      "servidores comissionados de livre nomeação, sem vínculo com a carreira",
+      "membros do Poder Judiciário",
+      "servidores de outros municípios"
+    ],
+    "text": "Segundo o art. 15 da Lei nº 13.022/2014, os cargos em comissão das guardas municipais deverão ser providos por:",
+    "topic": "Estatuto Geral das Guardas"
+  },
+  {
+    "correctIndex": 3,
+    "discipline": "especificos",
+    "explanation": "Arts. 16 a 18 da Lei 13.022/2014: porte de arma de fogo conforme previsto em lei (com suspensão por restrição médica, decisão judicial ou justificativa do dirigente); linha 153 e faixa exclusiva de rádio destinadas pela Anatel; e recolhimento à cela isolada dos demais presos antes de condenação definitiva. O uso de denominação idêntica à das forças militares é vedado pelo art. 19.",
+    "id": "esp119",
+    "options": [
+      "porte de arma de fogo, conforme previsto em lei",
+      "linha telefônica de número 153 e faixa exclusiva de frequência de rádio",
+      "recolhimento à cela, isoladamente dos demais presos, quando sujeito à prisão antes de condenação definitiva",
+      "utilização de denominação hierárquica idêntica à das forças militares",
+      "suspensão do porte de arma em razão de restrição médica, decisão judicial ou justificativa do dirigente"
+    ],
+    "text": "São prerrogativas dos guardas municipais, previstas nos arts. 16 a 18 da Lei nº 13.022/2014, EXCETO:",
+    "topic": "Estatuto Geral das Guardas"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 1º do Decreto 11.841/2023: o decreto regulamenta os incisos IV, XIII e XIV do caput e o parágrafo único do art. 5º da Lei nº 13.022/2014, para dispor sobre a cooperação das guardas municipais com os órgãos de segurança pública da União, dos Estados e do Distrito Federal.",
+    "id": "esp120",
+    "options": [
+      "a cooperação das guardas municipais com os órgãos de segurança pública da União, dos Estados e do Distrito Federal",
+      "o plano de cargos e salários das guardas municipais",
+      "o concurso público para guarda municipal",
+      "a aposentadoria dos guardas municipais",
+      "o uniforme das guardas municipais"
+    ],
+    "text": "O Decreto nº 11.841/2023 regulamenta os incisos IV, XIII e XIV do art. 5º da Lei nº 13.022/2014 para dispor sobre:",
+    "topic": "Estatuto Geral das Guardas"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 5º do Decreto 11.841/2023: nas ocorrências que configurem ilícito penal, as guardas municipais poderão realizar a prisão em flagrante (arts. 301 e 302 do CPP), apresentar o preso e a notificação circunstanciada da ocorrência à polícia judiciária competente e contribuir para a preservação do local do crime, quando possível e sempre que necessário.",
+    "id": "esp121",
+    "options": [
+      "realizar a prisão em flagrante, apresentar o preso à polícia judiciária competente e contribuir para a preservação do local do crime",
+      "investigar o crime e instaurar o inquérito policial",
+      "julgar o autor do delito",
+      "aplicar a pena ao infrator",
+      "arquivar a ocorrência sem comunicação a outro órgão"
+    ],
+    "text": "Na hipótese de ocorrência que configure ilícito penal, o Decreto nº 11.841/2023 prevê que as guardas municipais poderão:",
+    "topic": "Estatuto Geral das Guardas"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 4º da Lei 10.826/2003: para adquirir arma de fogo de uso permitido, o interessado deverá declarar a efetiva necessidade e atender aos requisitos de comprovação de idoneidade, inexistência de inquérito policial ou processo criminal, aptidão psicológica, capacidade técnica, residência certa e ocupação lícita.",
+    "id": "esp122",
+    "options": [
+      "declarar a efetiva necessidade e comprovar idoneidade, aptidão psicológica e capacidade técnica",
+      "apenas apresentar documento de identidade",
+      "ser maior de 21 anos, apenas",
+      "comprovar renda mínima de 10 salários mínimos",
+      "apresentar diploma de curso superior"
+    ],
+    "text": "Para adquirir arma de fogo de uso permitido, o interessado deve, entre outros requisitos do art. 4º da Lei nº 10.826/2003:",
+    "topic": "Estatuto do Desarmamento"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 5º da Lei 10.826/2003: o Certificado de Registro de Arma de Fogo, com validade em todo o território nacional, autoriza o seu proprietário a manter a arma de fogo exclusivamente no interior de sua residência ou domicílio, ou dependência desses, ou, ainda, no seu local de trabalho, desde que seja ele o titular ou o responsável legal pelo estabelecimento ou empresa.",
+    "id": "esp123",
+    "options": [
+      "exclusivamente no interior de sua residência ou domicílio, ou no seu local de trabalho, desde que seja ele o titular ou o responsável legal",
+      "em qualquer lugar público, a qualquer tempo",
+      "apenas em clubes de tiro",
+      "somente no porta-malas do veículo",
+      "em qualquer Estado, sem limitação de local"
+    ],
+    "text": "O Certificado de Registro de Arma de Fogo, previsto no art. 5º da Lei nº 10.826/2003, autoriza o proprietário a manter a arma de fogo:",
+    "topic": "Estatuto do Desarmamento"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 6º da Lei 10.826/2003: é proibido o porte de arma de fogo em todo o território nacional, ressalvados os casos previstos em legislação própria, entre eles os integrantes das Forças Armadas, das polícias, das guardas municipais e de outras categorias listadas nos incisos do artigo.",
+    "id": "esp124",
+    "options": [
+      "os integrantes das guardas municipais, nas condições estabelecidas no regulamento",
+      "qualquer cidadão maior de 18 anos",
+      "qualquer servidor público municipal",
+      "os vigilantes de empresas privadas, sem registro",
+      "os colecionadores, sem autorização do Exército"
+    ],
+    "text": "O porte de arma de fogo é proibido em todo o território nacional, salvo nos casos previstos em lei. Entre as exceções do art. 6º da Lei nº 10.826/2003 estão:",
+    "topic": "Estatuto do Desarmamento"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 10 da Lei 10.826/2003: a autorização para o porte de arma de fogo de uso permitido, em todo o território nacional, é de competência da Polícia Federal e somente será concedida após autorização do Sinarm (Sistema Nacional de Armas).",
+    "id": "esp125",
+    "options": [
+      "Sinarm",
+      "Exército Brasileiro",
+      "Ministério Público",
+      "Poder Judiciário",
+      "Governador do Estado"
+    ],
+    "text": "A autorização para o porte de arma de fogo de uso permitido, em todo o território nacional, é de competência da Polícia Federal e somente será concedida após autorização do:",
+    "topic": "Estatuto do Desarmamento"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 13 da Lei 10.826/2003: omissão de cautela — deixar de observar as cautelas necessárias para impedir que menor de 18 anos ou pessoa portadora de deficiência mental se apodere de arma de fogo que esteja sob sua posse ou que seja de sua propriedade — detenção de 1 a 2 anos e multa.",
+    "id": "esp126",
+    "options": [
+      "omissão de cautela, art. 13 da Lei nº 10.826/2003",
+      "posse irregular, art. 12",
+      "porte ilegal, art. 14",
+      "disparo de arma de fogo, art. 15",
+      "comércio ilegal, art. 17"
+    ],
+    "text": "Deixar de observar as cautelas necessárias para impedir que menor de 18 anos ou pessoa portadora de deficiência mental se apodere de arma de fogo que esteja sob sua posse ou que seja de sua propriedade configura o crime de:",
+    "topic": "Estatuto do Desarmamento"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Art. 15 da Lei 10.826/2003: disparo de arma de fogo — disparar arma de fogo ou acionar munição em lugar habitado ou em suas adjacências, em via pública ou em direção a ela — reclusão de 2 a 4 anos e multa. O crime é inafiançável (parágrafo único).",
+    "id": "esp127",
+    "options": [
+      "detenção de 1 a 3 anos",
+      "reclusão de 2 a 4 anos e multa",
+      "detenção de 6 meses a 1 ano",
+      "reclusão de 4 a 8 anos",
+      "apenas multa"
+    ],
+    "text": "Disparar arma de fogo ou acionar munição em lugar habitado ou em suas adjacências, em via pública ou em direção a ela, configura o crime do art. 15 da Lei nº 10.826/2003, com pena de:",
+    "topic": "Estatuto do Desarmamento"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Art. 16 da Lei 10.826/2003: possuir, deter, portar, adquirir, fornecer, receber, ter em depósito, transportar, ceder, emprestar, remeter, empregar, manter sob sua guarda ou ocultar arma de fogo, acessório ou munição de uso restrito, sem autorização e em desacordo com determinação legal ou regulamentar — reclusão de 3 a 6 anos e multa. A posse ou o porte ilegal de arma de fogo de uso restrito é crime hediondo (art. 1º, XII, da Lei 8.072/1990).",
+    "id": "esp128",
+    "options": [
+      "detenção de 1 a 3 anos e multa",
+      "reclusão de 3 a 6 anos e multa",
+      "detenção de 6 meses a 1 ano",
+      "reclusão de 2 a 4 anos e multa",
+      "apenas multa"
+    ],
+    "text": "Possuir ou portar arma de fogo de uso restrito, sem autorização, configura o crime do art. 16 da Lei nº 10.826/2003, com pena de:",
+    "topic": "Estatuto do Desarmamento"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 17 da Lei 10.826/2003: comércio ilegal de arma de fogo — reclusão de 4 a 8 anos e multa.",
+    "id": "esp129",
+    "options": [
+      "comércio ilegal de arma de fogo, art. 17 da Lei nº 10.826/2003",
+      "posse irregular, art. 12",
+      "omissão de cautela, art. 13",
+      "porte ilegal, art. 14",
+      "disparo de arma de fogo, art. 15"
+    ],
+    "text": "Adquirir, alugar, receber, transportar, conduzir, ocultar, ter em depósito, desmontar, montar, remontar, adulterar, vender, expor à venda, ou de qualquer forma utilizar, em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, arma de fogo, acessório ou munição, sem autorização ou em desacordo com determinação legal, configura o crime de:",
+    "topic": "Estatuto do Desarmamento"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 18 da Lei 10.826/2003: tráfico internacional de arma de fogo — reclusão de 4 a 8 anos e multa. É crime hediondo (art. 1º, XIII, da Lei 8.072/1990).",
+    "id": "esp130",
+    "options": [
+      "tráfico internacional de arma de fogo, art. 18 da Lei nº 10.826/2003",
+      "comércio ilegal, art. 17",
+      "porte ilegal, art. 14",
+      "posse irregular, art. 12",
+      "disparo de arma de fogo, art. 15"
+    ],
+    "text": "Importar, exportar, favorecer a entrada ou saída do território nacional, a qualquer título, de arma de fogo, acessório ou munição, sem autorização da autoridade competente, configura o crime de:",
+    "topic": "Estatuto do Desarmamento"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 23 da Lei 10.826/2003: a classificação legal, técnica e geral e a definição das armas de fogo e demais produtos controlados, de usos proibidos, restritos, permitidos ou obsoletos e de valor histórico serão disciplinadas em ato do chefe do Poder Executivo Federal, mediante proposta do Comando do Exército.",
+    "id": "esp131",
+    "options": [
+      "chefe do Poder Executivo Federal, mediante proposta do Comando do Exército",
+      "Congresso Nacional, por lei complementar",
+      "Ministério Público Federal",
+      "Superior Tribunal de Justiça",
+      "Conselho Nacional de Segurança Pública"
+    ],
+    "text": "A classificação legal, técnica e geral e a definição das armas de fogo e demais produtos controlados, de usos proibidos, restritos, permitidos ou obsoletos e de valor histórico serão disciplinadas, conforme o art. 23 da Lei nº 10.826/2003, em ato do:",
+    "topic": "Estatuto do Desarmamento"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Art. 57, II, do Decreto 11.615/2023: a Polícia Federal concederá porte de arma de fogo funcional aos integrantes das guardas municipais, com prazo de validade de dez anos, contado da data de emissão do porte, nos limites territoriais do Estado em que exercerem a função.",
+    "id": "esp132",
+    "options": [
+      "5 anos",
+      "10 anos",
+      "2 anos",
+      "1 ano",
+      "prazo indeterminado"
+    ],
+    "text": "Segundo o art. 57, II, do Decreto nº 11.615/2023, a Polícia Federal concederá porte de arma de fogo funcional aos integrantes das guardas municipais com prazo de validade de:",
+    "topic": "Estatuto do Desarmamento"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Art. 59, § 3º, do Decreto 11.615/2023: os profissionais das guardas municipais com porte de arma de fogo serão submetidos a estágio de qualificação profissional de, no mínimo, oitenta horas anuais. O art. 60 prevê ainda que a Polícia Federal somente concederá o porte a guardas de municípios que tenham corregedoria própria e independente e ouvidoria permanente.",
+    "id": "esp133",
+    "options": [
+      "40 horas anuais",
+      "80 horas anuais",
+      "20 horas anuais",
+      "120 horas anuais",
+      "10 horas anuais"
+    ],
+    "text": "Segundo o Decreto nº 11.615/2023, os profissionais das guardas municipais com porte de arma de fogo serão submetidos a estágio de qualificação profissional de, no mínimo:",
+    "topic": "Estatuto do Desarmamento"
+  },
+  {
+    "correctIndex": 3,
+    "discipline": "especificos",
+    "explanation": "Art. 1º da Lei 8.072/1990: são hediondos, entre outros, o homicídio qualificado, o latrocínio, a extorsão qualificada pela morte, a extorsão mediante sequestro, o estupro, o estupro de vulnerável, a epidemia com resultado morte, a falsificação de produto destinado a fins terapêuticos ou medicinais, o genocídio e o roubo circunstanciado. O furto simples não é crime hediondo.",
+    "id": "esp134",
+    "options": [
+      "latrocínio",
+      "estupro de vulnerável",
+      "genocídio",
+      "furto simples",
+      "extorsão mediante sequestro"
+    ],
+    "text": "São crimes hediondos previstos no art. 1º da Lei nº 8.072/1990, EXCETO:",
+    "topic": "Crimes hediondos"
+  },
+  {
+    "correctIndex": 2,
+    "discipline": "especificos",
+    "explanation": "Art. 112, V, da Lei de Execução Penal (Lei 7.210/1984, com a redação da Lei 13.964/2019): a progressão de regime, no caso dos condenados por crime hediondo ou equiparado, dar-se-á após o cumprimento de 40% da pena, se o apenado for primário, e de 60% da pena, se reincidente.",
+    "id": "esp135",
+    "options": [
+      "1/6 da pena",
+      "2/5 da pena",
+      "40% da pena",
+      "1/3 da pena",
+      "metade da pena"
+    ],
+    "text": "A progressão de regime do condenado primário por crime hediondo ou equiparado dar-se-á após o cumprimento de:",
+    "topic": "Crimes hediondos"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Art. 2º, § 4º, da Lei 8.072/1990: a prisão temporária, nos crimes hediondos e equiparados, terá o prazo de 30 dias, prorrogável por igual período em caso de extrema e comprovada necessidade. Na regra geral da Lei 7.960/1989, o prazo é de 5 dias, prorrogável por igual período.",
+    "id": "esp136",
+    "options": [
+      "5 dias, prorrogável por igual período",
+      "30 dias, prorrogável por igual período em caso de extrema e comprovada necessidade",
+      "10 dias improrrogáveis",
+      "90 dias improrrogáveis",
+      "15 dias, prorrogável por igual período"
+    ],
+    "text": "Nos crimes hediondos e equiparados, a prisão temporária (art. 2º, § 4º, da Lei nº 8.072/1990) terá o prazo de:",
+    "topic": "Crimes hediondos"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "A Lei Orgânica é a lei fundamental do Município. Conforme o Anexo IV do edital, ela trata da organização municipal, das competências, da Administração Pública e das disposições relativas aos servidores públicos.",
+    "id": "esp137",
+    "options": [
+      "a lei fundamental do município, que disciplina sua organização, suas competências, a Administração Pública e as disposições relativas aos servidores públicos",
+      "uma lei federal sobre segurança pública",
+      "o regimento interno da Câmara Municipal",
+      "o estatuto da guarda municipal",
+      "o código de obras do município"
+    ],
+    "text": "A Lei Orgânica do Município de Imperatriz é:",
+    "topic": "Legislação municipal"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Art. 29, caput, da CF: o Município reger-se-á por lei orgânica, votada em dois turnos, com o interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara Municipal, que a promulgará.",
+    "id": "esp138",
+    "options": [
+      "maioria simples dos membros da Câmara Municipal",
+      "dois terços dos membros da Câmara Municipal",
+      "maioria absoluta dos eleitores do município",
+      "três quintos dos membros da Câmara Municipal",
+      "unanimidade dos vereadores"
+    ],
+    "text": "Segundo o art. 29 da Constituição Federal, a lei orgânica do município é votada em dois turnos, com interstício mínimo de dez dias, e aprovada por:",
+    "topic": "Legislação municipal"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Anexo IV do edital: o Estatuto do Servidor Público Municipal (Lei nº 1.593) trata do regime jurídico, dos direitos, dos deveres, das responsabilidades, das proibições, das penalidades e do processo administrativo disciplinar.",
+    "id": "esp139",
+    "options": [
+      "o regime jurídico, os direitos, os deveres, as responsabilidades, as proibições, as penalidades e o processo administrativo disciplinar dos servidores",
+      "apenas os salários dos servidores",
+      "somente as férias dos servidores",
+      "apenas o concurso público",
+      "somente a aposentadoria dos servidores"
+    ],
+    "text": "O Estatuto do Servidor Público Municipal de Imperatriz (Lei nº 1.593) disciplina, conforme o Anexo IV do edital:",
+    "topic": "Legislação municipal"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "O Estatuto do Servidor institui o regime jurídico estatutário dos servidores públicos municipais: a relação entre o servidor e a Administração é regida por lei própria (estatuto), e não pela CLT, que rege os empregados celetistas.",
+    "id": "esp140",
+    "options": [
+      "celetista, regido pela CLT",
+      "estatutário, regido por lei própria do município",
+      "militar, regido por regulamento disciplinar das Forças Armadas",
+      "temporário, por contrato de 2 anos",
+      "terceirizado, por empresa contratada"
+    ],
+    "text": "O regime jurídico dos servidores públicos municipais de Imperatriz, disciplinado pelo Estatuto do Servidor (Lei nº 1.593), é o regime:",
+    "topic": "Legislação municipal"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Art. 13 do ECA: os casos de suspeita ou confirmação de maus-tratos contra criança ou adolescente serão obrigatoriamente comunicados ao Conselho Tutelar da respectiva localidade, sem prejuízo de outras providências legais.",
+    "id": "esp141",
+    "options": [
+      "Ministério Público, apenas",
+      "Conselho Tutelar da respectiva localidade",
+      "Juizado da Infância, apenas",
+      "Conselho Nacional de Segurança Pública",
+      "Poder Executivo municipal, apenas"
+    ],
+    "text": "Segundo o art. 13 do Estatuto da Criança e do Adolescente, os casos de suspeita ou confirmação de maus-tratos contra criança ou adolescente serão obrigatoriamente comunicados ao:",
+    "topic": "ECA"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 60 do ECA: é proibido qualquer trabalho a menores de 14 anos de idade, salvo na condição de aprendiz.",
+    "id": "esp142",
+    "options": [
+      "aprendiz",
+      "empregado doméstico",
+      "trabalhador rural",
+      "estagiário remunerado",
+      "autônomo"
+    ],
+    "text": "Segundo o art. 60 do ECA, é proibido qualquer trabalho a menores de 14 anos, salvo na condição de:",
+    "topic": "ECA"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Art. 70 do ECA: é dever de todos prevenir a ocorrência de ameaça ou violação dos direitos da criança e do adolescente.",
+    "id": "esp143",
+    "options": [
+      "apenas do Conselho Tutelar",
+      "todos",
+      "apenas do Ministério Público",
+      "apenas dos pais",
+      "apenas do Poder Judiciário"
+    ],
+    "text": "Segundo o art. 70 do Estatuto da Criança e do Adolescente, prevenir a ocorrência de ameaça ou violação dos direitos da criança e do adolescente é dever de:",
+    "topic": "ECA"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 98 do ECA: as medidas de proteção são aplicáveis sempre que os direitos forem ameaçados ou violados por ação ou omissão da sociedade ou do Estado; por falta, omissão ou abuso dos pais ou responsável; ou em razão de sua conduta.",
+    "id": "esp144",
+    "options": [
+      "ação ou omissão da sociedade ou do Estado; falta, omissão ou abuso dos pais ou responsável; ou em razão de sua conduta",
+      "apenas por ação do Estado",
+      "apenas por abuso dos pais",
+      "apenas por conduta da própria criança",
+      "apenas por decisão judicial"
+    ],
+    "text": "As medidas de proteção à criança e ao adolescente são aplicáveis, conforme o art. 98 do ECA, sempre que os direitos reconhecidos no Estatuto forem ameaçados ou violados por:",
+    "topic": "ECA"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 243 do ECA: vender, fornecer, servir, ministrar ou entregar, ainda que gratuitamente, a criança ou adolescente, bebida alcoólica ou produtos cujos componentes possam causar dependência física ou psíquica — detenção de 2 a 4 anos e multa.",
+    "id": "esp145",
+    "options": [
+      "detenção de 2 a 4 anos e multa",
+      "detenção de 6 meses a 1 ano",
+      "reclusão de 1 a 3 anos",
+      "apenas multa",
+      "prestação de serviços à comunidade apenas"
+    ],
+    "text": "Vender, fornecer, servir, ministrar ou entregar, ainda que gratuitamente, bebida alcoólica ou produtos cujos componentes possam causar dependência física ou psíquica a criança ou adolescente é crime do art. 243 do ECA, com pena de:",
+    "topic": "ECA"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Art. 70, parágrafo único, da CF: prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais a União responda, ou que, em nome desta, assuma obrigações de natureza pecuniária.",
+    "id": "esp146",
+    "options": [
+      "utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos",
+      "apenas o prefeito municipal",
+      "apenas os secretários municipais",
+      "apenas os membros do Poder Legislativo",
+      "apenas os servidores concursados"
+    ],
+    "text": "Entre os deveres do administrador público está o dever de prestar contas. Segundo a Constituição Federal, prestará contas qualquer pessoa que:",
+    "topic": "Direito Administrativo"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Poder vinculado: quando a lei estabelece todos os elementos do ato, não há margem de escolha para o administrador — verificados os requisitos legais, a Administração deve praticar o ato nos exatos termos da lei.",
+    "id": "esp147",
+    "options": [
+      "tem liberdade para escolher a melhor solução, segundo sua conveniência",
+      "não tem margem de escolha: a lei estabelece todos os requisitos e a conduta a ser adotada",
+      "pode decidir sem observar a lei",
+      "só pode agir com autorização judicial",
+      "pode criar obrigações não previstas em lei"
+    ],
+    "text": "No poder vinculado, a Administração Pública:",
+    "topic": "Direito Administrativo"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Poder discricionário: a lei confere ao administrador margem de escolha quanto à conveniência e à oportunidade da prática do ato, sempre dentro dos limites legais. O mérito administrativo (conveniência e oportunidade) não pode ser revisto pelo Judiciário, apenas a legalidade.",
+    "id": "esp148",
+    "options": [
+      "escolher, dentro dos limites da lei, a solução mais conveniente e oportuna ao interesse público",
+      "agir fora da lei quando entender conveniente",
+      "criar obrigações não previstas em lei",
+      "deixar de motivar os atos que restrinjam direitos",
+      "revogar atos vinculados por conveniência"
+    ],
+    "text": "No poder discricionário, o administrador público pode:",
+    "topic": "Direito Administrativo"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Poder hierárquico: decorre da relação de subordinação entre órgãos e agentes e compreende dar ordens, fiscalizar a atuação dos subordinados, delegar e avocar atribuições e rever os atos praticados.",
+    "id": "esp149",
+    "options": [
+      "dar ordens, fiscalizar, delegar e avocar atribuições e rever atos",
+      "criar leis",
+      "julgar crimes",
+      "aplicar penas privativas de liberdade",
+      "conceder anistia"
+    ],
+    "text": "O poder hierárquico permite à Administração, em relação aos seus subordinados:",
+    "topic": "Direito Administrativo"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Poder regulamentar: editar atos normativos (decretos regulamentares) para a fiel execução das leis. O regulamento não pode inovar na ordem jurídica criando direitos ou obrigações não previstos em lei (art. 84, IV, da CF).",
+    "id": "esp150",
+    "options": [
+      "editar normas complementares à lei, para sua fiel execução, sem inovar na ordem jurídica",
+      "criar leis ordinárias",
+      "revogar leis aprovadas pelo Legislativo",
+      "julgar a constitucionalidade das leis",
+      "criar tributos por decreto"
+    ],
+    "text": "O poder regulamentar é a prerrogativa da Administração de:",
+    "topic": "Direito Administrativo"
+  },
+  {
+    "correctIndex": 3,
+    "discipline": "especificos",
+    "explanation": "Os requisitos do ato administrativo são competência, finalidade, forma, motivo e objeto. O mérito (conveniência e oportunidade) é aspecto dos atos discricionários, não requisito de validade do ato.",
+    "id": "esp151",
+    "options": [
+      "competência",
+      "finalidade",
+      "forma",
+      "mérito",
+      "objeto"
+    ],
+    "text": "São requisitos (elementos) do ato administrativo, EXCETO:",
+    "topic": "Direito Administrativo"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Motivação é a exposição dos motivos de fato e de direito que fundamentam o ato administrativo. É obrigatória nos atos vinculados e nos atos discricionários que restrinjam direitos ou interesses, sob pena de invalidação (teoria dos motivos determinantes).",
+    "id": "esp152",
+    "options": [
+      "indicação dos pressupostos de fato e de direito que determinam ou autorizam a prática do ato",
+      "escolha livre do agente, sem necessidade de justificativa",
+      "publicação do ato no diário oficial",
+      "assinatura do ato pela autoridade competente",
+      "revogação do ato anterior"
+    ],
+    "text": "A motivação do ato administrativo consiste na:",
+    "topic": "Direito Administrativo"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Anulação: retirada do ato ilegal (com vício de legalidade), que pode ser feita pela própria Administração (autotutela, Súmulas 346 e 473 do STF) ou pelo Poder Judiciário, com efeitos retroativos (ex tunc).",
+    "id": "esp153",
+    "options": [
+      "inconveniente ou inoportuno",
+      "ilegal, por vício de legalidade",
+      "discricionário",
+      "praticado por autoridade competente",
+      "revogado pelo Poder Judiciário"
+    ],
+    "text": "A anulação do ato administrativo ocorre quando o ato é:",
+    "topic": "Direito Administrativo"
+  },
+  {
+    "correctIndex": 1,
+    "discipline": "especificos",
+    "explanation": "Revogação: retirada do ato válido por razões de conveniência e oportunidade (mérito), feita apenas pela Administração, com efeitos ex nunc (a partir de então). Não cabe revogação de atos vinculados, de atos que geraram direitos adquiridos ou de atos já exauridos.",
+    "id": "esp154",
+    "options": [
+      "decorre de ilegalidade e tem efeitos retroativos",
+      "decorre de conveniência e oportunidade, só pode ser feita pela Administração e tem efeitos a partir de então (ex nunc)",
+      "pode ser feita pelo Poder Judiciário",
+      "atinge atos vinculados",
+      "desfaz direitos adquiridos"
+    ],
+    "text": "A revogação do ato administrativo, diferentemente da anulação:",
+    "topic": "Direito Administrativo"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "XABCDE: B (breathing) — respiração e ventilação. Avaliam-se a frequência respiratória, a expansão e a simetria do tórax e a saturação de oxigênio, com oferta de oxigênio quando indicada, após a abertura das vias aéreas (A).",
+    "id": "esp155",
+    "options": [
+      "avaliar a frequência respiratória, a expansão torácica e a saturação de oxigênio, administrando oxigênio quando necessário",
+      "avaliar apenas a temperatura da vítima",
+      "controlar hemorragias exsanguinantes",
+      "avaliar o nível de consciência pela escala de Glasgow",
+      "imobilizar a coluna cervical"
+    ],
+    "text": "Na avaliação primária pelo protocolo XABCDE, a letra 'B' (respiração e ventilação) compreende:",
+    "topic": "Primeiros socorros"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "XABCDE: C (circulation) — circulação. Avaliam-se pulso, pressão arterial, perfusão periférica e sinais de choque, com controle de hemorragias e obtenção de acesso venoso quando necessário.",
+    "id": "esp156",
+    "options": [
+      "avaliar pulso, pressão arterial e perfusão, controlando hemorragias e obtendo acesso venoso quando necessário",
+      "avaliar apenas as vias aéreas",
+      "avaliar o nível de consciência",
+      "expor a vítima para exame completo",
+      "aplicar o torniquete em qualquer ferimento"
+    ],
+    "text": "Na avaliação primária pelo protocolo XABCDE, a letra 'C' (circulação) compreende:",
+    "topic": "Primeiros socorros"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "XABCDE: D (disability) — estado neurológico. Avaliam-se o nível de consciência pela escala de coma de Glasgow (abertura ocular, resposta verbal e resposta motora, de 3 a 15 pontos), as pupilas (tamanho, simetria e reatividade) e a glicemia.",
+    "id": "esp157",
+    "options": [
+      "escala de coma de Glasgow, que avalia abertura ocular, resposta verbal e resposta motora",
+      "medida da pressão arterial",
+      "ausculta pulmonar",
+      "medida da temperatura corporal",
+      "avaliação da expansão torácica"
+    ],
+    "text": "Na avaliação primária pelo protocolo XABCDE, a letra 'D' (estado neurológico) é avaliada, entre outros instrumentos, por meio da:",
+    "topic": "Primeiros socorros"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "XABCDE: E (exposure) — exposição da vítima e prevenção da hipotermia. A vítima é exposta para o exame completo do corpo, buscando lesões ocultas, e em seguida deve ser aquecida (cobertores, ambiente aquecido), pois a hipotermia agrava o quadro do trauma.",
+    "id": "esp158",
+    "options": [
+      "expor a vítima para o exame completo e prevenir a hipotermia, aquecendo-a após o exame",
+      "manter a vítima sempre coberta, sem examiná-la",
+      "transportar a vítima antes de qualquer avaliação",
+      "aplicar gelo em todo o corpo",
+      "retirar a vítima do local sem avaliar a cena"
+    ],
+    "text": "Na avaliação primária pelo protocolo XABCDE, a letra 'E' (exposição) exige:",
+    "topic": "Primeiros socorros"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Avaliação secundária (após o XABCDE): história SAMPLE (sinais e sintomas, alergias, medicações, passado médico, líquidos e alimentos, eventos), exame físico detalhado da cabeça aos pés, monitoramento contínuo, imobilização (colar cervical e prancha, quando indicados), movimentação e transporte adequados da vítima.",
+    "id": "esp159",
+    "options": [
+      "a história SAMPLE e o exame físico da cabeça aos pés, com monitoramento, imobilização e preparo para o transporte",
+      "apenas o transporte imediato, sem exame",
+      "a massagem cardíaca em todas as vítimas",
+      "a retirada do capacete em todos os casos",
+      "a administração de medicamentos por conta própria"
+    ],
+    "text": "Na avaliação secundária do atendimento pré-hospitalar, o socorrista realiza:",
+    "topic": "Primeiros socorros"
+  },
+  {
+    "correctIndex": 0,
+    "discipline": "especificos",
+    "explanation": "Acionamento dos serviços de emergência: SAMU 192 e Corpo de Bombeiros 193. Ao acionar, deve-se informar o local exato, o número de vítimas, o tipo de ocorrência e as condições das vítimas, mantendo a segurança da cena.",
+    "id": "esp160",
+    "options": [
+      "192 (SAMU) e 193 (Corpo de Bombeiros)",
+      "100 e 180 apenas",
+      "190 apenas, sem acionar o SAMU",
+      "0800 de qualquer operadora",
+      "não há necessidade de acionar serviços de emergência"
+    ],
+    "text": "Diante de uma vítima de acidente de trânsito com hemorragia grave, o socorrista deve acionar os serviços de emergência pelos números:",
+    "topic": "Primeiros socorros"
   }
 ]

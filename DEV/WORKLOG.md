@@ -84,3 +84,17 @@
   `delete_file` (commit `b19f9987`). Os 4 binários seguem fora do repo.
 - `gh` não está autenticado nesta VM; nenhum token de API da Coolify
   salvo. Deploy e upload binário dependem de navegador/login.
+
+## 28/12/2026 ~18:35–18:40 — gates do Maestro + 2º push
+
+- Spec: `DEV/SPECS/ACTIVE.md` — DEV/ conforme os gates do Maestro.
+- Changed: `DEV/WORKLOG.md` com bullets `Spec:/Changed:/Verified:/
+  Next context:` (o parser exige bullets `- Label:`); 2º push dos 8
+  arquivos DEV/ (commit `ee55ff29`).
+- Verified: `check-dev-gates` **passed** (6 entradas, máx. 12); único
+  warning: hotspot de recorrência 28/12/2026 (6) — as 6 entradas são
+  do mesmo dia porque o projeto inteiro aconteceu hoje; sem ação.
+  `maestro verify` FALHOU (instalação — perfis globais ausentes).
+  Confirmado no GitHub: `server/questions.json` com 191.737 bytes.
+- Next context: enviar os 4 binários; redeploy na Coolify (navegador,
+  volume `/app/data` intocável); verificação ao vivo pós-deploy.

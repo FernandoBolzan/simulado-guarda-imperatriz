@@ -8,12 +8,13 @@ Atualizado: 28/12/2026 ~18:30 -03.
   todos passando). `bank/questions.json` idêntico a
   `repo/server/questions.json` (sha256
   `765c637d9cefde7f9f7ffaa13f84268651b41a77eab0085c4ef352661109d165`).
-- **Push parcial concluído**: 20 arquivos de texto no GitHub, commit
-  `210afef9079d353971dc19cfc393de25ea5bc74a` (main). Os 4 arquivos
-  binários (og-image.jpg, favicon.ico, favicon.png, apple-touch-icon.png)
-  **não foram enviados** — o `push-files` é UTF-8 only e o MCP
-  `create_or_update_file` não aceita binário (uma tentativa com base64
-  gerou arquivo corrompido, revertida no commit `b19f99879d42c2f0579d82ed3e05734b8906e79b`).
+- **Push concluído (textos)**: commits `210afef9` (20 arquivos) e
+  `ee55ff29` (8 arquivos DEV/ ajustados aos gates). `check-dev-gates`:
+  **passed**. Os 4 arquivos binários (og-image.jpg, favicon.ico,
+  favicon.png, apple-touch-icon.png) **não foram enviados** — o
+  `push-files` é UTF-8 only e o MCP `create_or_update_file` não aceita
+  binário (uma tentativa com base64 gerou arquivo corrompido, revertida
+  no commit `b19f9987`).
 - **Deploy na Coolify NÃO feito** — exige navegador/login; sem token de
   API salvo. Site ao vivo ainda serve o banco de 144.
 - Ranking ao vivo intacto (verificado 28/12 ~18:24): Fernando Bolzan,
@@ -48,13 +49,11 @@ Atualizado: 28/12/2026 ~18:30 -03.
    (6.009), `public/apple-touch-icon.png` (2.101). Sem eles, o site no ar
    terá 404 em `/og-image.jpg`, `/favicon.ico`, `/favicon.png` e
    `/apple-touch-icon.png` (o `index.html` já referencia todos).
-2. **Push das correções dos arquivos DEV/** (esta rodada de ajustes aos
-   gates) — texto, vai pelo `push-files` normal.
-3. **Redeploy na Coolify** do app EXISTENTE (projeto "Fernando Bolzan"),
+2. **Redeploy na Coolify** do app EXISTENTE (projeto "Fernando Bolzan"),
    no navegador (https://coolify.greenhub.buzz, login salvo).
    **NÃO apagar, não recriar, não tocar no volume `/app/data`** — o
    ranking do Fernando TEM que sobreviver.
-4. **Verificação ao vivo** (roteiro em `DEV/VERIFY.md`): /healthz,
+3. **Verificação ao vivo** (roteiro em `DEV/VERIFY.md`): /healthz,
    getHome com bankTotal 320, ranking do Fernando intacto
    (getPlayer nameKey "fernando bolzan": 71.25, 57/80, 1792s), bundle
    sem dados antigos + trechos novos, OG/assets 200, simulado completo

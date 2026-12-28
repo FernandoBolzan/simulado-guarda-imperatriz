@@ -1,0 +1,1 @@
+{"description":"Simulado da Guarda Municipal de Imperatriz (Edital nº 001/2026, prova 04/04/2027) — material de estudo, simulado de 80 questões e ranking.","engines":{"node":">=22.5"},"name":"simulado-guarda-imperatriz","private":true,"scripts":{"start":"node server/server.mjs"},"type":"module","version":"1.0.0"}

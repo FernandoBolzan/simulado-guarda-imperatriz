@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "por01",
+    "discipline": "portugues",
+    "topic": "Crase",
+    "text": "Assinale a frase em que o uso do acento grave está CORRETO:",
+    "options": [
+      "Fui à escola buscar o documento.",
+      "Entreguei o ofício à ele ontem.",
+      "Chegamos à pé ao quartel.",
+      "Referiu-se à assuntos antigos.",
+      "Começou à chover de repente."
+    ],
+    "correctIndex": 0,
+    "explanation": "Há crase em 'à escola' (preposição a + artigo a). Antes de pronome pessoal, verbo e palavra masculina não há crase."
+  },
+  {
+    "id": "por02",
+    "discipline": "portugues",
+    "topic": "Concordância verbal",
+    "text": "Assinale a frase CORRETA quanto à concordância verbal:",
+    "options": [
+      "Fazem dois anos que ele entrou na Guarda.",
+      "Haviam muitas viaturas no pátio.",
+      "Faz dois anos que ele entrou na Guarda.",
+      "Existem um problema na escala.",
+      "Devem haver soluções para o caso."
+    ],
+    "correctIndex": 2,
+    "explanation": "'Fazer' indicando tempo decorrido é impessoal: fica na 3ª pessoa do singular. O mesmo vale para 'haver' com sentido de existir."
+  },
+  {
+    "id": "por03",
+    "discipline": "portugues",
+    "topic": "Regência verbal",
+    "text": "Na frase 'O guarda assistiu ___ ocorrência e obedeceu ___ ordens do comandante', completam corretamente as lacunas:",
+    "options": [
+      "a – as",
+      "à – às",
+      "a – às",
+      "à – as",
+      "na – nas"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Assistir' no sentido de presenciar é transitivo indireto (assistir a + a ocorrência = à). 'Obedecer' também pede 'a': obedecer às ordens."
+  },
+  {
+    "id": "por04",
+    "discipline": "portugues",
+    "topic": "Acentuação",
+    "text": "Assinale a palavra acentuada CORRETAMENTE segundo o Acordo Ortográfico:",
+    "options": [
+      "idéia",
+      "vôo",
+      "herói",
+      "assembléia",
+      "jibóia"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ditongos abertos 'éi', 'ói' em oxítonas mantêm o acento: herói. Em paroxítonas (ideia, assembleia, jiboia) o acento caiu, e 'voo' perdeu o circunflexo."
+  },
+  {
+    "id": "por05",
+    "discipline": "portugues",
+    "topic": "Semântica",
+    "text": "O sinônimo mais adequado de 'efêmero' é:",
+    "options": [
+      "eterno",
+      "passageiro",
+      "luminoso",
+      "profundo",
+      "silencioso"
+    ],
+    "correctIndex": 1,
+    "explanation": "Efêmero é o que dura pouco, passageiro, transitório."
+  },
+  {
+    "id": "por06",
+    "discipline": "portugues",
+    "topic": "Semântica",
+    "text": "O antônimo de 'opaco' é:",
+    "options": [
+      "escuro",
+      "fosco",
+      "transparente",
+      "denso",
+      "áspero"
+    ],
+    "correctIndex": 2,
+    "explanation": "Opaco é o que não deixa passar a luz; seu oposto é transparente."
+  },
+  {
+    "id": "por07",
+    "discipline": "portugues",
+    "topic": "Figuras de linguagem",
+    "text": "Em 'O guarda é um escudo da cidade', a figura de linguagem predominante é:",
+    "options": [
+      "hipérbole",
+      "metáfora",
+      "eufemismo",
+      "ironia",
+      "prosopopeia"
+    ],
+    "correctIndex": 1,
+    "explanation": "Há comparação implícita (sem 'como') entre o guarda e um escudo: metáfora."
+  },
+  {
+    "id": "por08",
+    "discipline": "portugues",
+    "topic": "Classes de palavras",
+    "text": "Na frase 'Ele respondeu rapidamente à chamada', a palavra 'rapidamente' é um:",
+    "options": [
+      "adjetivo",
+      "substantivo",
+      "advérbio",
+      "pronome",
+      "verbo"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Rapidamente' modifica o verbo 'respondeu', indicando o modo da ação: advérbio de modo."
+  },
+  {
+    "id": "por09",
+    "discipline": "portugues",
+    "topic": "Sintaxe",
+    "text": "Na frase 'Chegaram os guardas para o plantão', o sujeito é:",
+    "options": [
+      "plantão",
+      "os guardas",
+      "chegaram",
+      "para o plantão",
+      "sujeito oculto"
+    ],
+    "correctIndex": 1,
+    "explanation": "Quem chegou? Os guardas. É o sujeito simples, posposto ao verbo."
+  },
+  {
+    "id": "por10",
+    "discipline": "portugues",
+    "topic": "Período composto",
+    "text": "Em 'A ronda foi reforçada porque havia festa na praça', a oração destacada pelo 'porque' é subordinada adverbial:",
+    "options": [
+      "concessiva",
+      "temporal",
+      "causal",
+      "final",
+      "condicional"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Porque' introduz a causa do reforço da ronda: oração subordinada adverbial causal."
+  },
+  {
+    "id": "por11",
+    "discipline": "portugues",
+    "topic": "Pontuação",
+    "text": "Assinale a frase pontuada CORRETAMENTE:",
+    "options": [
+      "Guardas, apresentem-se ao comandante.",
+      "Guardas apresentem-se, ao comandante.",
+      "Guardas, apresentem-se, ao comandante.",
+      "Guardas apresentem-se ao, comandante.",
+      "Guardas; apresentem-se ao comandante."
+    ],
+    "correctIndex": 0,
+    "explanation": "O vocativo 'Guardas' deve ser isolado por vírgula."
+  },
+  {
+    "id": "por12",
+    "discipline": "portugues",
+    "topic": "Ortografia",
+    "text": "Assinale a palavra grafada CORRETAMENTE:",
+    "options": [
+      "excessão",
+      "exceção",
+      "eceção",
+      "excesão",
+      "exseção"
+    ],
+    "correctIndex": 1,
+    "explanation": "A grafia correta é 'exceção', com 'xc' e 'ç'."
+  },
+  {
+    "id": "por13",
+    "discipline": "portugues",
+    "topic": "Parônimos",
+    "text": "Complete: 'O suspeito foi preso em ___ delito, e o perfume era ___'.",
+    "options": [
+      "fragrante – flagrante",
+      "flagrante – fragrante",
+      "flagrante – flagrante",
+      "fragrante – fragrante",
+      "flagrande – fragrante"
+    ],
+    "correctIndex": 1,
+    "explanation": "Flagrante = no ato do crime. Fragrante = perfumado. São parônimos (grafia parecida, sentidos diferentes)."
+  },
+  {
+    "id": "por14",
+    "discipline": "portugues",
+    "topic": "Semântica",
+    "text": "A palavra 'manga' (fruta e parte da camisa) exemplifica:",
+    "options": [
+      "sinonímia",
+      "antonímia",
+      "homonímia",
+      "paronímia",
+      "hipérbole"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mesma grafia e pronúncia com sentidos diferentes: homonímia."
+  },
+  {
+    "id": "por15",
+    "discipline": "portugues",
+    "topic": "Semântica",
+    "text": "Usa a linguagem em sentido DENOTATIVO a frase:",
+    "options": [
+      "Ele tem um coração de pedra.",
+      "A pedra pesava dez quilos.",
+      "Ela é a luz da minha vida.",
+      "O tempo voa nas folgas.",
+      "Ele quebrou a cara no teste."
+    ],
+    "correctIndex": 1,
+    "explanation": "Denotação é o sentido literal, do dicionário. Nas demais há sentido figurado (conotação)."
+  },
+  {
+    "id": "por16",
+    "discipline": "portugues",
+    "topic": "Coesão textual",
+    "text": "Em 'O comandante chegou cedo. Ele conferiu a escala.', o pronome 'Ele' retoma:",
+    "options": [
+      "a escala",
+      "cedo",
+      "o comandante",
+      "chegou",
+      "ninguém"
+    ],
+    "correctIndex": 2,
+    "explanation": "O pronome pessoal faz a coesão por referência anafórica ao 'comandante'."
+  },
+  {
+    "id": "por17",
+    "discipline": "portugues",
+    "topic": "Interpretação de texto",
+    "text": "Leia: 'A Guarda reforçou o patrulhamento nas escolas após pedidos da comunidade. Segundo a Secretaria, a medida é preventiva e será avaliada em 30 dias.' De acordo com o texto, o reforço:",
+    "options": [
+      "foi motivado por um crime na escola",
+      "atendeu a pedidos da comunidade e é preventivo",
+      "será permanente",
+      "foi decisão da comunidade",
+      "durará exatamente um ano"
+    ],
+    "correctIndex": 1,
+    "explanation": "O texto diz que o reforço veio após pedidos da comunidade, é preventivo e será avaliado em 30 dias."
+  },
+  {
+    "id": "por18",
+    "discipline": "portugues",
+    "topic": "Concordância nominal",
+    "text": "Assinale a frase CORRETA:",
+    "options": [
+      "É proibido a entrada de animais.",
+      "É proibida a entrada de animais.",
+      "É proibidos a entrada de animais.",
+      "São proibido entradas de animais.",
+      "É proibida entrada de animais aqui."
+    ],
+    "correctIndex": 1,
+    "explanation": "Com artigo definido ('a entrada'), o particípio concorda: 'é proibida a entrada'. Sem artigo, fica invariável: 'é proibido entrada'."
+  },
+  {
+    "id": "por19",
+    "discipline": "portugues",
+    "topic": "Regência verbal",
+    "text": "A regência do verbo 'preferir' está correta em:",
+    "options": [
+      "Prefiro café do que chá.",
+      "Prefiro café que chá.",
+      "Prefiro café a chá.",
+      "Prefiro mais café do que chá.",
+      "Prefiro café sobre chá."
+    ],
+    "correctIndex": 2,
+    "explanation": "Preferir é transitivo direto e indireto: prefere-se uma coisa A outra. Não se usa 'do que' nem 'mais'."
+  },
+  {
+    "id": "por20",
+    "discipline": "portugues",
+    "topic": "Verbo haver",
+    "text": "Assinale a frase CORRETA:",
+    "options": [
+      "Houveram muitos inscritos no concurso.",
+      "Houve muitos inscritos no concurso.",
+      "Haviam muitos inscritos no concurso.",
+      "Hão muitos inscritos no concurso.",
+      "Haverão muitos inscritos no concurso."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Haver' com sentido de existir é impessoal: sempre na 3ª pessoa do singular."
+  },
+  {
+    "id": "por21",
+    "discipline": "portugues",
+    "topic": "Crase",
+    "text": "NÃO ocorre crase em:",
+    "options": [
+      "Vou à feira aos sábados.",
+      "Entreguei o relatório à diretora.",
+      "O plantão começa às sete horas.",
+      "Entreguei o documento a ela.",
+      "Refiro-me à lei municipal."
+    ],
+    "correctIndex": 3,
+    "explanation": "Antes de pronome pessoal ('ela') não há artigo, logo não há crase. Nas demais: a + a/as."
+  },
+  {
+    "id": "por22",
+    "discipline": "portugues",
+    "topic": "Acentuação",
+    "text": "A forma 'pôde' (com acento) indica:",
+    "options": [
+      "presente do indicativo",
+      "pretérito perfeito do indicativo",
+      "futuro do presente",
+      "imperativo",
+      "gerúndio"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Pôde' é pretérito perfeito (ele pôde ontem); 'pode' é presente. O acento diferencial permanece."
+  },
+  {
+    "id": "por23",
+    "discipline": "portugues",
+    "topic": "Formação de palavras",
+    "text": "A palavra 'infeliz' é formada por derivação:",
+    "options": [
+      "sufixal",
+      "prefixal",
+      "parassintética",
+      "regressiva",
+      "imprópria"
+    ],
+    "correctIndex": 1,
+    "explanation": "Acrescentou-se o prefixo 'in-' (negação) a 'feliz': derivação prefixal."
+  },
+  {
+    "id": "por24",
+    "discipline": "portugues",
+    "topic": "Formação de palavras",
+    "text": "Em 'livraria', o sufixo '-aria' indica:",
+    "options": [
+      "ação",
+      "lugar onde se vende ou guarda algo",
+      "qualidade",
+      "diminutivo",
+      "profissão apenas"
+    ],
+    "correctIndex": 1,
+    "explanation": "'-aria' forma substantivos que indicam lugar de comércio ou guarda: livraria, padaria, papelaria."
+  },
+  {
+    "id": "por25",
+    "discipline": "portugues",
+    "topic": "Sintaxe",
+    "text": "Na frase 'O guarda abordou o motorista', 'o motorista' é:",
+    "options": [
+      "sujeito",
+      "objeto direto",
+      "objeto indireto",
+      "adjunto adverbial",
+      "vocativo"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Abordar' é transitivo direto: quem aborda, aborda alguém. 'O motorista' completa o verbo sem preposição: objeto direto."
+  },
+  {
+    "id": "por26",
+    "discipline": "portugues",
+    "topic": "Sintaxe",
+    "text": "Na frase 'Ontem, a equipe patrulhou o centro', 'ontem' é adjunto adverbial de:",
+    "options": [
+      "lugar",
+      "modo",
+      "tempo",
+      "causa",
+      "intensidade"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Ontem' indica quando a ação ocorreu: adjunto adverbial de tempo."
+  },
+  {
+    "id": "por27",
+    "discipline": "portugues",
+    "topic": "Variação linguística",
+    "text": "A frase adequada a um documento oficial é:",
+    "options": [
+      "A gente vai tá reforçando a ronda, tá ligado?",
+      "Informamos que o patrulhamento será reforçado.",
+      "Vamo reforçar a ronda aí, pessoal.",
+      "O patrulhamento vai ser reforçado, né?",
+      "Tamo junto no reforço da ronda."
+    ],
+    "correctIndex": 1,
+    "explanation": "Documentos oficiais exigem a norma-padrão formal da língua."
+  },
+  {
+    "id": "por28",
+    "discipline": "portugues",
+    "topic": "Tipologia textual",
+    "text": "Uma receita de bolo e um manual de instruções são textos predominantemente:",
+    "options": [
+      "narrativos",
+      "descritivos",
+      "injuntivos",
+      "argumentativos",
+      "líricos"
+    ],
+    "correctIndex": 2,
+    "explanation": "Textos injuntivos orientam o leitor a executar ações (verbos no imperativo/infinitivo)."
+  },
+  {
+    "id": "por29",
+    "discipline": "portugues",
+    "topic": "Semântica",
+    "text": "A palavra 'banco' (assento e instituição financeira) é exemplo de:",
+    "options": [
+      "polissemia",
+      "antonímia",
+      "eufemismo",
+      "catacrese",
+      "silepse"
+    ],
+    "correctIndex": 0,
+    "explanation": "Uma mesma palavra com vários sentidos relacionados ao uso: polissemia."
+  },
+  {
+    "id": "por30",
+    "discipline": "portugues",
+    "topic": "Concordância verbal",
+    "text": "Assinale a frase CORRETA:",
+    "options": [
+      "Mais de um guarda faltaram ao plantão.",
+      "Mais de um guarda faltou ao plantão.",
+      "Mais de um guardas faltou ao plantão.",
+      "Mais de uns guarda faltaram ao plantão.",
+      "Mais de um guarda faltarão ontem."
+    ],
+    "correctIndex": 1,
+    "explanation": "Com 'mais de um' + substantivo no singular, o verbo fica no singular: 'mais de um guarda faltou'."
+  },
+  {
+    "id": "inf01",
+    "discipline": "informatica",
+    "topic": "Hardware",
+    "text": "O componente responsável por executar as instruções e processar os dados do computador é:",
+    "options": [
+      "memória RAM",
+      "processador (CPU)",
+      "disco rígido",
+      "placa de rede",
+      "fonte de alimentação"
+    ],
+    "correctIndex": 1,
+    "explanation": "A CPU (processador) executa as instruções dos programas."
+  },
+  {
+    "id": "inf02",
+    "discipline": "informatica",
+    "topic": "Hardware",
+    "text": "Sobre a memória RAM, é correto afirmar que ela é:",
+    "options": [
+      "permanente e guarda os arquivos",
+      "volátil: perde os dados ao desligar",
+      "usada só para imprimir",
+      "um tipo de monitor",
+      "maior que o SSD em capacidade"
+    ],
+    "correctIndex": 1,
+    "explanation": "A RAM é memória de trabalho, volátil. Arquivos ficam no armazenamento (SSD/HD)."
+  },
+  {
+    "id": "inf03",
+    "discipline": "informatica",
+    "topic": "Sistemas operacionais",
+    "text": "Qual das opções é um sistema operacional de código aberto citado no edital?",
+    "options": [
+      "Windows 11",
+      "Linux",
+      "Microsoft 365",
+      "Google Chrome",
+      "WhatsApp"
+    ],
+    "correctIndex": 1,
+    "explanation": "O edital cita Windows 11 e Linux como sistemas operacionais."
+  },
+  {
+    "id": "inf04",
+    "discipline": "informatica",
+    "topic": "Suítes de aplicativos",
+    "text": "No LibreOffice, o aplicativo de planilhas eletrônicas é o:",
+    "options": [
+      "Writer",
+      "Impress",
+      "Calc",
+      "Draw",
+      "Base"
+    ],
+    "correctIndex": 2,
+    "explanation": "LibreOffice Calc = planilhas (equivalente ao Excel). Writer = textos; Impress = apresentações."
+  },
+  {
+    "id": "inf05",
+    "discipline": "informatica",
+    "topic": "Planilhas",
+    "text": "No Microsoft Excel, a fórmula que soma os valores de A1 até A5 é:",
+    "options": [
+      "=SOMA(A1:A5)",
+      "=SOMA(A1;A5)",
+      "SOMA(A1-A5)",
+      "=TOTAL(A1:A5)",
+      "=A1+A5"
+    ],
+    "correctIndex": 0,
+    "explanation": "=SOMA(A1:A5) soma todo o intervalo. Os dois-pontos indicam 'de A1 até A5'."
+  },
+  {
+    "id": "inf06",
+    "discipline": "informatica",
+    "topic": "Atalhos",
+    "text": "O atalho Ctrl+Z, na maioria dos programas, serve para:",
+    "options": [
+      "salvar",
+      "desfazer a última ação",
+      "imprimir",
+      "copiar",
+      "fechar a janela"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ctrl+Z desfaz; Ctrl+C copia, Ctrl+V cola, Ctrl+S salva (em muitos programas)."
+  },
+  {
+    "id": "inf07",
+    "discipline": "informatica",
+    "topic": "Segurança da informação",
+    "text": "Um e-mail falso que imita um banco para roubar senhas é um exemplo de:",
+    "options": [
+      "backup",
+      "phishing",
+      "firewall",
+      "criptografia",
+      "spam de propaganda apenas"
+    ],
+    "correctIndex": 1,
+    "explanation": "Phishing é a fraude que 'pesca' dados fingindo ser uma instituição confiável."
+  },
+  {
+    "id": "inf08",
+    "discipline": "informatica",
+    "topic": "Segurança da informação",
+    "text": "O malware que criptografa os arquivos e exige pagamento para liberá-los é o:",
+    "options": [
+      "spyware",
+      "adware",
+      "ransomware",
+      "worm",
+      "keylogger"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ransomware sequestra os dados (ransom = resgate). Backup atualizado é a principal defesa."
+  },
+  {
+    "id": "inf09",
+    "discipline": "informatica",
+    "topic": "Segurança da informação",
+    "text": "A melhor prática para proteger uma conta importante é:",
+    "options": [
+      "usar a mesma senha em tudo",
+      "senha forte e autenticação em dois fatores",
+      "anotar a senha no monitor",
+      "compartilhar a senha com a equipe",
+      "usar a data de nascimento"
+    ],
+    "correctIndex": 1,
+    "explanation": "Senha forte e única + verificação em duas etapas (2FA) reduz drasticamente o risco."
+  },
+  {
+    "id": "inf10",
+    "discipline": "informatica",
+    "topic": "Armazenamento em nuvem",
+    "text": "São serviços de armazenamento em nuvem citados no edital:",
+    "options": [
+      "OneDrive e Google Drive",
+      "Paint e Bloco de Notas",
+      "Edge e Firefox",
+      "Outlook e Gmail",
+      "Moodle e Classroom"
+    ],
+    "correctIndex": 0,
+    "explanation": "OneDrive (Microsoft) e Google Drive guardam arquivos na nuvem."
+  },
+  {
+    "id": "inf11",
+    "discipline": "informatica",
+    "topic": "Internet",
+    "text": "Microsoft Edge, Mozilla Firefox e Google Chrome são:",
+    "options": [
+      "sistemas operacionais",
+      "navegadores de internet",
+      "antivírus",
+      "editores de texto",
+      "redes sociais"
+    ],
+    "correctIndex": 1,
+    "explanation": "São navegadores (browsers) para acessar páginas da web."
+  },
+  {
+    "id": "inf12",
+    "discipline": "informatica",
+    "topic": "Redes",
+    "text": "Em uma rede de computadores, o endereço que identifica cada dispositivo na rede é o:",
+    "options": [
+      "endereço IP",
+      "endereço de e-mail",
+      "número de série",
+      "código de barras",
+      "CEP"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cada dispositivo recebe um endereço IP para ser localizado na rede."
+  },
+  {
+    "id": "inf13",
+    "discipline": "informatica",
+    "topic": "Arquivos",
+    "text": "A extensão '.pdf' indica, em geral, um arquivo de:",
+    "options": [
+      "planilha",
+      "documento portátil",
+      "música",
+      "vídeo",
+      "programa executável"
+    ],
+    "correctIndex": 1,
+    "explanation": "PDF (Portable Document Format) mantém a formatação do documento em qualquer dispositivo."
+  },
+  {
+    "id": "inf14",
+    "discipline": "informatica",
+    "topic": "Arquivos",
+    "text": "Um arquivo '.zip' é usado para:",
+    "options": [
+      "editar imagens",
+      "compactar arquivos",
+      "navegar na internet",
+      "enviar e-mail",
+      "formatar o disco"
+    ],
+    "correctIndex": 1,
+    "explanation": "ZIP compacta um ou vários arquivos, reduzindo o tamanho para guardar ou enviar."
+  },
+  {
+    "id": "inf15",
+    "discipline": "informatica",
+    "topic": "Segurança da informação",
+    "text": "O firewall tem a função de:",
+    "options": [
+      "acelerar a internet",
+      "controlar o tráfego de rede e bloquear acessos indevidos",
+      "aumentar a memória RAM",
+      "imprimir documentos",
+      "criar senhas"
+    ],
+    "correctIndex": 1,
+    "explanation": "O firewall filtra o tráfego que entra e sai da rede, bloqueando o que não é permitido."
+  },
+  {
+    "id": "inf16",
+    "discipline": "informatica",
+    "topic": "Backup",
+    "text": "Fazer backup significa:",
+    "options": [
+      "apagar arquivos antigos",
+      "manter cópia de segurança dos dados",
+      "formatar o computador",
+      "instalar um antivírus",
+      "desligar o computador"
+    ],
+    "correctIndex": 1,
+    "explanation": "Backup é a cópia de segurança que permite recuperar dados em caso de perda ou ataque."
+  },
+  {
+    "id": "inf17",
+    "discipline": "informatica",
+    "topic": "Inteligência Artificial",
+    "text": "Uma aplicação típica de Inteligência Artificial generativa é:",
+    "options": [
+      "produzir textos e respostas a partir de comandos do usuário",
+      "aumentar a voltagem do computador",
+      "trocar o cabo de rede",
+      "imprimir em cores",
+      "carregar a bateria"
+    ],
+    "correctIndex": 0,
+    "explanation": "IA generativa cria conteúdo novo (texto, imagem, código) a partir de instruções."
+  },
+  {
+    "id": "inf18",
+    "discipline": "informatica",
+    "topic": "Correio eletrônico",
+    "text": "Outlook e Gmail são exemplos de:",
+    "options": [
+      "navegadores",
+      "aplicativos de correio eletrônico",
+      "planilhas",
+      "sistemas operacionais",
+      "ferramentas de backup"
+    ],
+    "correctIndex": 1,
+    "explanation": "São serviços/aplicativos de e-mail citados no conteúdo programático."
+  },
+  {
+    "id": "inf19",
+    "discipline": "informatica",
+    "topic": "Ambientes virtuais",
+    "text": "Moodle e Google Classroom são:",
+    "options": [
+      "redes sociais",
+      "ambientes virtuais de aprendizagem",
+      "antivírus",
+      "editores de vídeo",
+      "lojas de aplicativos"
+    ],
+    "correctIndex": 1,
+    "explanation": "São plataformas de ensino a distância (AVA), citadas expressamente no edital."
+  },
+  {
+    "id": "inf20",
+    "discipline": "informatica",
+    "topic": "Hardware",
+    "text": "Um SSD, em comparação com um HD mecânico tradicional, geralmente:",
+    "options": [
+      "é mais lento",
+      "não tem partes móveis e é mais rápido",
+      "só funciona sem energia",
+      "guarda dados só por 1 dia",
+      "é um tipo de impressora"
+    ],
+    "correctIndex": 1,
+    "explanation": "O SSD usa memória flash, sem discos girando: mais rápido e resistente a impactos."
+  },
+  {
+    "id": "log01",
+    "discipline": "logica",
+    "topic": "Lógica proposicional",
+    "text": "A negação de 'Todos os guardas estão de plantão' é:",
+    "options": [
+      "Nenhum guarda está de plantão",
+      "Algum guarda não está de plantão",
+      "Todos os guardas não estão de plantão",
+      "Algum guarda está de plantão",
+      "Nenhum guarda não está de plantão"
+    ],
+    "correctIndex": 1,
+    "explanation": "Negar 'todos' é afirmar que existe pelo menos um que não: 'algum guarda não está de plantão'."
+  },
+  {
+    "id": "log02",
+    "discipline": "logica",
+    "topic": "Lógica proposicional",
+    "text": "Se 'Se chove, então a ronda é reforçada' é verdadeira, também é verdadeira:",
+    "options": [
+      "Se a ronda é reforçada, então chove",
+      "Se não chove, então a ronda não é reforçada",
+      "Se a ronda não é reforçada, então não chove",
+      "Chove e a ronda não é reforçada",
+      "Se não chove, então a ronda é reforçada"
+    ],
+    "correctIndex": 2,
+    "explanation": "A contrapositiva é equivalente: 'se não Q, então não P'."
+  },
+  {
+    "id": "log03",
+    "discipline": "logica",
+    "topic": "Porcentagem",
+    "text": "Um salário de R$ 2.800,00 recebe aumento de 10%. O novo valor é:",
+    "options": [
+      "R$ 2.880,00",
+      "R$ 3.000,00",
+      "R$ 3.080,00",
+      "R$ 3.280,00",
+      "R$ 2.900,00"
+    ],
+    "correctIndex": 2,
+    "explanation": "10% de 2.800 = 280. Novo salário: 2.800 + 280 = 3.080."
+  },
+  {
+    "id": "log04",
+    "discipline": "logica",
+    "topic": "Regra de três",
+    "text": "Se 4 guardas patrulham uma área em 6 horas, mantido o ritmo, 8 guardas patrulhariam a mesma área em:",
+    "options": [
+      "12 horas",
+      "6 horas",
+      "4 horas",
+      "3 horas",
+      "2 horas"
+    ],
+    "correctIndex": 3,
+    "explanation": "Grandezas inversamente proporcionais: dobrando os guardas, o tempo cai pela metade: 3 horas."
+  },
+  {
+    "id": "log05",
+    "discipline": "logica",
+    "topic": "Média",
+    "text": "As notas de um candidato foram 70, 80 e 90. A média aritmética é:",
+    "options": [
+      "75",
+      "80",
+      "85",
+      "90",
+      "240"
+    ],
+    "correctIndex": 1,
+    "explanation": "(70+80+90) ÷ 3 = 240 ÷ 3 = 80."
+  },
+  {
+    "id": "log06",
+    "discipline": "logica",
+    "topic": "Conjuntos",
+    "text": "Num grupo de 50 pessoas, 30 falam inglês, 20 falam espanhol e 10 falam os dois. Quantas não falam nenhum dos dois?",
+    "options": [
+      "0",
+      "5",
+      "10",
+      "15",
+      "20"
+    ],
+    "correctIndex": 2,
+    "explanation": "Falam pelo menos um: 30+20−10 = 40. Não falam nenhum: 50−40 = 10."
+  },
+  {
+    "id": "log07",
+    "discipline": "logica",
+    "topic": "Probabilidade",
+    "text": "Ao lançar um dado comum de 6 faces, a probabilidade de sair um número par é:",
+    "options": [
+      "1/6",
+      "1/3",
+      "1/2",
+      "2/3",
+      "5/6"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pares: 2, 4, 6 → 3 casos em 6 = 1/2."
+  },
+  {
+    "id": "log08",
+    "discipline": "logica",
+    "topic": "Análise combinatória",
+    "text": "De quantas maneiras 5 guardas podem formar uma fila, um atrás do outro?",
+    "options": [
+      "25",
+      "60",
+      "100",
+      "120",
+      "720"
+    ],
+    "correctIndex": 3,
+    "explanation": "Permutação de 5: 5! = 5×4×3×2×1 = 120."
+  },
+  {
+    "id": "log09",
+    "discipline": "logica",
+    "topic": "Análise combinatória",
+    "text": "Uma comissão de 2 pessoas será escolhida entre 6 candidatos, sem importar a ordem. O número de comissões possíveis é:",
+    "options": [
+      "12",
+      "15",
+      "30",
+      "36",
+      "6"
+    ],
+    "correctIndex": 1,
+    "explanation": "Combinação C(6,2) = 6×5 ÷ 2 = 15."
+  },
+  {
+    "id": "log10",
+    "discipline": "logica",
+    "topic": "Geometria",
+    "text": "Um terreno retangular mede 20 m de frente por 30 m de fundo. Seu perímetro é:",
+    "options": [
+      "50 m",
+      "60 m",
+      "100 m",
+      "600 m",
+      "120 m"
+    ],
+    "correctIndex": 2,
+    "explanation": "Perímetro = 2×(20+30) = 100 m. (600 m² seria a área.)"
+  },
+  {
+    "id": "log11",
+    "discipline": "logica",
+    "topic": "Geometria",
+    "text": "A área de um quadrado de lado 9 m é:",
+    "options": [
+      "18 m²",
+      "36 m²",
+      "81 m²",
+      "90 m²",
+      "27 m²"
+    ],
+    "correctIndex": 2,
+    "explanation": "Área do quadrado = lado × lado = 9×9 = 81 m²."
+  },
+  {
+    "id": "log12",
+    "discipline": "logica",
+    "topic": "Sequências",
+    "text": "O próximo número da sequência 2, 6, 12, 20, 30, ... é:",
+    "options": [
+      "36",
+      "40",
+      "42",
+      "44",
+      "48"
+    ],
+    "correctIndex": 2,
+    "explanation": "Diferenças: 4, 6, 8, 10, próxima 12 → 30+12 = 42. (É n×(n+1).)"
+  },
+  {
+    "id": "log13",
+    "discipline": "logica",
+    "topic": "Aritmética",
+    "text": "Um produto de R$ 200,00 teve desconto de 25%. O preço final é:",
+    "options": [
+      "R$ 175,00",
+      "R$ 160,00",
+      "R$ 150,00",
+      "R$ 125,00",
+      "R$ 180,00"
+    ],
+    "correctIndex": 2,
+    "explanation": "25% de 200 = 50. Preço final: 200 − 50 = 150."
+  },
+  {
+    "id": "log14",
+    "discipline": "logica",
+    "topic": "Lógica proposicional",
+    "text": "Sabendo que 'P ou Q' é verdadeira e P é falsa, conclui-se que:",
+    "options": [
+      "Q é falsa",
+      "Q é verdadeira",
+      "nada se pode concluir",
+      "P e Q são falsas",
+      "P é verdadeira"
+    ],
+    "correctIndex": 1,
+    "explanation": "Na disjunção, se um lado é falso e o todo é verdadeiro, o outro lado é verdadeiro."
+  },
+  {
+    "id": "imp01",
+    "discipline": "imperatriz",
+    "topic": "História",
+    "text": "Imperatriz foi fundada em 16 de julho de 1852 por:",
+    "options": [
+      "Frei Manoel Procópio do Coração de Maria",
+      "Dom Pedro II",
+      "Godofredo Viana",
+      "Juscelino Kubitschek",
+      "Bandeirantes paulistas em 1658"
+    ],
+    "correctIndex": 0,
+    "explanation": "A fundação, em 16/07/1852, é atribuída a Frei Manoel Procópio do Coração de Maria (IBGE/Prefeitura)."
+  },
+  {
+    "id": "imp02",
+    "discipline": "imperatriz",
+    "topic": "História",
+    "text": "O nome 'Imperatriz' foi dado em homenagem a:",
+    "options": [
+      "Imperatriz Leopoldina",
+      "Imperatriz Teresa Cristina",
+      "Rainha Maria I",
+      "Princesa Isabel",
+      "Imperatriz do Tocantins"
+    ],
+    "correctIndex": 1,
+    "explanation": "A Vila de Imperatriz (1856) homenageou Teresa Cristina, esposa de Dom Pedro II."
+  },
+  {
+    "id": "imp03",
+    "discipline": "imperatriz",
+    "topic": "História",
+    "text": "Antes de se chamar Imperatriz, a povoação era conhecida como:",
+    "options": [
+      "Santa Teresa do Tocantins",
+      "Vila Nova do Grajaú",
+      "Porto Franco",
+      "Santa Rita do Tocantins",
+      "Colônia do Tocantins"
+    ],
+    "correctIndex": 0,
+    "explanation": "O nome inicial foi Colônia Militar/Povoação de Santa Tereza (Teresa) do Tocantins."
+  },
+  {
+    "id": "imp04",
+    "discipline": "imperatriz",
+    "topic": "História",
+    "text": "Imperatriz foi elevada à categoria de cidade em:",
+    "options": [
+      "1852",
+      "1856",
+      "22 de abril de 1924",
+      "1958",
+      "1988"
+    ],
+    "correctIndex": 2,
+    "explanation": "A elevação a cidade ocorreu em 22/04/1924, no governo Godofredo Viana."
+  },
+  {
+    "id": "imp05",
+    "discipline": "imperatriz",
+    "topic": "Geografia",
+    "text": "O rio que banha Imperatriz e faz divisa com o estado do Tocantins é o:",
+    "options": [
+      "Rio Itapecuru",
+      "Rio Mearim",
+      "Rio Tocantins",
+      "Rio Parnaíba",
+      "Rio Grajaú"
+    ],
+    "correctIndex": 2,
+    "explanation": "Imperatriz fica na margem direita do rio Tocantins, na divisa com o estado do Tocantins."
+  },
+  {
+    "id": "imp06",
+    "discipline": "imperatriz",
+    "topic": "Geografia",
+    "text": "A rodovia Belém–Brasília, cuja construção a partir de 1958 impulsionou o crescimento de Imperatriz, é a:",
+    "options": [
+      "BR-222",
+      "BR-226",
+      "BR-010",
+      "BR-316",
+      "BR-135"
+    ],
+    "correctIndex": 2,
+    "explanation": "A BR-010 (Belém–Brasília) corta Imperatriz e tirou a cidade do isolamento."
+  },
+  {
+    "id": "imp07",
+    "discipline": "imperatriz",
+    "topic": "Dados do IBGE",
+    "text": "Segundo o IBGE, o gentílico de quem nasce em Imperatriz é:",
+    "options": [
+      "imperatrizense",
+      "imperatrizano",
+      "imperatriense",
+      "tocantinense",
+      "imperatrizista"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gentílico oficial: imperatrizense (IBGE Cidades)."
+  },
+  {
+    "id": "imp08",
+    "discipline": "imperatriz",
+    "topic": "Dados do IBGE",
+    "text": "A população de Imperatriz no Censo 2022, segundo o IBGE, foi de:",
+    "options": [
+      "159.000 habitantes",
+      "273.110 habitantes",
+      "350.000 habitantes",
+      "1.000.000 de habitantes",
+      "98.500 habitantes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Censo 2022: 273.110 pessoas (IBGE)."
+  },
+  {
+    "id": "imp09",
+    "discipline": "imperatriz",
+    "topic": "Geografia",
+    "text": "Segundo o IBGE, o bioma predominante em Imperatriz é:",
+    "options": [
+      "Amazônia",
+      "Caatinga",
+      "Cerrado",
+      "Pantanal",
+      "Mata Atlântica"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bioma predominante: Cerrado (IBGE, Biomas 2024), em área de transição."
+  },
+  {
+    "id": "imp10",
+    "discipline": "imperatriz",
+    "topic": "Geografia",
+    "text": "Imperatriz está localizada em qual mesorregião do Maranhão?",
+    "options": [
+      "Norte Maranhense",
+      "Oeste Maranhense",
+      "Centro Maranhense",
+      "Leste Maranhense",
+      "Sul Maranhense"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mesorregião do Oeste Maranhense; microrregião de Imperatriz (IBGE)."
+  },
+  {
+    "id": "imp11",
+    "discipline": "imperatriz",
+    "topic": "História",
+    "text": "Um dos títulos pelos quais Imperatriz é conhecida é:",
+    "options": [
+      "Princesa do Tocantins",
+      "Cidade das Mangueiras",
+      "Capital do Babaçu",
+      "Porta do Sertão",
+      "Cidade do Sol"
+    ],
+    "correctIndex": 0,
+    "explanation": "Entre os títulos: Princesa do Tocantins, Portal da Amazônia e Capital Brasileira da Energia."
+  },
+  {
+    "id": "imp12",
+    "discipline": "imperatriz",
+    "topic": "Economia",
+    "text": "No Maranhão, Imperatriz é considerada:",
+    "options": [
+      "o menor centro populacional do estado",
+      "o segundo maior centro econômico, político, cultural e populacional do estado",
+      "a capital administrativa do estado",
+      "um município sem atividade comercial relevante",
+      "o maior porto do estado"
+    ],
+    "correctIndex": 1,
+    "explanation": "É o segundo maior centro do Maranhão e polo do sudoeste maranhense, norte do Tocantins e sul do Pará."
+  },
+  {
+    "id": "imp13",
+    "discipline": "imperatriz",
+    "topic": "Dados do IBGE",
+    "text": "O aniversário do município de Imperatriz é comemorado em:",
+    "options": [
+      "22 de abril",
+      "16 de julho",
+      "27 de agosto",
+      "7 de setembro",
+      "28 de julho"
+    ],
+    "correctIndex": 1,
+    "explanation": "Aniversário em 16 de julho, data da fundação em 1852."
+  },
+  {
+    "id": "imp14",
+    "discipline": "imperatriz",
+    "topic": "Geografia",
+    "text": "Além da BR-010, quais rodovias federais são citadas como acesso a Imperatriz?",
+    "options": [
+      "BR-316 e BR-135",
+      "BR-226 e BR-222",
+      "BR-230 e BR-364",
+      "BR-101 e BR-116",
+      "BR-402 e BR-343"
+    ],
+    "correctIndex": 1,
+    "explanation": "Acesso rodoviário: BR-010, BR-226 e BR-222, além da ferrovia Norte-Sul."
+  },
+  {
+    "id": "imp15",
+    "discipline": "imperatriz",
+    "topic": "Dados do IBGE",
+    "text": "A área territorial de Imperatriz, segundo o IBGE, é de aproximadamente:",
+    "options": [
+      "369 km²",
+      "869 km²",
+      "1.369 km²",
+      "3.690 km²",
+      "13.690 km²"
+    ],
+    "correctIndex": 2,
+    "explanation": "Área de 1.369,039 km² (IBGE, 2025)."
+  },
+  {
+    "id": "imp16",
+    "discipline": "imperatriz",
+    "topic": "Dados do IBGE",
+    "text": "O IDHM de Imperatriz (2010), segundo o IBGE, é:",
+    "options": [
+      "0,531",
+      "0,631",
+      "0,731",
+      "0,831",
+      "0,931"
+    ],
+    "correctIndex": 2,
+    "explanation": "IDHM 2010 = 0,731, faixa de alto desenvolvimento humano."
+  },
+  {
+    "id": "esp01",
+    "discipline": "especificos",
+    "topic": "Direito Constitucional",
+    "text": "Segundo o art. 144 da Constituição Federal, a segurança pública é:",
+    "options": [
+      "dever apenas das Forças Armadas",
+      "dever do Estado, direito e responsabilidade de todos",
+      "responsabilidade exclusiva dos municípios",
+      "dever apenas das polícias estaduais",
+      "função privada das empresas de segurança"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 144, caput: 'a segurança pública, dever do Estado, direito e responsabilidade de todos'."
+  },
+  {
+    "id": "esp02",
+    "discipline": "especificos",
+    "topic": "Direito Constitucional",
+    "text": "O § 8º do art. 144 da Constituição prevê que os municípios poderão constituir guardas municipais destinadas à proteção de:",
+    "options": [
+      "fronteiras nacionais",
+      "bens, serviços e instalações municipais",
+      "rodovias federais",
+      "portos e aeroportos",
+      "embaixadas"
+    ],
+    "correctIndex": 1,
+    "explanation": "CF, art. 144, § 8º: guardas municipais para proteção dos bens, serviços e instalações do município."
+  },
+  {
+    "id": "esp03",
+    "discipline": "especificos",
+    "topic": "Direito Constitucional",
+    "text": "São princípios da Administração Pública previstos no art. 37 da Constituição (LIMPE):",
+    "options": [
+      "legalidade, impessoalidade, moralidade, publicidade e eficiência",
+      "liberdade, igualdade, fraternidade, justiça e ordem",
+      "legalidade, pessoalidade, moralidade, sigilo e eficiência",
+      "impessoalidade, moralidade, publicidade, economia e celeridade",
+      "legalidade, impessoalidade, moralidade, publicidade e economia"
+    ],
+    "correctIndex": 0,
+    "explanation": "Art. 37, caput: legalidade, impessoalidade, moralidade, publicidade e eficiência."
+  },
+  {
+    "id": "esp04",
+    "discipline": "especificos",
+    "topic": "Direito Constitucional",
+    "text": "O art. 5º da Constituição trata de:",
+    "options": [
+      "organização dos poderes",
+      "direitos e deveres individuais e coletivos",
+      "sistema tributário",
+      "ordem econômica",
+      "política urbana"
+    ],
+    "correctIndex": 1,
+    "explanation": "O art. 5º é o catálogo dos direitos e garantias fundamentais individuais e coletivos."
+  },
+  {
+    "id": "esp05",
+    "discipline": "especificos",
+    "topic": "Jurisprudência STF",
+    "text": "No RE 608.588/SP (Tema 656), o STF reconheceu que as guardas municipais podem exercer:",
+    "options": [
+      "polícia judiciária, investigando crimes",
+      "ações de segurança urbana, inclusive policiamento ostensivo e comunitário",
+      "funções das Forças Armadas",
+      "julgamento de infrações penais",
+      "fiscalização tributária federal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tema 656: é constitucional o policiamento ostensivo e comunitário pelas guardas, excluída a polícia judiciária e com controle externo do MP."
+  },
+  {
+    "id": "esp06",
+    "discipline": "especificos",
+    "topic": "Jurisprudência STF",
+    "text": "Na ADPF 995/DF, o STF reconheceu as guardas municipais como:",
+    "options": [
+      "órgãos fora do sistema de segurança pública",
+      "integrantes do Sistema de Segurança Pública",
+      "empresas públicas municipais",
+      "forças auxiliares do Exército",
+      "órgãos do Poder Judiciário"
+    ],
+    "correctIndex": 1,
+    "explanation": "ADPF 995: guardas municipais devidamente criadas integram o Sistema de Segurança Pública."
+  },
+  {
+    "id": "esp07",
+    "discipline": "especificos",
+    "topic": "Direito Penal",
+    "text": "Segundo o art. 14 do Código Penal, diz-se tentado o crime quando, iniciada a execução, ele não se consuma por:",
+    "options": [
+      "vontade do agente",
+      "circunstâncias alheias à vontade do agente",
+      "falta de vítima",
+      "erro de pontaria apenas",
+      "prescrição"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tentativa: execução iniciada e não consumação por circunstâncias alheias à vontade do agente."
+  },
+  {
+    "id": "esp08",
+    "discipline": "especificos",
+    "topic": "Direito Penal",
+    "text": "São causas de exclusão de ilicitude (art. 23 do CP), EXCETO:",
+    "options": [
+      "estado de necessidade",
+      "legítima defesa",
+      "estrito cumprimento do dever legal",
+      "arrependimento posterior",
+      "exercício regular de direito"
+    ],
+    "correctIndex": 3,
+    "explanation": "Art. 23: estado de necessidade, legítima defesa, estrito cumprimento do dever legal e exercício regular de direito. Arrependimento posterior (art. 16) só reduz a pena."
+  },
+  {
+    "id": "esp09",
+    "discipline": "especificos",
+    "topic": "Direito Penal",
+    "text": "A legítima defesa (art. 25 do CP) exige o uso de meios necessários, com moderação, para repelir:",
+    "options": [
+      "qualquer ofensa passada",
+      "injusta agressão, atual ou iminente",
+      "ordem de superior",
+      "crítica verbal apenas",
+      "dívida vencida"
+    ],
+    "correctIndex": 1,
+    "explanation": "Legítima defesa repele injusta agressão atual ou iminente, a direito próprio ou alheio."
+  },
+  {
+    "id": "esp10",
+    "discipline": "especificos",
+    "topic": "Direito Penal",
+    "text": "Subtrair coisa alheia móvel, para si ou para outrem, configura o crime de:",
+    "options": [
+      "roubo",
+      "furto",
+      "estelionato",
+      "apropriação indébita",
+      "receptação"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 155 do CP: furto. Se houver violência ou grave ameaça, é roubo (art. 157)."
+  },
+  {
+    "id": "esp11",
+    "discipline": "especificos",
+    "topic": "Direito Penal",
+    "text": "O que diferencia o roubo (art. 157) do furto (art. 155) é:",
+    "options": [
+      "o valor da coisa",
+      "o emprego de violência ou grave ameaça",
+      "o horário do crime",
+      "a idade da vítima",
+      "o local do crime"
+    ],
+    "correctIndex": 1,
+    "explanation": "Roubo é a subtração mediante violência ou grave ameaça à pessoa."
+  },
+  {
+    "id": "esp12",
+    "discipline": "especificos",
+    "topic": "Direito Penal",
+    "text": "Apropriar-se de dinheiro público de que tem a posse em razão do cargo configura:",
+    "options": [
+      "corrupção passiva",
+      "peculato",
+      "concussão",
+      "prevaricação",
+      "furto qualificado"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 312 do CP: peculato — apropriação ou desvio de bem público pelo funcionário."
+  },
+  {
+    "id": "esp13",
+    "discipline": "especificos",
+    "topic": "Direito Penal",
+    "text": "Solicitar ou receber vantagem indevida em razão da função pública configura:",
+    "options": [
+      "peculato",
+      "corrupção passiva",
+      "abuso de autoridade apenas",
+      "estelionato",
+      "extorsão"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 317 do CP: corrupção passiva. Exigir (impor) a vantagem é concussão (art. 316)."
+  },
+  {
+    "id": "esp14",
+    "discipline": "especificos",
+    "topic": "Direito Penal",
+    "text": "Para fins penais (art. 327 do CP), considera-se funcionário público quem:",
+    "options": [
+      "apenas quem foi aprovado em concurso",
+      "exerce cargo, emprego ou função pública, ainda que transitoriamente ou sem remuneração",
+      "apenas quem tem cargo efetivo",
+      "apenas agentes políticos",
+      "apenas militares"
+    ],
+    "correctIndex": 1,
+    "explanation": "O conceito penal é amplo: abrange quem exerce função pública, mesmo temporária e sem remuneração."
+  },
+  {
+    "id": "esp15",
+    "discipline": "especificos",
+    "topic": "Direito Penal",
+    "text": "Retardar ou deixar de praticar ato de ofício para satisfazer interesse ou sentimento pessoal configura:",
+    "options": [
+      "concussão",
+      "prevaricação",
+      "peculato",
+      "corrupção ativa",
+      "desobediência"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 319 do CP: prevaricação."
+  },
+  {
+    "id": "esp16",
+    "discipline": "especificos",
+    "topic": "Processo Penal",
+    "text": "Segundo o art. 301 do Código de Processo Penal, qualquer pessoa do povo pode, e as autoridades policiais e seus agentes devem, prender quem:",
+    "options": [
+      "for suspeito de qualquer crime",
+      "for encontrado em flagrante delito",
+      "tiver antecedentes criminais",
+      "desobedecer a uma ordem verbal",
+      "estiver sem documentos"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 301 do CPP: prisão em flagrante por qualquer do povo (faculdade) e pela polícia (dever)."
+  },
+  {
+    "id": "esp17",
+    "discipline": "especificos",
+    "topic": "Processo Penal",
+    "text": "Considera-se em flagrante delito quem (art. 302 do CPP):",
+    "options": [
+      "está cometendo a infração penal",
+      "foi condenado em outro processo",
+      "é denunciado anonimamente",
+      "possui mandado de busca",
+      "confessa um crime antigo"
+    ],
+    "correctIndex": 0,
+    "explanation": "Art. 302, I: quem está cometendo a infração. Também quem acaba de cometê-la, é perseguido logo após ou encontrado logo depois com instrumentos/objetos do crime."
+  },
+  {
+    "id": "esp18",
+    "discipline": "especificos",
+    "topic": "Processo Penal",
+    "text": "O inquérito policial tem por finalidade principal:",
+    "options": [
+      "julgar o acusado",
+      "apurar a infração penal e sua autoria",
+      "aplicar a pena",
+      "conceder liberdade provisória",
+      "arquivar processos"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 4º do CPP: apuração das infrações penais e da autoria, para subsidiar a ação penal."
+  },
+  {
+    "id": "esp19",
+    "discipline": "especificos",
+    "topic": "Processo Penal",
+    "text": "A cadeia de custódia (arts. 158-A a 158-F do CPP) serve para:",
+    "options": [
+      "prender o suspeito",
+      "garantir a preservação e rastreabilidade dos vestígios coletados",
+      "escoltar presos",
+      "guardar armas apreendidas apenas",
+      "registrar ocorrências"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cadeia de custódia documenta todas as etapas do vestígio, da coleta ao descarte, preservando sua integridade."
+  },
+  {
+    "id": "esp20",
+    "discipline": "especificos",
+    "topic": "Processo Penal",
+    "text": "A busca pessoal, segundo o CPP, pode ser realizada quando houver:",
+    "options": [
+      "ordem verbal de qualquer cidadão",
+      "fundada suspeita de que a pessoa oculte arma ou objeto ilícito",
+      "apenas com mandado judicial em todos os casos",
+      "denúncia anônima sem verificação",
+      "solicitação da imprensa"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 244 do CPP: busca pessoal independe de mandado quando há fundada suspeita (e nos casos de prisão e busca domiciliar)."
+  },
+  {
+    "id": "esp21",
+    "discipline": "especificos",
+    "topic": "Processo Penal",
+    "text": "O Acordo de Não Persecução Penal (ANPP), do art. 28-A do CPP, em regra exige que o investigado:",
+    "options": [
+      "seja reincidente",
+      "confesse formal e circunstancialmente a prática da infração",
+      "tenha mais de 60 anos",
+      "seja funcionário público",
+      "pague fiança"
+    ],
+    "correctIndex": 1,
+    "explanation": "O ANPP exige confissão formal e circunstanciada, crime sem violência/grave ameaça e pena mínima inferior a 4 anos, entre outros requisitos."
+  },
+  {
+    "id": "esp22",
+    "discipline": "especificos",
+    "topic": "Processo Penal",
+    "text": "A prisão preventiva pode ser decretada, entre outros fundamentos, para:",
+    "options": [
+      "punir antecipadamente o acusado",
+      "garantia da ordem pública ou conveniência da instrução criminal",
+      "satisfazer a imprensa",
+      "substituir a investigação",
+      "cobrar dívidas"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 312 do CPP: garantia da ordem pública/econômica, conveniência da instrução ou assegurar a aplicação da lei penal."
+  },
+  {
+    "id": "esp23",
+    "discipline": "especificos",
+    "topic": "Crimes de trânsito",
+    "text": "Dirigir veículo automotor com capacidade psicomotora alterada em razão de álcool configura crime previsto no CTB com pena de:",
+    "options": [
+      "apenas multa administrativa",
+      "detenção de 6 meses a 3 anos, multa e suspensão da habilitação",
+      "reclusão de 10 anos",
+      "advertência por escrito",
+      "prestação de serviços apenas"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 306 do CTB: embriaguez ao volante — detenção de 6 meses a 3 anos, multa e suspensão/proibição de dirigir."
+  },
+  {
+    "id": "esp24",
+    "discipline": "especificos",
+    "topic": "Crimes de trânsito",
+    "text": "Deixar de prestar socorro à vítima de acidente de trânsito, quando possível fazê-lo sem risco pessoal, é:",
+    "options": [
+      "mera infração leve",
+      "crime previsto no art. 304 do CTB",
+      "conduta permitida",
+      "crime hediondo",
+      "infração apenas administrativa"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 304 do CTB criminaliza a omissão de socorro no trânsito."
+  },
+  {
+    "id": "esp25",
+    "discipline": "especificos",
+    "topic": "Crimes de trânsito",
+    "text": "Participar de competição automobilística não autorizada em via pública (o 'racha') é crime previsto no:",
+    "options": [
+      "art. 308 do CTB",
+      "Código Civil",
+      "Estatuto do Desarmamento",
+      "art. 155 do CP",
+      "Lei Maria da Penha"
+    ],
+    "correctIndex": 0,
+    "explanation": "Art. 308 do CTB: participar de corrida/competição não autorizada gerando risco de dano."
+  },
+  {
+    "id": "esp26",
+    "discipline": "especificos",
+    "topic": "Abuso de autoridade",
+    "text": "A Lei nº 13.869/2019 (Abuso de Autoridade) exige, para configurar o crime, que o agente atue com a finalidade específica de:",
+    "options": [
+      "cumprir ordem superior",
+      "prejudicar outrem, beneficiar a si ou a terceiro, ou por mero capricho/satisfação pessoal",
+      "economizar recursos públicos",
+      "agilizar o serviço",
+      "proteger a equipe"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 1º, § 1º: exige-se o dolo específico (prejudicar, beneficiar ou capricho/satisfação pessoal)."
+  },
+  {
+    "id": "esp27",
+    "discipline": "especificos",
+    "topic": "SUSP",
+    "text": "A Lei nº 13.675/2018 instituiu:",
+    "options": [
+      "o Estatuto Geral das Guardas Municipais",
+      "o Sistema Único de Segurança Pública (SUSP)",
+      "o Código de Trânsito",
+      "a Lei de Drogas",
+      "o Estatuto do Desarmamento"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lei 13.675/2018 cria o SUSP e a Política Nacional de Segurança Pública e Defesa Social."
+  },
+  {
+    "id": "esp28",
+    "discipline": "especificos",
+    "topic": "Lei Maria da Penha",
+    "text": "São formas de violência doméstica e familiar contra a mulher previstas na Lei nº 11.340/2006, EXCETO:",
+    "options": [
+      "violência física",
+      "violência psicológica",
+      "violência patrimonial",
+      "violência moral",
+      "violência tributária"
+    ],
+    "correctIndex": 4,
+    "explanation": "Art. 7º: violência física, psicológica, sexual, patrimonial e moral."
+  },
+  {
+    "id": "esp29",
+    "discipline": "especificos",
+    "topic": "Lei Maria da Penha",
+    "text": "Descumprir medida protetiva de urgência é:",
+    "options": [
+      "mera infração administrativa",
+      "crime previsto no art. 24-A da Lei Maria da Penha",
+      "conduta sem consequência",
+      "crime hediondo",
+      "infração de trânsito"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 24-A: descumprir decisão judicial que defere medidas protetivas é crime (detenção de 3 meses a 2 anos)."
+  },
+  {
+    "id": "esp30",
+    "discipline": "especificos",
+    "topic": "Estatuto Geral das Guardas",
+    "text": "A Lei nº 13.022/2014 é conhecida como:",
+    "options": [
+      "Estatuto do Desarmamento",
+      "Estatuto Geral das Guardas Municipais",
+      "Lei de Abuso de Autoridade",
+      "Lei do SUSP",
+      "Código de Posturas"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lei 13.022/2014 dispõe sobre o Estatuto Geral das Guardas Municipais."
+  },
+  {
+    "id": "esp31",
+    "discipline": "especificos",
+    "topic": "Estatuto Geral das Guardas",
+    "text": "É princípio mínimo de atuação das guardas municipais (art. 3º da Lei 13.022/2014):",
+    "options": [
+      "uso ilimitado da força",
+      "proteção dos direitos humanos fundamentais",
+      "sigilo absoluto das ações",
+      "subordinação ao Exército",
+      "atuação apenas noturna"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 3º: proteção dos direitos humanos, cidadania, pacificação de conflitos, uso progressivo da força, entre outros."
+  },
+  {
+    "id": "esp32",
+    "discipline": "especificos",
+    "topic": "Estatuto Geral das Guardas",
+    "text": "Segundo a Lei 13.022/2014, o efetivo da guarda municipal em municípios com mais de 500 mil habitantes não pode exceder:",
+    "options": [
+      "0,1% da população",
+      "0,2% da população",
+      "1% da população",
+      "5% da população",
+      "não há limite"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 7º: até 0,4% (até 50 mil hab.), 0,3% (50–500 mil) e 0,2% (acima de 500 mil habitantes)."
+  },
+  {
+    "id": "esp33",
+    "discipline": "especificos",
+    "topic": "Estatuto Geral das Guardas",
+    "text": "É vedado às guardas municipais (art. 19 da Lei 13.022/2014):",
+    "options": [
+      "patrulhar escolas",
+      "ficar sujeitas a regulamento disciplinar de natureza militar",
+      "proteger bens municipais",
+      "atuar na mediação de conflitos",
+      "colaborar com outros órgãos de segurança"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 19 veda regulamento disciplinar de natureza militar às guardas municipais."
+  },
+  {
+    "id": "esp34",
+    "discipline": "especificos",
+    "topic": "Estatuto do Desarmamento",
+    "text": "Possuir arma de fogo de uso permitido em casa, sem registro, configura o crime do art. 12 da Lei nº 10.826/2003, chamado:",
+    "options": [
+      "porte ilegal",
+      "posse irregular de arma de fogo de uso permitido",
+      "disparo de arma de fogo",
+      "comércio ilegal",
+      "omissão de cautela"
+    ],
+    "correctIndex": 1,
+    "explanation": "Posse (em casa/local de trabalho) sem registro = art. 12. Portar na rua sem autorização = art. 14 (porte ilegal)."
+  },
+  {
+    "id": "esp35",
+    "discipline": "especificos",
+    "topic": "Estatuto do Desarmamento",
+    "text": "Portar arma de fogo de uso permitido fora de casa, sem autorização legal, configura:",
+    "options": [
+      "posse irregular (art. 12)",
+      "porte ilegal de arma de fogo de uso permitido (art. 14)",
+      "omissão de cautela (art. 13)",
+      "disparo (art. 15)",
+      "conduta lícita"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 14: porte ilegal de arma de uso permitido — reclusão de 2 a 4 anos e multa."
+  },
+  {
+    "id": "esp36",
+    "discipline": "especificos",
+    "topic": "Estatuto do Desarmamento",
+    "text": "O SINARM, previsto na Lei nº 10.826/2003, é o:",
+    "options": [
+      "Sistema Nacional de Armas",
+      "Sistema de Inteligência Municipal",
+      "Serviço de Inspeção de Armamentos",
+      "Sistema Nacional de Alerta",
+      "Setor de Instrução de Armamento"
+    ],
+    "correctIndex": 0,
+    "explanation": "SINARM = Sistema Nacional de Armas, instituído no âmbito da Polícia Federal."
+  },
+  {
+    "id": "esp37",
+    "discipline": "especificos",
+    "topic": "Crimes hediondos",
+    "text": "Segundo a Lei nº 8.072/1990, são equiparados a crimes hediondos:",
+    "options": [
+      "furto, estelionato e receptação",
+      "tortura, tráfico ilícito de entorpecentes e terrorismo",
+      "lesão corporal leve e ameaça",
+      "porte de arma e disparo",
+      "crimes de trânsito culposos"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 2º da Lei 8.072/90 e art. 5º, XLIII, da CF: tortura, tráfico de drogas e terrorismo são equiparados a hediondos."
+  },
+  {
+    "id": "esp38",
+    "discipline": "especificos",
+    "topic": "Crimes hediondos",
+    "text": "Os crimes hediondos e equiparados são insuscetíveis de:",
+    "options": [
+      "investigação",
+      "anistia, graça, indulto e fiança",
+      "defesa por advogado",
+      "recurso",
+      "progressão de regime em qualquer hipótese"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 2º, I, da Lei 8.072/90: sem anistia, graça, indulto e fiança."
+  },
+  {
+    "id": "esp39",
+    "discipline": "especificos",
+    "topic": "Legislação municipal",
+    "text": "A Lei Municipal nº 1.694/2017 de Imperatriz dispõe sobre:",
+    "options": [
+      "o Código de Posturas",
+      "a criação, organização e estrutura da Guarda Municipal de Imperatriz",
+      "o plano diretor da cidade",
+      "o Estatuto do Servidor",
+      "a Lei Orgânica do Município"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lei 1.694/2017 é a lei de criação e estruturação da GMI, citada no edital."
+  },
+  {
+    "id": "esp40",
+    "discipline": "especificos",
+    "topic": "Legislação municipal",
+    "text": "O Decreto Municipal nº 086/2025 de Imperatriz institui:",
+    "options": [
+      "o Código de Conduta e Disciplina da Guarda Municipal",
+      "o plano de cargos dos professores",
+      "a tarifa do transporte público",
+      "o calendário escolar",
+      "o código tributário"
+    ],
+    "correctIndex": 0,
+    "explanation": "Decreto 086/2025: Código de Conduta e Disciplina da GMI (deveres, transgressões, penalidades)."
+  },
+  {
+    "id": "esp41",
+    "discipline": "especificos",
+    "topic": "ECA",
+    "text": "Segundo o Estatuto da Criança e do Adolescente, considera-se criança a pessoa com até:",
+    "options": [
+      "10 anos incompletos",
+      "12 anos incompletos",
+      "14 anos incompletos",
+      "16 anos incompletos",
+      "18 anos incompletos"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 2º do ECA: criança até 12 anos incompletos; adolescente, de 12 a 18 anos."
+  },
+  {
+    "id": "esp42",
+    "discipline": "especificos",
+    "topic": "ECA",
+    "text": "O órgão municipal encarregado de zelar pelo cumprimento dos direitos da criança e do adolescente é o:",
+    "options": [
+      "Ministério Público",
+      "Conselho Tutelar",
+      "Juizado da Infância apenas",
+      "Conselho de Segurança",
+      "Tribunal de Contas"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 131 do ECA: o Conselho Tutelar zela pelos direitos da criança e do adolescente."
+  },
+  {
+    "id": "esp43",
+    "discipline": "especificos",
+    "topic": "ECA",
+    "text": "As medidas socioeducativas do ECA são aplicadas ao adolescente que pratica:",
+    "options": [
+      "crime hediondo apenas",
+      "ato infracional",
+      "infração de trânsito",
+      "falta escolar",
+      "desobediência aos pais"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ato infracional é a conduta descrita como crime ou contravenção praticada por adolescente (art. 103)."
+  },
+  {
+    "id": "esp44",
+    "discipline": "especificos",
+    "topic": "Direito Administrativo",
+    "text": "O poder administrativo que permite à Administração punir internamente seus servidores é o poder:",
+    "options": [
+      "regulamentar",
+      "disciplinar",
+      "de polícia",
+      "vinculado",
+      "discricionário"
+    ],
+    "correctIndex": 1,
+    "explanation": "Poder disciplinar: apurar infrações e aplicar sanções a servidores e particulares vinculados à Administração."
+  },
+  {
+    "id": "esp45",
+    "discipline": "especificos",
+    "topic": "Direito Administrativo",
+    "text": "O poder de polícia administrativa caracteriza-se por:",
+    "options": [
+      "prender criminosos",
+      "limitar direitos individuais em favor do interesse público",
+      "julgar processos",
+      "criar leis",
+      "comandar as Forças Armadas"
+    ],
+    "correctIndex": 1,
+    "explanation": "Poder de polícia é a prerrogativa de restringir o exercício de direitos em prol do interesse coletivo (fiscalização, licenças, interdições)."
+  },
+  {
+    "id": "esp46",
+    "discipline": "especificos",
+    "topic": "Direito Administrativo",
+    "text": "São atributos do ato administrativo, EXCETO:",
+    "options": [
+      "presunção de legitimidade",
+      "imperatividade",
+      "autoexecutoriedade",
+      "tipicidade",
+      "irrevogabilidade absoluta"
+    ],
+    "correctIndex": 4,
+    "explanation": "Atributos clássicos: presunção de legitimidade, imperatividade, autoexecutoriedade e tipicidade. Atos podem ser anulados ou revogados."
+  },
+  {
+    "id": "esp47",
+    "discipline": "especificos",
+    "topic": "Direito Administrativo",
+    "text": "Quando a Administração transfere a execução de um serviço a uma autarquia, ocorre:",
+    "options": [
+      "concentração",
+      "descentralização",
+      "desconcentração apenas",
+      "centralização",
+      "delegação legislativa"
+    ],
+    "correctIndex": 1,
+    "explanation": "Descentralização: criação de outra pessoa jurídica (autarquia, fundação) para executar o serviço. Desconcentração é divisão interna de órgãos."
+  },
+  {
+    "id": "esp48",
+    "discipline": "especificos",
+    "topic": "Primeiros socorros",
+    "text": "No protocolo XABCDE do atendimento pré-hospitalar, a letra 'X' corresponde a:",
+    "options": [
+      "exposição da vítima",
+      "controle de hemorragia exsanguinante (grave)",
+      "avaliação neurológica",
+      "abertura das vias aéreas",
+      "respiração"
+    ],
+    "correctIndex": 1,
+    "explanation": "X = hemorragia exsanguinante, controlada antes mesmo das vias aéreas (A), segundo o PHTLS 10ª edição citado no edital."
+  },
+  {
+    "id": "esp49",
+    "discipline": "especificos",
+    "topic": "Primeiros socorros",
+    "text": "Na avaliação primária, após controlar hemorragias graves, a prioridade é:",
+    "options": [
+      "imobilizar fraturas",
+      "avaliar vias aéreas com proteção da coluna cervical",
+      "medir a temperatura",
+      "oferecer água à vítima",
+      "transportar imediatamente sem avaliar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sequência X-A-B-C-D-E: vias aéreas (A) com proteção cervical, respiração (B), circulação (C), neurológico (D), exposição (E)."
+  },
+  {
+    "id": "esp50",
+    "discipline": "especificos",
+    "topic": "Primeiros socorros",
+    "text": "Diante de uma hemorragia grave em um membro, a conduta imediata indicada é:",
+    "options": [
+      "aguardar sem tocar na vítima",
+      "compressão direta sobre o ferimento e, se necessário, torniquete",
+      "aplicar gelo apenas",
+      "elevar a cabeça da vítima",
+      "dar medicamentos à vítima"
+    ],
+    "correctIndex": 1,
+    "explanation": "Compressão direta é a primeira medida; torniquete é indicado em hemorragia exsanguinante de membro que não cede."
+  },
+  {
+    "id": "esp51",
+    "discipline": "especificos",
+    "topic": "Direito Constitucional",
+    "text": "Ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente. Essa garantia está no art. 5º, inciso:",
+    "options": [
+      "XLIX",
+      "LVII",
+      "LXI",
+      "LXVI",
+      "LXVIII"
+    ],
+    "correctIndex": 2,
+    "explanation": "Art. 5º, LXI, da CF. Exceção: transgressão militar ou crime propriamente militar."
+  },
+  {
+    "id": "esp52",
+    "discipline": "especificos",
+    "topic": "Direito Constitucional",
+    "text": "O princípio da presunção de inocência está previsto no art. 5º, inciso:",
+    "options": [
+      "XLIX",
+      "LVII",
+      "LXI",
+      "LXIII",
+      "LXV"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 5º, LVII: ninguém será considerado culpado até o trânsito em julgado da sentença penal condenatória."
+  },
+  {
+    "id": "esp53",
+    "discipline": "especificos",
+    "topic": "Direito Penal",
+    "text": "O crime se diz consumado quando nele se reúnem:",
+    "options": [
+      "apenas a intenção do agente",
+      "todos os elementos de sua definição legal",
+      "a confissão do autor",
+      "a prisão em flagrante",
+      "a denúncia do Ministério Público"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 14, I, do CP: consumação quando se reúnem todos os elementos da definição legal do crime."
+  },
+  {
+    "id": "esp54",
+    "discipline": "especificos",
+    "topic": "Direito Penal",
+    "text": "Quem, voluntariamente, desiste de prosseguir na execução do crime responde:",
+    "options": [
+      "pelo crime tentado",
+      "apenas pelos atos já praticados",
+      "por crime consumado",
+      "não responde por nada",
+      "pela pena do crime consumado reduzida"
+    ],
+    "correctIndex": 1,
+    "explanation": "Desistência voluntária (art. 15 do CP): responde só pelos atos já praticados."
+  },
+  {
+    "id": "esp55",
+    "discipline": "especificos",
+    "topic": "Direito Penal",
+    "text": "Oferecer vantagem indevida a funcionário público para que pratique ato de ofício configura:",
+    "options": [
+      "corrupção passiva",
+      "corrupção ativa",
+      "concussão",
+      "peculato",
+      "prevaricação"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 333 do CP: corrupção ativa é o crime de quem oferece/promete a vantagem."
+  },
+  {
+    "id": "esp56",
+    "discipline": "especificos",
+    "topic": "Processo Penal",
+    "text": "As provas obtidas por meios ilícitos são, segundo a Constituição e o CPP:",
+    "options": [
+      "válidas se confirmarem a culpa",
+      "inadmissíveis e devem ser desentranhadas do processo",
+      "válidas apenas em crimes graves",
+      "aceitas com autorização do delegado",
+      "válidas se a defesa concordar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 5º, LVI, da CF e art. 157 do CPP: prova ilícita é inadmissível."
+  },
+  {
+    "id": "esp57",
+    "discipline": "especificos",
+    "topic": "Processo Penal",
+    "text": "A prisão temporária, prevista na Lei nº 7.960/1989, em regra tem prazo de:",
+    "options": [
+      "24 horas",
+      "5 dias, prorrogável por igual período",
+      "30 dias improrrogáveis",
+      "90 dias",
+      "1 ano"
+    ],
+    "correctIndex": 1,
+    "explanation": "Regra: 5 dias + 5 de prorrogação. Nos crimes hediondos e equiparados: 30 + 30 dias."
+  },
+  {
+    "id": "esp58",
+    "discipline": "especificos",
+    "topic": "Crimes de trânsito",
+    "text": "Afastar-se o condutor do local do acidente para fugir à responsabilidade penal ou civil é:",
+    "options": [
+      "conduta permitida",
+      "crime previsto no art. 305 do CTB",
+      "mera infração leve",
+      "crime hediondo",
+      "ato lícito se não houver vítima"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 305 do CTB: afastamento do local do acidente para fugir à responsabilidade."
+  },
+  {
+    "id": "esp59",
+    "discipline": "especificos",
+    "topic": "Lei Maria da Penha",
+    "text": "As medidas protetivas de urgência podem ser concedidas pelo juiz no prazo de:",
+    "options": [
+      "30 dias",
+      "48 horas",
+      "6 meses",
+      "1 ano",
+      "apenas após a condenação"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 18 da Lei 11.340/2006: decisão em até 48 horas do recebimento do pedido."
+  },
+  {
+    "id": "esp60",
+    "discipline": "especificos",
+    "topic": "Estatuto Geral das Guardas",
+    "text": "É competência específica das guardas municipais (art. 5º da Lei 13.022/2014):",
+    "options": [
+      "investigar crimes de homicídio",
+      "zelar pelos bens, equipamentos e prédios públicos do município",
+      "fiscalizar fronteiras",
+      "julgar infrações administrativas estaduais",
+      "comandar a polícia militar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 5º, I: zelar pelos bens, equipamentos e prédios públicos municipais."
+  },
+  {
+    "id": "esp61",
+    "discipline": "especificos",
+    "topic": "Direito Administrativo",
+    "text": "A anulação de um ato administrativo ilegal pode ser feita:",
+    "options": [
+      "apenas pelo Poder Judiciário",
+      "pela própria Administração ou pelo Judiciário",
+      "apenas pelo Legislativo",
+      "por qualquer cidadão",
+      "nunca pode ser feita"
+    ],
+    "correctIndex": 1,
+    "explanation": "Súmulas 346 e 473 do STF: a Administração pode anular seus próprios atos ilegais (autotutela)."
+  },
+  {
+    "id": "esp62",
+    "discipline": "especificos",
+    "topic": "Primeiros socorros",
+    "text": "Ao chegar a uma cena de acidente, a primeira providência do socorrista é:",
+    "options": [
+      "mover a vítima imediatamente",
+      "avaliar a segurança da cena para a equipe e para a vítima",
+      "iniciar massagem cardíaca em todos",
+      "fotografar o local",
+      "retirar o capacete do motociclista"
+    ],
+    "correctIndex": 1,
+    "explanation": "Segurança da cena vem primeiro: ninguém socorre virando outra vítima."
+  },
+  {
+    "id": "esp63",
+    "discipline": "especificos",
+    "topic": "Direito Penal",
+    "text": "Receptar coisa que sabe ser produto de crime configura o crime de:",
+    "options": [
+      "furto",
+      "receptação (art. 180 do CP)",
+      "estelionato",
+      "apropriação indébita",
+      "roubo"
+    ],
+    "correctIndex": 1,
+    "explanation": "Art. 180 do CP: adquirir, receber, transportar ou ocultar produto de crime."
+  },
+  {
+    "id": "esp64",
+    "discipline": "especificos",
+    "topic": "Abuso de autoridade",
+    "text": "Decretar medida de privação de liberdade em manifesta desconformidade com as hipóteses legais é crime de abuso de autoridade previsto no art.:",
+    "options": [
+      "9º da Lei 13.869/2019",
+      "15 da Lei 13.869/2019",
+      "22 da Lei 13.869/2019",
+      "38 da Lei 13.869/2019",
+      "não é crime"
+    ],
+    "correctIndex": 0,
+    "explanation": "Art. 9º: decretar prisão/medida de privação de liberdade manifestamente ilegal."
+  }
+]

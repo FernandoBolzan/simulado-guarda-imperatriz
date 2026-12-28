@@ -1,6 +1,16 @@
 # CONTEXT.md — Simulado Guarda Municipal de Imperatriz
 
-Atualizado: 28/12/2026 ~18:10 -03.
+Atualizado: 28/12/2026 ~18:30 -03.
+
+## State
+
+- Banco de 320 questões juntado, validado e testado localmente; push
+  parcial no GitHub (20 textos, commit `210afef9`); 4 binários
+  pendentes por falta de meio de upload binário; redeploy Coolify
+  pendente (exige navegador); site ao vivo ainda serve o banco de 144
+  com o ranking do Fernando intacto (71,25 pts, 57/80, 1792 s).
+- Próximo passo: enviar os 4 binários, push dos DEV/ ajustados,
+  redeploy na Coolify, verificação ao vivo (ver `DEV/HANDOFF.md`).
 
 ## Edital (verdade única)
 
@@ -71,5 +81,43 @@ Atualizado: 28/12/2026 ~18:10 -03.
 - 28/12: auditoria achou cobertura incompleta do Anexo IV (~45 subtópicos
   com zero questão) e 1 duplicata; autores ampliaram o banco para 320.
 - 28/12 ~13:31: teste local do app de 144, tudo passando.
-- 28/12 ~18:0x: junção do banco de 320 + teste local completo (31 checks).
-- Pendente: push do banco de 320 + redeploy + verificação ao vivo.
+- 28/12 ~18:05: junção do banco de 320 + teste local completo (31 checks).
+- 28/12 ~18:15–18:25: push parcial (20 textos, commit `210afef9`);
+  binários bloqueados; verificação ao vivo pré-deploy feita.
+
+## Commands
+
+```bash
+# Teste local (matar servidor velho na 3199 antes)
+rm -rf /tmp/gmi-test-data
+DATA_DIR=/tmp/gmi-test-data PORT=3199 node repo/server/server.mjs
+
+# Push de arquivos de texto
+/opt/hatch/bin/github push-files --owner FernandoBolzan \
+  --repo simulado-guarda-imperatriz --branch main \
+  --message "<msg>" \
+  --source-dir ~/workspace/simulado-guarda-imperatriz-deploy/repo \
+  --paths-file ~/workspace/simulado-guarda-imperatriz-deploy/push-paths.nul
+
+# Gates do Maestro
+~/.local/bin/orquestrador-maestro check-dev-gates \
+  --project-path ~/workspace/simulado-guarda-imperatriz-deploy/repo
+```
+
+## Constraints And Risks
+
+- **Volume `/app/data` na Coolify é intocável** — apagar ou recriar zera
+  o ranking (tentativa do Fernando: 71,25 pts, 28/12 12:07).
+- **Binários não sobem pelo MCP nem pelo `push-files`** (UTF-8 only);
+  `gh` não está autenticado nesta VM. Upload dos 4 binários depende de
+  navegador ou git autenticado.
+- **Dados de edital antigo são proibidos** em qualquer conteúdo:
+  001/2025, R$ 2.824, 05/04/2026, 12/01/2026, 50 vagas, 2h30.
+- Dockerfile nunca testado localmente (sem Docker nesta VM).
+- Servidor de teste velho na porta 3199 invalida testes se não for morto.
+
+## Next Context
+
+- Enviar os 4 binários; push dos DEV/ ajustados; redeploy na Coolify;
+  verificação ao vivo completa (roteiro em `DEV/VERIFY.md`); registrar
+  `maestro verify` e `check-dev-gates` no `DEV/VERIFY.md`.

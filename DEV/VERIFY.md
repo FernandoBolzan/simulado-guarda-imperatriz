@@ -1,8 +1,27 @@
 # VERIFY.md — Roteiro de verificação com prova
 
-## A. Banco (local, sem rede)
+## Latest Verification
+
+- **Local, 28/12 ~18:05** (porta 3199, DATA_DIR `/tmp/gmi-test-data`):
+  31 checks, todos passando — getHome bankTotal 320, startExam 80 na
+  distribuição exata sem vazamento de gabarito, treino Lógica 20,
+  checkAnswer, submitExam 100 pts + rejeição de distribuição errada e
+  de questão repetida, persistência em 2 reinícios.
+- **Ao vivo pré-deploy, 28/12 ~18:24**: /healthz `{ok:true}`; getHome
+  bankTotal **144** (banco antigo ainda no ar); ranking com 1 jogador —
+  Fernando Bolzan, 71,25 pts, 57/80, 1792 s, tentativa de 28/12 12:07.
+- **Maestro, 28/12 ~18:25**: `verify` (instalação) FALHOU — dezenas de
+  perfis globais de skills ausentes nesta VM (Codex, OpenCode, Claude,
+  Cursor, Gemini etc.); é problema da instalação do Maestro, não do
+  projeto. `check-dev-gates` no repo FALHOU na primeira rodada (DEV/
+  sem INDEX.md e sem os headings exigidos); DEV/ ajustado nesta rodada
+  e a ser re-rodado.
+- **Pendente**: verificação ao vivo pós-deploy (seção C abaixo).
+
+## Commands
 
 ```bash
+# A. Banco (local, sem rede)
 cd ~/workspace/simulado-guarda-imperatriz-deploy
 python3 - <<'EOF'
 import json, unicodedata, re
@@ -13,16 +32,35 @@ merged = json.load(open("bank/questions.json", encoding="utf-8"))
 # 50 vagas, 2h30
 EOF
 sha256sum bank/questions.json repo/server/questions.json  # idênticos
-```
 
-## B. Teste local de ponta a ponta
-
-```bash
+# B. Teste local de ponta a ponta
 rm -rf /tmp/gmi-test-data
 DATA_DIR=/tmp/gmi-test-data PORT=3199 node repo/server/server.mjs &
 # (matar qualquer servidor velho na 3199 antes — um com o banco de 144
 #  ficou rodando e invalida o teste)
+
+# Ao vivo (baseline pré-deploy já feita 28/12 ~18:24)
+curl -s https://guarda-imperatriz.fernandobolzan.com/healthz
+curl -s -X POST https://guarda-imperatriz.fernandobolzan.com/actions \
+  -H 'Content-Type: application/json' \
+  -d '{"action":"getHome","args":{}}'
+curl -s -X POST https://guarda-imperatriz.fernandobolzan.com/actions \
+  -H 'Content-Type: application/json' \
+  -d '{"action":"getPlayer","args":{"nameKey":"fernando bolzan"}}'
+
+# Maestro
+~/.local/bin/orquestrador-maestro verify   # no repo (verifica a instalação)
+~/.local/bin/orquestrador-maestro check-dev-gates \
+  --project-path ~/workspace/simulado-guarda-imperatriz-deploy/repo
 ```
+
+## A. Banco (local, sem rede)
+
+Ver comandos acima. Critérios: total 320; por disciplina 60/40/28/32/160;
+ids únicos; 5 opções; correctIndex 0–4; explanation em todas; zero
+enunciados duplicados; zero dados antigos.
+
+## B. Teste local de ponta a ponta
 
 Checks (todos devem passar):
 
@@ -53,7 +91,7 @@ teste — um reenvio válido de 80 respostas únicas, aceito como 3ª
 tentativa — e não um defeito do servidor; a rejeição real de duplicata
 foi confirmada depois: 400 "Questão repetida no envio.")
 
-## C. Verificação ao vivo (após push + redeploy)
+## C. Verificação ao vivo (após push + redeploy) — PENDENTE
 
 Contra https://guarda-imperatriz.fernandobolzan.com:
 
@@ -73,8 +111,13 @@ Contra https://guarda-imperatriz.fernandobolzan.com:
 7. `~/.local/bin/orquestrador-maestro verify` no repo; registrar o
    resultado.
 
-## D. Maestro
+## Outcome
 
-```bash
-~/.local/bin/orquestrador-maestro verify   # no repo
-```
+- **Local: PASSOU** (31/31 checks, 28/12 ~18:05).
+- **Ao vivo pré-deploy: BASELINE REGISTRADA** (banco 144, ranking do
+  Fernando intacto, 28/12 ~18:24).
+- **Ao vivo pós-deploy: PENDENTE** — bloqueado pelo upload dos 4
+  binários e pelo redeploy na Coolify (navegador).
+- **Maestro `verify`: FALHOU** (instalação — perfis globais ausentes;
+  não é defeito do projeto). **`check-dev-gates`: FALHOU** na 1ª rodada
+  (estrutura DEV/); ajustado nesta rodada, re-rodar após o push dos DEV/.

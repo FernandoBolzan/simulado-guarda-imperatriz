@@ -63,3 +63,24 @@
   todos passando; persistência em 2 reinícios. Servidor velho da
   porta 3199 (banco 144, desde 18:01) morto antes do teste.
 - Pendente: push + redeploy Coolify + verificação ao vivo.
+
+## 28/12/2026 ~18:15–18:35 — push parcial + bloqueios (binários e Coolify)
+
+- Spec: `DEV/SPECS/ACTIVE.md` — banco de 320 no ar, OG/assets 200, ranking intacto.
+- Changed: push de 20 arquivos de texto ao GitHub (commit `210afef9`); DEV/
+  ajustado aos gates do Maestro (INDEX.md criado; headings `## Snapshot`,
+  `## State`, `## Goal` etc. adicionados); `STATUS.md` atualizado.
+- Verified: local 31/31 checks (28/12 ~18:05); ao vivo pré-deploy 28/12 ~18:24
+  (/healthz ok, bankTotal 144, ranking do Fernando intacto: 71,25 pts, 57/80,
+  1792 s); `maestro verify` FALHOU (instalação — perfis globais ausentes);
+  `check-dev-gates` FALHOU na 1ª rodada (estrutura DEV/) — corrigido, a re-rodar.
+- Next context: enviar os 4 binários por meio com suporte a binário; push dos
+  DEV/ ajustados; redeploy na Coolify (navegador, volume `/app/data` intocável);
+  verificação ao vivo pós-deploy (roteiro em `DEV/VERIFY.md`).
+- Push do `push-files` rejeitou `public/og-image.jpg` ("is not UTF-8") —
+  a ferramenta é texto apenas. Tentativa de `create_or_update_file` com
+  base64 gerou arquivo corrompido no repo (base64 armazenado como texto,
+  2804 bytes em vez de 2101; blob sha divergente) — revertida por
+  `delete_file` (commit `b19f9987`). Os 4 binários seguem fora do repo.
+- `gh` não está autenticado nesta VM; nenhum token de API da Coolify
+  salvo. Deploy e upload binário dependem de navegador/login.
